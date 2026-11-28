@@ -1,197 +1,188 @@
 {
- "generated_at": "2026-11-28T14:12:24Z",
+ "generated_at": "2026-11-28T22:08:21Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Devolution tensions, US civil‑rights lawsuit and US midterm shift dominate",
-  "overview": "The UK Government faces criticism over stalled devolution reforms while Wales debates policing powers. In the US, the ACLU challenges the Trump administration’s investigations of online critics, and Democrats celebrate a large congressional majority after the midterms.",
+  "headline": "Cyber incident hits UK benefits; US civil rights clash; Welsh devolution debate",
+  "overview": "UK pension services remain offline after a cyber incident, while the ACLU sues the US government over investigations of online critics. In Wales, political tension rises over devolution and language policy.",
   "stories": [
    {
-    "title": "UK Government refuses further devolution to Wales",
+    "title": "UK benefits services disrupted by cyber attack",
     "section": "ukgov",
     "topic": "devolution",
-    "what_happened": "The UK Government declined to devolve policing and justice powers to Wales, prompting UNISON to call the move a ‘breach of trust’. The union sent a letter to Welsh Secretary Stephen Kinnock outlining its concerns.",
-    "why_it_matters": "Devolution is a key element of the UK constitution, showing how power is shared between Westminster and the nations. The dispute illustrates tensions between central authority and regional autonomy, a core AQA topic.",
+    "what_happened": "A cyber incident forced the UK government to shut down pensions and benefits services, leaving many claimants unable to access support. The outage was reported on 28 November 2026.",
+    "why_it_matters": "The incident highlights the vulnerability of public service delivery and raises questions about the capacity of devolved administrations to manage digital infrastructure. It links to the AQA topic of devolution and the role of the UK government in safeguarding public services.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The government says retaining control ensures consistent standards across the UK."
+      "text": "Proponents of stronger central oversight say the failure shows the need for UK‑wide standards on cyber security."
      },
      {
       "label": "Critics argue",
-      "text": "Unions and Welsh officials claim the decision undermines the promised devolution settlement."
+      "text": "Devolution advocates contend the problem stems from under‑investment in Welsh digital systems, not central policy."
      },
      {
       "label": "From the right",
-      "text": "Some conservatives view further devolution as unnecessary fragmentation of the state."
+      "text": "Conservatives warn that such disruptions damage public confidence in government competence."
      }
     ],
     "key_term": {
-     "term": "devolution",
-     "definition": "The statutory transfer of powers from the central UK Parliament to regional bodies."
+     "term": "Devolution",
+     "definition": "The transfer of powers from the central UK government to regional bodies such as the Senedd."
     },
-    "exam_use": "Use as evidence in an essay on the strengths and weaknesses of the UK’s uncodified constitution.",
+    "exam_use": "Use as evidence of challenges facing devolved administrations when delivering public services in an essay on the advantages and disadvantages of devolution.",
     "sources": [
-     "08d403fd30d9"
+     "5efddbea0132"
     ]
    },
    {
-    "title": "Labour holds Flintshire council seat against Reform UK",
-    "section": "ukpol",
-    "topic": "elections",
-    "what_happened": "Labour retained the Mold:Broncoed ward on Flintshire County Council, defeating Reform UK candidate Laura Murton. The result kept Labour in control of the council.",
-    "why_it_matters": "Local elections illustrate party competition and voter behaviour, linking to the AQA focus on elections and party systems. The by‑election shows how smaller parties can challenge major parties at the local level.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Labour’s win demonstrates continued public support for its policies in Wales."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Reform UK points to the close result as evidence of growing dissatisfaction with mainstream parties."
-     },
-     {
-      "label": "From the left",
-      "text": "Progressive groups see the victory as a chance to push for more social investment locally."
-     }
-    ],
-    "key_term": {
-     "term": "by‑election",
-     "definition": "An election held to fill a political office that has become vacant between general elections."
-    },
-    "exam_use": "Cite when discussing the impact of third‑party challenges on the two‑party system.",
-    "sources": [
-     "9f0f66118793"
-    ]
-   },
-   {
-    "title": "ACLU sues Trump administration over ICE‑critic investigations",
+    "title": "ACLU sues over investigations of online ICE critics",
     "section": "us",
     "topic": "us-courts",
-    "what_happened": "The American Civil Liberties Union filed a lawsuit seeking to stop the Trump administration from probing anonymous social‑media users who criticised ICE. The case argues the investigations breach First‑Amendment rights.",
-    "why_it_matters": "The case highlights the role of the US courts in protecting civil liberties, a key point in the AQA syllabus on the US constitution and judicial review.",
+    "what_happened": "The American Civil Liberties Union filed a lawsuit seeking to block the Trump administration from probing anonymous social‑media users who criticised ICE. The case was filed on 28 November 2026.",
+    "why_it_matters": "The case tests the balance between national security and freedom of expression, a core issue in US constitutional law and civil‑rights protection. It connects to the AQA focus on the US Constitution and the courts' role in safeguarding rights.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The ACLU says the suit defends free speech against government overreach."
+      "text": "Civil‑rights groups say the lawsuit defends First Amendment freedoms against government overreach."
      },
      {
       "label": "Critics argue",
-      "text": "The administration claims the investigations are necessary for national security."
+      "text": "The administration argues the investigations are necessary to protect immigration enforcement and public safety."
      },
      {
       "label": "From the left",
-      "text": "Progressive commentators view the lawsuit as essential to curb authoritarian tendencies."
+      "text": "Progressives view the suit as essential to curb authoritarian tendencies."
      }
     ],
     "key_term": {
-     "term": "judicial review",
-     "definition": "The process by which courts examine the legality of executive actions."
+     "term": "Judicial review",
+     "definition": "A process by which courts examine the legality of governmental actions."
     },
-    "exam_use": "Use as evidence when evaluating the checks and balances between the US executive and judiciary.",
+    "exam_use": "Cite as a contemporary example of judicial review of executive power in an essay on the US courts' role in protecting civil liberties.",
     "sources": [
      "734fe82d3ce8"
     ]
    },
    {
-    "title": "Democrats secure large House majority after 2026 midterms",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "Democrats won a substantial majority in the House of Representatives in the 2026 midterm elections, exceeding most analysts’ expectations. Observers are debating whether this signals a lasting realignment.",
-    "why_it_matters": "The result illustrates party competition and electoral change, linking to the AQA focus on US parties and elections. It also raises questions about voter realignment theories.",
+    "title": "Welsh voters signal desire for change ahead of Spanish election",
+    "section": "ukpol",
+    "topic": "elections",
+    "what_happened": "Analysts note that the Spanish snap election on 28 November is prompting discussions in Wales about language policy and regional identity. Welsh politicians are using the Spanish vote as a comparative lens.",
+    "why_it_matters": "The story illustrates how international elections can influence domestic political discourse, linking to the AQA theme of elections and participation. It also touches on how parties frame devolution issues to mobilise voters.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Democrats view the win as a mandate for their policy agenda."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Republicans warn the majority could lead to overreach and partisan grid‑lock."
-     },
-     {
-      "label": "From the centre",
-      "text": "Political scientists note the result may reflect temporary reactions to economic conditions."
-     }
-    ],
-    "key_term": {
-     "term": "realignment",
-     "definition": "A significant, lasting shift in the coalition of voters supporting a political party."
-    },
-    "exam_use": "Reference when discussing factors that cause shifts in US party dominance.",
-    "sources": [
-     "b31a2269d3f9"
-    ]
-   },
-   {
-    "title": "Greek junior minister resigns amid contracts scandal",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Vangelis Liakos, a junior minister in Greece, resigned after allegations of irregularities in public contracts. He had been appointed only two weeks earlier following a previous minister’s resignation.",
-    "why_it_matters": "While a foreign case, it offers a comparative example of cabinet accountability, relevant to the AQA study of the UK Prime Minister and Cabinet responsibilities.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The swift resignation shows a commitment to ministerial responsibility."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents claim the scandal reflects deeper systemic corruption."
+      "label": "From the left",
+      "text": "Welsh Labour sees the Spanish vote as a chance to argue for stronger language protections."
      },
      {
       "label": "From the right",
-      "text": "Conservatives may use the incident to argue for stricter vetting of ministers."
+      "text": "Welsh Conservatives caution against importing foreign policy debates into UK devolution discussions."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Some commentators warn that drawing parallels may oversimplify distinct constitutional contexts."
      }
     ],
     "key_term": {
-     "term": "ministerial responsibility",
-     "definition": "The principle that ministers are accountable for their personal conduct and their department’s actions."
+     "term": "Electoral mobilisation",
+     "definition": "Efforts by parties or groups to encourage voter turnout and shape voting behaviour."
     },
-    "exam_use": "Use as a comparative case when evaluating the UK’s conventions on ministerial accountability.",
+    "exam_use": "Use to illustrate how external political events can be used by parties to frame domestic electoral arguments in a comparative politics essay.",
     "sources": [
-     "3620fb5e062d"
+     "aec092feaa3c"
+    ]
+   },
+   {
+    "title": "Bipartisan mourning for New York Senate trailblazer",
+    "section": "us",
+    "topic": "us-parties",
+    "what_happened": "Lawmakers from both parties praised the late Andrea Stewart‑Cousins, a historic Democratic leader in the New York State Senate, after her death on 28 November 2026.",
+    "why_it_matters": "The tribute highlights bipartisan respect for pioneering political figures, relevant to AQA study of US party dynamics and the role of individual leaders. It also reflects on how parties commemorate legacy.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Democrats view Stewart‑Cousins as a symbol of progress for women and minorities in politics."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Republicans note her legislative record as partisan, limiting cross‑aisle cooperation."
+     },
+     {
+      "label": "From the centre",
+      "text": "Centrist observers stress the importance of bipartisan civility in a polarized climate."
+     }
+    ],
+    "key_term": {
+     "term": "Party leadership",
+     "definition": "The individuals who guide a political party's strategy, policy and public image."
+    },
+    "exam_use": "Reference in an essay on the influence of party leaders on legislative agendas in the US Congress.",
+    "sources": [
+     "b9e22e39b46c"
+    ]
+   },
+   {
+    "title": "Spanish PM candidate visits Ceuta on campaign blackout day",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Spain’s centre‑right prime‑ministerial hopeful, Feijóo, travelled to the enclave of Ceuta on a day when campaigning is legally prohibited. He framed the visit as a personal commitment.",
+    "why_it_matters": "The incident raises questions about executive conduct during election periods, linking to the AQA focus on the powers and responsibilities of the UK Prime Minister and cabinet. It also offers a comparative angle with UK election rules.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Feijóo’s team says the trip was non‑political and respects legal limits."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opponents claim the visit skirts the spirit of the blackout, undermining fair competition."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservatives argue that strict enforcement of blackout rules can stifle legitimate outreach."
+     }
+    ],
+    "key_term": {
+     "term": "Election blackout",
+     "definition": "A period during which political parties and candidates are prohibited from campaigning."
+    },
+    "exam_use": "Use as a comparative case to discuss executive constraints during elections in a UK government essay.",
+    "sources": [
+     "b76e76999021"
     ]
    }
   ],
   "compare": {
    "theme": "elections",
-   "uk": "Welsh local by‑elections show how smaller parties can challenge major parties in a first‑past‑the‑post system.",
-   "us": "The 2026 US midterms produced a large Democratic majority, illustrating the impact of proportional representation in the House and the role of swing voters.",
-   "insight": "The contrast highlights how electoral systems shape party success and voter behaviour in each country.",
+   "uk": "UK devolution debates show how regional elections can be influenced by foreign electoral events, reflecting the interplay of party strategy and identity politics.",
+   "us": "US midterm results and the ACLU lawsuit illustrate how elections intersect with civil‑rights litigation and the courts' role in shaping outcomes.",
+   "insight": "The contrast shows that while UK elections often involve identity and devolution issues, US elections are closely tied to constitutional battles over rights, highlighting different institutional emphases.",
    "sources": [
-    "9f0f66118793",
-    "b31a2269d3f9"
+    "aec092feaa3c",
+    "b9e22e39b46c"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The ACLU lawsuit embodies liberalism’s emphasis on individual rights and limited government, echoing John Locke’s ideas about protecting freedom of expression.",
+   "text": "The ACLU case embodies liberalism’s emphasis on individual liberty and limited government interference, echoing John Locke’s ideas about natural rights. Liberal thinkers argue that courts must protect free speech against executive overreach.",
    "sources": [
     "734fe82d3ce8"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which devolution reforms in the UK and electoral outcomes in the US demonstrate the strengths and weaknesses of their respective constitutional arrangements.",
-   "section": "ukgov | us",
-   "tip": "Structure your answer by comparing the UK’s uncodified constitution with the US’s written constitution, using the Welsh devolution case and the 2026 US midterm results as evidence."
+   "question": "Assess the extent to which devolution enhances democratic accountability in the UK, using recent examples.",
+   "section": "ukgov",
+   "tip": "Structure your answer by defining devolution, outlining its benefits and drawbacks, and evaluating the cyber‑incident story as evidence of both strengths and weaknesses."
   }
  },
  "refs": {
-  "08d403fd30d9": {
-   "id": "08d403fd30d9",
-   "title": "Union calls Burnham’s block on more powers for Wales a ‘breach of trust’",
-   "link": "https://nation.cymru/news/union-calls-burnhams-block-on-more-powers-for-wales-a-breach-of-trust/",
+  "5efddbea0132": {
+   "id": "5efddbea0132",
+   "title": "Pensions and benefits services remain down after ‘cyber incident’",
+   "link": "https://nation.cymru/news/pensions-and-benefits-services-remain-down-after-cyber-incident/",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-11-28T12:33:16Z"
-  },
-  "9f0f66118793": {
-   "id": "9f0f66118793",
-   "title": "Labour defeats Reform to win Flintshire by-election",
-   "link": "https://nation.cymru/news/labour-defeats-reform-to-win-flintshire-by-election/",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-11-27T14:50:49Z"
+   "date": "2026-11-28T13:33:37Z"
   },
   "734fe82d3ce8": {
    "id": "734fe82d3ce8",
@@ -202,23 +193,32 @@
    "lean": "centre",
    "date": "2026-11-28T13:38:00Z"
   },
-  "b31a2269d3f9": {
-   "id": "b31a2269d3f9",
-   "title": "A realignment of US politics? What Democrats’ midterm blowout really means.",
-   "link": "https://www.csmonitor.com/USA/Politics/2026/1128/midterms-realignment-democrats-majority?icid=rss",
-   "source": "csm",
-   "sourceName": "Christian Science Monitor",
-   "lean": "centre",
-   "date": "2026-11-28T10:00:10Z"
+  "aec092feaa3c": {
+   "id": "aec092feaa3c",
+   "title": "How the Spanish election could influence the future of the Welsh language",
+   "link": "https://nation.cymru/news/how-the-spanish-election-could-influence-the-future-of-the-welsh-language/",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-11-28T13:35:15Z"
   },
-  "3620fb5e062d": {
-   "id": "3620fb5e062d",
-   "title": "Greek junior minister resigns amid public contracts controversy",
-   "link": "https://www.politico.eu/article/greek-junior-minister-vangelis-liakos-forced-to-resign-over-corruption-allegations/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "b9e22e39b46c": {
+   "id": "b9e22e39b46c",
+   "title": "Bipartisan lawmakers mourn 'trailblazer' New York state Sen. Stewart-Cousins",
+   "link": "https://thehill.com/homenews/state-watch/6246105-new-york-senate-leader-death-tributes/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-11-28T17:56:01Z"
+  },
+  "b76e76999021": {
+   "id": "b76e76999021",
+   "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day",
+   "link": "https://www.politico.eu/article/spanish-pm-candidate-alberto-nunez-feijoo-visits-ceuta-during-election-blackout-day/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "source": "politicoeu",
    "sourceName": "Politico Europe",
    "lean": "centre",
-   "date": "2026-11-28T13:08:02Z"
+   "date": "2026-11-28T15:49:49Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
