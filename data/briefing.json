@@ -1,177 +1,177 @@
 {
- "generated_at": "2026-11-28T22:08:21Z",
+ "generated_at": "2026-11-29T03:44:30Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Cyber incident hits UK benefits; US civil rights clash; Welsh devolution debate",
-  "overview": "UK pension services remain offline after a cyber incident, while the ACLU sues the US government over investigations of online critics. In Wales, political tension rises over devolution and language policy.",
+  "headline": "Cyber outage, rail closure, US court battles and party disputes dominate news",
+  "overview": "The UK faces ongoing IT problems in benefits services and a permanent rail crossing closure in Wales. In the US, courts are hearing high‑profile cases on gun rights and free speech, while party leaders blame campaign tactics for recent losses.",
   "stories": [
    {
-    "title": "UK benefits services disrupted by cyber attack",
+    "title": "Benefits IT outage continues",
     "section": "ukgov",
     "topic": "devolution",
-    "what_happened": "A cyber incident forced the UK government to shut down pensions and benefits services, leaving many claimants unable to access support. The outage was reported on 28 November 2026.",
-    "why_it_matters": "The incident highlights the vulnerability of public service delivery and raises questions about the capacity of devolved administrations to manage digital infrastructure. It links to the AQA topic of devolution and the role of the UK government in safeguarding public services.",
+    "what_happened": "A cyber incident forced UK benefits and pension services offline and they remain unavailable. The outage was reported by Nation.Cymru on 28 Nov 2026.",
+    "why_it_matters": "The incident highlights the challenges of delivering public services in a devolved system where Welsh authorities share responsibility with Westminster. It illustrates the concept of devolution in the AQA specification.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents of stronger central oversight say the failure shows the need for UK‑wide standards on cyber security."
+      "text": "Devolved administrations say the outage shows the need for greater investment in Welsh digital infrastructure."
      },
      {
       "label": "Critics argue",
-      "text": "Devolution advocates contend the problem stems from under‑investment in Welsh digital systems, not central policy."
+      "text": "UK government officials warn that fragmented responsibility can delay national recovery efforts."
      },
      {
       "label": "From the right",
-      "text": "Conservatives warn that such disruptions damage public confidence in government competence."
+      "text": "Conservatives claim the incident proves the inefficiency of devolved service delivery."
      }
     ],
     "key_term": {
      "term": "Devolution",
-     "definition": "The transfer of powers from the central UK government to regional bodies such as the Senedd."
+     "definition": "The statutory transfer of powers from the central UK government to regional bodies such as the Senedd."
     },
-    "exam_use": "Use as evidence of challenges facing devolved administrations when delivering public services in an essay on the advantages and disadvantages of devolution.",
+    "exam_use": "Use as evidence in a ‘evaluate the advantages and disadvantages of devolution’ essay.",
     "sources": [
      "5efddbea0132"
     ]
    },
    {
-    "title": "ACLU sues over investigations of online ICE critics",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The American Civil Liberties Union filed a lawsuit seeking to block the Trump administration from probing anonymous social‑media users who criticised ICE. The case was filed on 28 November 2026.",
-    "why_it_matters": "The case tests the balance between national security and freedom of expression, a core issue in US constitutional law and civil‑rights protection. It connects to the AQA focus on the US Constitution and the courts' role in safeguarding rights.",
+    "title": "Permanent closure of busy level crossing",
+    "section": "ukpol",
+    "topic": "devolution",
+    "what_happened": "Network Rail announced it will permanently close a level crossing used by over 200 people daily after deeming it unsafe. The decision was reported by Nation.Cymru on 29 Nov 2026.",
+    "why_it_matters": "The closure raises questions about regional transport policy and the role of Welsh authorities in infrastructure decisions, linking to the AQA topic of pressure groups and local governance.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Civil‑rights groups say the lawsuit defends First Amendment freedoms against government overreach."
+      "text": "Local councils welcome the closure as a safety improvement."
      },
      {
       "label": "Critics argue",
-      "text": "The administration argues the investigations are necessary to protect immigration enforcement and public safety."
+      "text": "Rural residents claim the move will worsen transport links and hurt the local economy."
      },
      {
       "label": "From the left",
-      "text": "Progressives view the suit as essential to curb authoritarian tendencies."
+      "text": "Labour‑aligned groups argue the decision reflects under‑investment in Welsh transport."
+     }
+    ],
+    "key_term": {
+     "term": "Pressure group",
+     "definition": "An organised group that seeks to influence public policy without seeking electoral office."
+    },
+    "exam_use": "Cite in a ‘discuss the influence of pressure groups on public policy’ answer.",
+    "sources": [
+     "9bb354da73f3"
+    ]
+   },
+   {
+    "title": "Supreme Court to hear assault‑weapon ban case",
+    "section": "us",
+    "topic": "us-constitution",
+    "what_happened": "The US Supreme Court scheduled arguments on whether state bans on assault weapons breach the Second Amendment. The case was reported by PBS NewsHour on 28 Nov 2026.",
+    "why_it_matters": "The issue tests the balance between individual rights and public safety, a core theme in the AQA US Constitution study.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Gun‑rights advocates say the ban infringes on constitutional freedoms."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Gun‑control groups argue the ban is a reasonable regulation to protect citizens."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressives stress the need for stricter gun laws to curb mass shootings."
+     }
+    ],
+    "key_term": {
+     "term": "Second Amendment",
+     "definition": "The part of the US Constitution that protects an individual's right to keep and bear arms."
+    },
+    "exam_use": "Use as a case study in a ‘evaluate the impact of constitutional interpretation on public policy’ essay.",
+    "sources": [
+     "22abc32ea3c4"
+    ]
+   },
+   {
+    "title": "ACLU sues over ICE‑critic investigations",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "The American Civil Liberties Union filed a lawsuit to stop the Trump administration from probing anonymous social‑media users who criticised ICE. Reported by The Hill on 28 Nov 2026.",
+    "why_it_matters": "The suit raises issues of free speech, privacy and the role of the courts in checking executive power, linking to the AQA US Courts topic.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Civil‑rights groups say the investigation threatens First‑Amendment rights."
+     },
+     {
+      "label": "Critics argue",
+      "text": "The administration claims the probe is necessary for national security."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservatives argue the lawsuit interferes with lawful enforcement actions."
      }
     ],
     "key_term": {
      "term": "Judicial review",
-     "definition": "A process by which courts examine the legality of governmental actions."
+     "definition": "A court process that examines the lawfulness of decisions or actions by public bodies."
     },
-    "exam_use": "Cite as a contemporary example of judicial review of executive power in an essay on the US courts' role in protecting civil liberties.",
+    "exam_use": "Reference in a ‘discuss the role of the judiciary in protecting civil liberties’ answer.",
     "sources": [
      "734fe82d3ce8"
     ]
    },
    {
-    "title": "Welsh voters signal desire for change ahead of Spanish election",
-    "section": "ukpol",
-    "topic": "elections",
-    "what_happened": "Analysts note that the Spanish snap election on 28 November is prompting discussions in Wales about language policy and regional identity. Welsh politicians are using the Spanish vote as a comparative lens.",
-    "why_it_matters": "The story illustrates how international elections can influence domestic political discourse, linking to the AQA theme of elections and participation. It also touches on how parties frame devolution issues to mobilise voters.",
-    "perspectives": [
-     {
-      "label": "From the left",
-      "text": "Welsh Labour sees the Spanish vote as a chance to argue for stronger language protections."
-     },
-     {
-      "label": "From the right",
-      "text": "Welsh Conservatives caution against importing foreign policy debates into UK devolution discussions."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Some commentators warn that drawing parallels may oversimplify distinct constitutional contexts."
-     }
-    ],
-    "key_term": {
-     "term": "Electoral mobilisation",
-     "definition": "Efforts by parties or groups to encourage voter turnout and shape voting behaviour."
-    },
-    "exam_use": "Use to illustrate how external political events can be used by parties to frame domestic electoral arguments in a comparative politics essay.",
-    "sources": [
-     "aec092feaa3c"
-    ]
-   },
-   {
-    "title": "Bipartisan mourning for New York Senate trailblazer",
+    "title": "Georgia GOP chair blames campaign for loss",
     "section": "us",
     "topic": "us-parties",
-    "what_happened": "Lawmakers from both parties praised the late Andrea Stewart‑Cousins, a historic Democratic leader in the New York State Senate, after her death on 28 November 2026.",
-    "why_it_matters": "The tribute highlights bipartisan respect for pioneering political figures, relevant to AQA study of US party dynamics and the role of individual leaders. It also reflects on how parties commemorate legacy.",
+    "what_happened": "Georgia Republican Party Chair Josh McKoon said the party’s gubernatorial campaign was mishandled after the loss of the midterm election. Reported by The Hill on 29 Nov 2026.",
+    "why_it_matters": "The comment illustrates intra‑party accountability and the impact of campaign strategy on electoral outcomes, relevant to the AQA study of US parties.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Democrats view Stewart‑Cousins as a symbol of progress for women and minorities in politics."
+      "text": "Party insiders agree that poor messaging cost the GOP votes."
      },
      {
       "label": "Critics argue",
-      "text": "Republicans note her legislative record as partisan, limiting cross‑aisle cooperation."
+      "text": "Opponents claim the blame masks deeper ideological divisions."
      },
      {
-      "label": "From the centre",
-      "text": "Centrist observers stress the importance of bipartisan civility in a polarized climate."
+      "label": "From the left",
+      "text": "Democrats view the loss as a sign of shifting voter preferences."
      }
     ],
     "key_term": {
-     "term": "Party leadership",
-     "definition": "The individuals who guide a political party's strategy, policy and public image."
+     "term": "Party faction",
+     "definition": "A subgroup within a political party that shares specific policy preferences or strategies."
     },
-    "exam_use": "Reference in an essay on the influence of party leaders on legislative agendas in the US Congress.",
+    "exam_use": "Use as evidence in a ‘analyse the factors that influence party performance in elections’ essay.",
     "sources": [
-     "b9e22e39b46c"
-    ]
-   },
-   {
-    "title": "Spanish PM candidate visits Ceuta on campaign blackout day",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Spain’s centre‑right prime‑ministerial hopeful, Feijóo, travelled to the enclave of Ceuta on a day when campaigning is legally prohibited. He framed the visit as a personal commitment.",
-    "why_it_matters": "The incident raises questions about executive conduct during election periods, linking to the AQA focus on the powers and responsibilities of the UK Prime Minister and cabinet. It also offers a comparative angle with UK election rules.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Feijóo’s team says the trip was non‑political and respects legal limits."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents claim the visit skirts the spirit of the blackout, undermining fair competition."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservatives argue that strict enforcement of blackout rules can stifle legitimate outreach."
-     }
-    ],
-    "key_term": {
-     "term": "Election blackout",
-     "definition": "A period during which political parties and candidates are prohibited from campaigning."
-    },
-    "exam_use": "Use as a comparative case to discuss executive constraints during elections in a UK government essay.",
-    "sources": [
-     "b76e76999021"
+     "ead0ccd61f8b"
     ]
    }
   ],
   "compare": {
-   "theme": "elections",
-   "uk": "UK devolution debates show how regional elections can be influenced by foreign electoral events, reflecting the interplay of party strategy and identity politics.",
-   "us": "US midterm results and the ACLU lawsuit illustrate how elections intersect with civil‑rights litigation and the courts' role in shaping outcomes.",
-   "insight": "The contrast shows that while UK elections often involve identity and devolution issues, US elections are closely tied to constitutional battles over rights, highlighting different institutional emphases.",
+   "theme": "devolution",
+   "uk": "Wales manages its own transport and public‑service decisions but remains dependent on UK‑wide funding and policy frameworks.",
+   "us": "US states retain broad powers over transport and services, yet the federal constitution limits them through nationwide standards and funding conditions.",
+   "insight": "The contrast shows how devolved authority can create both local responsiveness and coordination challenges, while US federalism balances state autonomy with national uniformity.",
    "sources": [
-    "aec092feaa3c",
-    "b9e22e39b46c"
+    "5efddbea0132",
+    "9bb354da73f3"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The ACLU case embodies liberalism’s emphasis on individual liberty and limited government interference, echoing John Locke’s ideas about natural rights. Liberal thinkers argue that courts must protect free speech against executive overreach.",
+   "text": "The ACLU suit reflects liberalism’s emphasis on individual rights and limited government interference, echoing John Locke’s view that government must protect liberty. Liberal thinkers argue courts are essential safeguards against executive overreach.",
    "sources": [
     "734fe82d3ce8"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which devolution enhances democratic accountability in the UK, using recent examples.",
+   "question": "Assess the extent to which devolution in Wales improves the delivery of public services, using recent examples.",
    "section": "ukgov",
-   "tip": "Structure your answer by defining devolution, outlining its benefits and drawbacks, and evaluating the cyber‑incident story as evidence of both strengths and weaknesses."
+   "tip": "Structure your answer by defining devolution, presenting the benefits‑outage and rail‑closure cases, and weighing arguments from both supporters and critics."
   }
  },
  "refs": {
@@ -184,6 +184,24 @@
    "lean": "centre-left",
    "date": "2026-11-28T13:33:37Z"
   },
+  "9bb354da73f3": {
+   "id": "9bb354da73f3",
+   "title": "Network Rail recommends permanent closure of busy level crossing",
+   "link": "https://nation.cymru/news/network-rail-recommends-permanent-closure-of-busy-level-crossing/",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-11-29T01:00:36Z"
+  },
+  "22abc32ea3c4": {
+   "id": "22abc32ea3c4",
+   "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+   "link": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-11-28T22:57:54Z"
+  },
   "734fe82d3ce8": {
    "id": "734fe82d3ce8",
    "title": "ACLU sues Trump administration over investigations into online ICE critics",
@@ -193,32 +211,14 @@
    "lean": "centre",
    "date": "2026-11-28T13:38:00Z"
   },
-  "aec092feaa3c": {
-   "id": "aec092feaa3c",
-   "title": "How the Spanish election could influence the future of the Welsh language",
-   "link": "https://nation.cymru/news/how-the-spanish-election-could-influence-the-future-of-the-welsh-language/",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-11-28T13:35:15Z"
-  },
-  "b9e22e39b46c": {
-   "id": "b9e22e39b46c",
-   "title": "Bipartisan lawmakers mourn 'trailblazer' New York state Sen. Stewart-Cousins",
-   "link": "https://thehill.com/homenews/state-watch/6246105-new-york-senate-leader-death-tributes/",
+  "ead0ccd61f8b": {
+   "id": "ead0ccd61f8b",
+   "title": "Georgia GOP chair blames Rick Jackson’s campaign for midterm loss",
+   "link": "https://thehill.com/homenews/state-watch/6246386-georgia-gop-election-strategy-failure/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-11-28T17:56:01Z"
-  },
-  "b76e76999021": {
-   "id": "b76e76999021",
-   "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day",
-   "link": "https://www.politico.eu/article/spanish-pm-candidate-alberto-nunez-feijoo-visits-ceuta-during-election-blackout-day/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "source": "politicoeu",
-   "sourceName": "Politico Europe",
-   "lean": "centre",
-   "date": "2026-11-28T15:49:49Z"
+   "date": "2026-11-29T03:38:26Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
