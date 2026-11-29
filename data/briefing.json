@@ -1,224 +1,235 @@
 {
- "generated_at": "2026-11-29T03:44:30Z",
+ "generated_at": "2026-11-29T14:15:03Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Cyber outage, rail closure, US court battles and party disputes dominate news",
-  "overview": "The UK faces ongoing IT problems in benefits services and a permanent rail crossing closure in Wales. In the US, courts are hearing high‑profile cases on gun rights and free speech, while party leaders blame campaign tactics for recent losses.",
+  "headline": "Downing Street shelves peerage plan as US politics heats up",
+  "overview": "Downing Street has dropped a proposal to strip Lord Mandelson of his peerage, while in the US former President Trump returns to Washington amid looming legislative battles. Surveys show a shift among Conservative voters in the UK, and Congress debates a new bipartisan bill.",
   "stories": [
    {
-    "title": "Benefits IT outage continues",
+    "title": "Peerage removal plan abandoned",
     "section": "ukgov",
-    "topic": "devolution",
-    "what_happened": "A cyber incident forced UK benefits and pension services offline and they remain unavailable. The outage was reported by Nation.Cymru on 28 Nov 2026.",
-    "why_it_matters": "The incident highlights the challenges of delivering public services in a devolved system where Welsh authorities share responsibility with Westminster. It illustrates the concept of devolution in the AQA specification.",
+    "topic": "pm-cabinet",
+    "what_happened": "Downing Street announced it will not pursue a law to remove Lord Mandelson's peerage, reversing a previous pledge by former Prime Minister Sir Keir Starmer. The decision was reported by BBC News and Nation.Cymru.",
+    "why_it_matters": "The episode illustrates executive discretion in legislative proposals and the role of the Cabinet in shaping the peerage system, a key element of the UK constitution. It also highlights tensions between party leadership and opposition parties.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Devolved administrations say the outage shows the need for greater investment in Welsh digital infrastructure."
+      "text": "Plaid Cymru says the abandonment shows the government is ignoring accountability for former officials."
      },
      {
       "label": "Critics argue",
-      "text": "UK government officials warn that fragmented responsibility can delay national recovery efforts."
+      "text": "Some Conservative commentators claim the move avoids unnecessary constitutional disruption."
      },
      {
       "label": "From the right",
-      "text": "Conservatives claim the incident proves the inefficiency of devolved service delivery."
+      "text": "Right‑leaning analysts view the decision as preserving the traditional honours system."
      }
     ],
     "key_term": {
-     "term": "Devolution",
-     "definition": "The statutory transfer of powers from the central UK government to regional bodies such as the Senedd."
+     "term": "Peerage",
+     "definition": "A hereditary or life title granting membership in the House of Lords."
     },
-    "exam_use": "Use as evidence in a ‘evaluate the advantages and disadvantages of devolution’ essay.",
+    "exam_use": "Use as evidence of executive influence over constitutional reform in an essay on the UK constitution.",
     "sources": [
-     "5efddbea0132"
+     "a3af028b5968",
+     "631fdfb749fc"
     ]
    },
    {
-    "title": "Permanent closure of busy level crossing",
+    "title": "Conservative voters consider switching to Labour",
     "section": "ukpol",
-    "topic": "devolution",
-    "what_happened": "Network Rail announced it will permanently close a level crossing used by over 200 people daily after deeming it unsafe. The decision was reported by Nation.Cymru on 29 Nov 2026.",
-    "why_it_matters": "The closure raises questions about regional transport policy and the role of Welsh authorities in infrastructure decisions, linking to the AQA topic of pressure groups and local governance.",
+    "topic": "elections",
+    "what_happened": "A Compass survey found that almost 25% of Tory voters would back Labour to prevent a Reform Party breakthrough. The Guardian reported the findings.",
+    "why_it_matters": "The data reflects voter volatility and the importance of party competition in the UK’s first‑past‑the‑post system, linking to the AQA topic of elections and party behaviour. It also raises questions about electoral strategy.",
     "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Local councils welcome the closure as a safety improvement."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Rural residents claim the move will worsen transport links and hurt the local economy."
-     },
      {
       "label": "From the left",
-      "text": "Labour‑aligned groups argue the decision reflects under‑investment in Welsh transport."
-     }
-    ],
-    "key_term": {
-     "term": "Pressure group",
-     "definition": "An organised group that seeks to influence public policy without seeking electoral office."
-    },
-    "exam_use": "Cite in a ‘discuss the influence of pressure groups on public policy’ answer.",
-    "sources": [
-     "9bb354da73f3"
-    ]
-   },
-   {
-    "title": "Supreme Court to hear assault‑weapon ban case",
-    "section": "us",
-    "topic": "us-constitution",
-    "what_happened": "The US Supreme Court scheduled arguments on whether state bans on assault weapons breach the Second Amendment. The case was reported by PBS NewsHour on 28 Nov 2026.",
-    "why_it_matters": "The issue tests the balance between individual rights and public safety, a core theme in the AQA US Constitution study.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Gun‑rights advocates say the ban infringes on constitutional freedoms."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Gun‑control groups argue the ban is a reasonable regulation to protect citizens."
-     },
-     {
-      "label": "From the left",
-      "text": "Progressives stress the need for stricter gun laws to curb mass shootings."
-     }
-    ],
-    "key_term": {
-     "term": "Second Amendment",
-     "definition": "The part of the US Constitution that protects an individual's right to keep and bear arms."
-    },
-    "exam_use": "Use as a case study in a ‘evaluate the impact of constitutional interpretation on public policy’ essay.",
-    "sources": [
-     "22abc32ea3c4"
-    ]
-   },
-   {
-    "title": "ACLU sues over ICE‑critic investigations",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The American Civil Liberties Union filed a lawsuit to stop the Trump administration from probing anonymous social‑media users who criticised ICE. Reported by The Hill on 28 Nov 2026.",
-    "why_it_matters": "The suit raises issues of free speech, privacy and the role of the courts in checking executive power, linking to the AQA US Courts topic.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Civil‑rights groups say the investigation threatens First‑Amendment rights."
-     },
-     {
-      "label": "Critics argue",
-      "text": "The administration claims the probe is necessary for national security."
+      "text": "Labour supporters see the shift as evidence of growing demand for progressive policies."
      },
      {
       "label": "From the right",
-      "text": "Conservatives argue the lawsuit interferes with lawful enforcement actions."
+      "text": "Conservative critics warn the Labour surge could destabilise the current government."
+     },
+     {
+      "label": "Neutral analysis",
+      "text": "Political scientists note the result may signal a realignment in voter loyalties."
      }
     ],
     "key_term": {
-     "term": "Judicial review",
-     "definition": "A court process that examines the lawfulness of decisions or actions by public bodies."
+     "term": "Voter volatility",
+     "definition": "The tendency of voters to change party support between elections."
     },
-    "exam_use": "Reference in a ‘discuss the role of the judiciary in protecting civil liberties’ answer.",
+    "exam_use": "Cite in an essay evaluating the impact of new parties on the UK electoral system.",
     "sources": [
-     "734fe82d3ce8"
+     "015b3467718a"
     ]
    },
    {
-    "title": "Georgia GOP chair blames campaign for loss",
+    "title": "Trump returns to DC for lame‑duck push",
+    "section": "us",
+    "topic": "president",
+    "what_happened": "Former President Donald Trump arrived back in Washington on Sunday after Thanksgiving, as Congressional Republicans prepare a legislative push on chip export controls. The Hill reported the move.",
+    "why_it_matters": "The episode shows the interaction between the US executive and Congress during a transition period, relevant to the AQA study of the presidency and legislative relations. It also highlights policy disputes over trade with China.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Trump’s base view his return as a strong stance against China’s tech dominance."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opponents say the move risks undermining bipartisan cooperation."
+     },
+     {
+      "label": "From the centre",
+      "text": "Analysts note the clash reflects historic tensions between the executive and legislative branches."
+     }
+    ],
+    "key_term": {
+     "term": "Lame‑duck period",
+     "definition": "The time after an election when the outgoing office‑holder’s power is limited."
+    },
+    "exam_use": "Use as evidence in a comparative essay on US executive‑legislative relations.",
+    "sources": [
+     "85d905da44f5"
+    ]
+   },
+   {
+    "title": "Bipartisanship debate in Congress",
     "section": "us",
     "topic": "us-parties",
-    "what_happened": "Georgia Republican Party Chair Josh McKoon said the party’s gubernatorial campaign was mishandled after the loss of the midterm election. Reported by The Hill on 29 Nov 2026.",
-    "why_it_matters": "The comment illustrates intra‑party accountability and the impact of campaign strategy on electoral outcomes, relevant to the AQA study of US parties.",
+    "what_happened": "NPR reported a discussion on whether a new era of bipartisanship is emerging, with some Republicans considering support for Democratic proposals on tariffs and a permitting reform bill. Lawmakers are questioning Nvidia CEO Jensen Huang.",
+    "why_it_matters": "The story illustrates party dynamics and coalition‑building in the US Congress, linking to the AQA topic of parties and legislative behaviour. It also touches on policy‑area cooperation.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Party insiders agree that poor messaging cost the GOP votes."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents claim the blame masks deeper ideological divisions."
-     },
-     {
       "label": "From the left",
-      "text": "Democrats view the loss as a sign of shifting voter preferences."
+      "text": "Democrats welcome any Republican willingness to moderate trade policy."
+     },
+     {
+      "label": "From the right",
+      "text": "Republicans caution that concessions may betray core constituency interests."
+     },
+     {
+      "label": "Centrist view",
+      "text": "Observers suggest the debate could signal a shift toward issue‑based alliances."
      }
     ],
     "key_term": {
-     "term": "Party faction",
-     "definition": "A subgroup within a political party that shares specific policy preferences or strategies."
+     "term": "Bipartisanship",
+     "definition": "Cooperation between two major political parties to pass legislation."
     },
-    "exam_use": "Use as evidence in a ‘analyse the factors that influence party performance in elections’ essay.",
+    "exam_use": "Reference in an essay analysing the prospects for cross‑party collaboration in US Congress.",
     "sources": [
-     "ead0ccd61f8b"
+     "f5dcc85523c0"
+    ]
+   },
+   {
+    "title": "Cyberattack on DWP prompts security warning",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Politico Europe reported that a cyberattack disabled several services at the Department for Work and Pensions, leading the minister to warn of more frequent attacks. The incident followed a broader hack on UK government systems.",
+    "why_it_matters": "The event highlights the Cabinet’s responsibility for national security and the growing importance of cyber‑defence in modern governance, a point under the AQA constitution and executive topics.",
+    "perspectives": [
+     {
+      "label": "Security experts argue",
+      "text": "The attack shows the need for stronger cyber‑infrastructure investment."
+     },
+     {
+      "label": "Government critics argue",
+      "text": "Opposition parties claim the incident reflects inadequate preparedness."
+     },
+     {
+      "label": "Industry view",
+      "text": "Tech firms suggest public‑private partnerships could improve resilience."
+     }
+    ],
+    "key_term": {
+     "term": "Cybersecurity",
+     "definition": "Protective measures taken to guard computer systems against digital attacks."
+    },
+    "exam_use": "Use as a contemporary example of executive challenges in safeguarding public services.",
+    "sources": [
+     "37f37b9c9e7d"
     ]
    }
   ],
   "compare": {
-   "theme": "devolution",
-   "uk": "Wales manages its own transport and public‑service decisions but remains dependent on UK‑wide funding and policy frameworks.",
-   "us": "US states retain broad powers over transport and services, yet the federal constitution limits them through nationwide standards and funding conditions.",
-   "insight": "The contrast shows how devolved authority can create both local responsiveness and coordination challenges, while US federalism balances state autonomy with national uniformity.",
+   "theme": "executives",
+   "uk": "The UK Prime Minister’s decision to drop the peerage bill shows executive discretion within a constitutional monarchy.",
+   "us": "President Trump’s return to Washington to influence legislation illustrates executive activism in a presidential system.",
+   "insight": "The contrast demonstrates how executive power operates differently: the UK PM works through party and parliamentary conventions, while the US President can act independently of Congress during a lame‑duck period.",
    "sources": [
-    "5efddbea0132",
-    "9bb354da73f3"
+    "a3af028b5968",
+    "85d905da44f5"
    ]
   },
   "ideas_lens": {
-   "ideology": "liberalism",
-   "text": "The ACLU suit reflects liberalism’s emphasis on individual rights and limited government interference, echoing John Locke’s view that government must protect liberty. Liberal thinkers argue courts are essential safeguards against executive overreach.",
+   "ideology": "conservatism",
+   "text": "The peerage controversy reflects conservative emphasis on tradition and the established order, echoing Burke’s defence of inherited institutions. Meanwhile, US bipartisan talks invoke conservative market‑based solutions to trade disputes.",
    "sources": [
-    "734fe82d3ce8"
+    "a3af028b5968",
+    "f5dcc85523c0"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which devolution in Wales improves the delivery of public services, using recent examples.",
-   "section": "ukgov",
-   "tip": "Structure your answer by defining devolution, presenting the benefits‑outage and rail‑closure cases, and weighing arguments from both supporters and critics."
+   "question": "Assess the extent to which executive discretion influences constitutional change in the UK and the US.",
+   "section": "ukgov | us",
+   "tip": "Compare the Prime Minister’s role in legislative proposals with the President’s use of political capital during a lame‑duck period, using recent news examples."
   }
  },
  "refs": {
-  "5efddbea0132": {
-   "id": "5efddbea0132",
-   "title": "Pensions and benefits services remain down after ‘cyber incident’",
-   "link": "https://nation.cymru/news/pensions-and-benefits-services-remain-down-after-cyber-incident/",
+  "a3af028b5968": {
+   "id": "a3af028b5968",
+   "title": "Downing Street shelves plans to strip Lord Mandelson of his peerage",
+   "link": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
+   "lean": "centre",
+   "date": "2026-11-29T13:49:28Z"
+  },
+  "631fdfb749fc": {
+   "id": "631fdfb749fc",
+   "title": "Plaid Cymru hits out as No 10 abandons plans to strip Mandelson of peerage",
+   "link": "https://nation.cymru/news/plaid-cymru-hits-out-as-no-10-abandons-plans-to-strip-mandelson-of-peerage/",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-11-28T13:33:37Z"
+   "date": "2026-11-29T13:32:33Z"
   },
-  "9bb354da73f3": {
-   "id": "9bb354da73f3",
-   "title": "Network Rail recommends permanent closure of busy level crossing",
-   "link": "https://nation.cymru/news/network-rail-recommends-permanent-closure-of-busy-level-crossing/",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
+  "015b3467718a": {
+   "id": "015b3467718a",
+   "title": "Almost 25% of Tory voters will back Labour to block Reform, survey finds",
+   "link": "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds",
+   "source": "guardian",
+   "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-11-29T01:00:36Z"
+   "date": "2026-11-29T14:03:55Z"
   },
-  "22abc32ea3c4": {
-   "id": "22abc32ea3c4",
-   "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-   "link": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
-   "lean": "centre",
-   "date": "2026-11-28T22:57:54Z"
-  },
-  "734fe82d3ce8": {
-   "id": "734fe82d3ce8",
-   "title": "ACLU sues Trump administration over investigations into online ICE critics",
-   "link": "https://thehill.com/regulation/court-battles/6245957-aclu-lawsuit-trump-anonymous-users/",
+  "85d905da44f5": {
+   "id": "85d905da44f5",
+   "title": "Live updates: Trump returns to DC amid lame-duck legislative push; Israeli coalition talks heat up",
+   "link": "https://thehill.com/homenews/administration/6246380-live-updates-trump-returns-to-dc-amid-lame-duck-legislative-push-israeli-coalition-talks-heat-up/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-11-28T13:38:00Z"
+   "date": "2026-11-29T13:29:44Z"
   },
-  "ead0ccd61f8b": {
-   "id": "ead0ccd61f8b",
-   "title": "Georgia GOP chair blames Rick Jackson’s campaign for midterm loss",
-   "link": "https://thehill.com/homenews/state-watch/6246386-georgia-gop-election-strategy-failure/",
-   "source": "thehill",
-   "sourceName": "The Hill",
+  "f5dcc85523c0": {
+   "id": "f5dcc85523c0",
+   "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
+   "source": "npr",
+   "sourceName": "NPR",
+   "lean": "centre-left",
+   "date": "2026-11-29T13:06:18Z"
+  },
+  "37f37b9c9e7d": {
+   "id": "37f37b9c9e7d",
+   "title": "Expect more frequent cyberattacks, warns minister after UK government hack",
+   "link": "https://www.politico.eu/article/expect-more-frequent-cyberattacks-warns-minister-after-uk-government-hack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "source": "politicoeu",
+   "sourceName": "Politico Europe",
    "lean": "centre",
-   "date": "2026-11-29T03:38:26Z"
+   "date": "2026-11-29T12:47:18Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
