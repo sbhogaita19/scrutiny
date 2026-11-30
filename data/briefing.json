@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-11-29T22:09:27Z",
+ "generated_at": "2026-11-30T04:14:08Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Supreme Court to hear AR‑15 ban; UK devolution debate heats up",
-  "overview": "The US Supreme Court will consider challenges to assault‑weapon bans, while in the UK the Prime Minister faces criticism over his stance on further Welsh devolution. Polls show shifting voter attitudes in both countries ahead of upcoming elections.",
+  "headline": "Supreme Court hears AR‑15 ban; UK devolution debate heats up",
+  "overview": "The US Supreme Court is set to decide on assault‑weapon bans, while in the UK the Prime Minister faces criticism over his stance on further Welsh devolution. Both issues highlight constitutional limits and political contestation.",
   "stories": [
    {
     "title": "US Supreme Court to rule on assault‑weapon bans",
     "section": "us",
-    "topic": "us-constitution",
-    "what_happened": "The Supreme Court heard oral arguments on whether bans on AR‑15‑style rifles are constitutional. Advocates on both sides prepared for a decisive legal battle.",
-    "why_it_matters": "The case tests the balance between individual rights under the Second Amendment and government authority to regulate firearms, a core issue in US constitutional law. It also illustrates how courts can shape public policy.",
+    "topic": "us-courts",
+    "what_happened": "The Supreme Court heard oral arguments on whether bans on AR‑15‑type rifles are constitutional. Advocates on both sides prepared for a major legal battle.",
+    "why_it_matters": "The case tests the balance between individual rights under the Second Amendment and government authority to regulate firearms, a core topic in A‑level US Constitution study.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Pro‑gun‑control groups say the ban is necessary to reduce mass‑shooting deaths."
+      "text": "Pro‑gun‑control groups say the ban is necessary for public safety and aligns with precedent on regulating dangerous weapons."
      },
      {
       "label": "Critics argue",
-      "text": "Second‑amendment advocates claim the ban infringes on lawful gun ownership."
+      "text": "Second‑Amendment advocates claim the ban infringes on constitutional rights and exceeds governmental power."
      }
     ],
     "key_term": {
      "term": "Second Amendment",
      "definition": "The US constitutional provision protecting the right to keep and bear arms."
     },
-    "exam_use": "Use as evidence in an essay on the role of the judiciary in interpreting the constitution.",
+    "exam_use": "Use as evidence in an essay on the limits of governmental power under the US Constitution.",
     "sources": [
      "09fb3015d365"
     ]
@@ -34,140 +34,132 @@
     "title": "Prime Minister rejects further Welsh devolution",
     "section": "ukgov",
     "topic": "devolution",
-    "what_happened": "A leading constitutional expert criticised the Prime Minister’s argument against additional powers for Wales as \"pretty insulting\". The comment followed the PM’s public rejection of further devolution proposals.",
-    "why_it_matters": "The dispute highlights tensions between central government authority and regional autonomy, a key theme in the UK constitution. It also raises questions about the limits of parliamentary sovereignty.",
+    "what_happened": "A leading constitutional expert criticised the Prime Minister’s argument against extending Welsh devolution as “pretty insulting”. The comment followed the PM’s public rejection of additional powers for Wales.",
+    "why_it_matters": "The dispute illustrates tensions between central government authority and devolved administrations, a key issue in the AQA Constitution and Devolution topics.",
     "perspectives": [
      {
       "label": "From the government",
-      "text": "The Prime Minister argues that further devolution would fragment the UK and undermine effective governance."
+      "text": "The Prime Minister argues that further devolution could undermine UK-wide cohesion and fiscal stability."
      },
      {
       "label": "From the opposition",
-      "text": "Welsh constitutional experts contend that the rejection ignores democratic demand for greater self‑rule."
+      "text": "Welsh nationalist parties and constitutional scholars contend that more powers are needed for democratic accountability."
      },
      {
       "label": "From the left",
-      "text": "Plaid Cymru and Welsh Labour see the stance as a barrier to regional empowerment."
+      "text": "Critics claim the stance ignores the principle of subsidiarity and regional self‑determination."
      }
     ],
     "key_term": {
      "term": "Devolution",
-     "definition": "The statutory transfer of powers from the central UK Parliament to regional bodies."
+     "definition": "The statutory transfer of powers from the central UK government to regional bodies."
     },
-    "exam_use": "Cite in a comparative essay on the balance of power between Westminster and devolved administrations.",
+    "exam_use": "Cite in an essay comparing the UK’s uncodified constitution with devolved governance structures.",
     "sources": [
      "4ad6562f1189"
     ]
    },
    {
-    "title": "Labour poll shows strong demand on child poverty",
+    "title": "Welsh Labour MPs push assisted‑dying legislation",
     "section": "ukpol",
     "topic": "parties",
-    "what_happened": "A poll found 87% of Green voters and 74% of Reform Party voters want Labour to do more to tackle child poverty. The survey reflects broad cross‑party concern over the issue.",
-    "why_it_matters": "The data illustrates how policy issues can cut across party lines and influence electoral behaviour, relevant to the AQA topic of parties and elections. It also shows how public opinion can pressure parties to adopt new policies.",
+    "what_happened": "Three Welsh Labour MPs joined a call for the Welsh Government to schedule a vote on legalising assisted dying in Wales and England. The push follows growing public debate on end‑of‑life choices.",
+    "why_it_matters": "The issue raises questions about parliamentary sovereignty, party policy making and the role of pressure groups, linking to the AQA topics on parties and democracy.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Labour supporters claim the poll validates their platform on social welfare."
+      "text": "Pro‑assisted‑dying advocates say the law would respect individual autonomy and relieve suffering."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents suggest the figures may be inflated by survey methodology."
+      "text": "Opponents, including some religious groups, warn it could undermine the sanctity of life."
      },
      {
-      "label": "From the right",
-      "text": "Conservative commentators warn that expansive welfare spending could harm the economy."
+      "label": "From the left",
+      "text": "Labour MPs view it as a progressive social reform aligning with personal liberty."
      }
     ],
     "key_term": {
-     "term": "Electoral mandate",
-     "definition": "The authority granted to a party or government by the voters in an election."
+     "term": "Parliamentary sovereignty",
+     "definition": "The principle that Parliament can make or repeal any law."
     },
-    "exam_use": "Use as evidence when discussing how parties respond to public opinion in an essay on party strategy.",
+    "exam_use": "Use as a case study of how party politics influences legislative agendas.",
     "sources": [
-     "f881975f3f20"
+     "ea9eccb55ebd"
     ]
    },
    {
-    "title": "Van Hollen says voters want change but not fully behind Democrats",
+    "title": "Senator Van Hollen says voters want change but back Democrats cautiously",
     "section": "us",
     "topic": "us-elections",
-    "what_happened": "Senator Chris Van Hollen told a news outlet that American voters are hungry for change yet have not fully supported Democratic candidates. He made the comment ahead of the mid‑term elections.",
-    "why_it_matters": "The statement reflects voter volatility and the challenges parties face in translating desire for change into electoral gains, linking to the AQA focus on US elections and party competition.",
+    "what_happened": "Senator Chris Van Hollen warned that while American voters desire change, they have not fully supported Democratic candidates in recent elections. He made the remarks during a Senate leadership campaign.",
+    "why_it_matters": "The comment reflects electoral dynamics and party strategy, relevant to AQA study of US elections and party competition.",
     "perspectives": [
      {
-      "label": "From the Democrats",
-      "text": "Van Hollen argues the party must better connect with voters to capture the change sentiment."
+      "label": "Democratic view",
+      "text": "Van Hollen suggests the party must better connect with voter concerns to convert desire for change into votes."
      },
      {
-      "label": "From the Republicans",
-      "text": "GOP leaders claim the comment shows Democratic weakness and an opportunity for gains."
-     },
-     {
-      "label": "From the centre",
-      "text": "Political analysts suggest the split reflects broader dissatisfaction with both major parties."
+      "label": "Republican view",
+      "text": "Republicans may interpret the statement as evidence of Democratic weakness and an opportunity to gain seats."
      }
     ],
     "key_term": {
-     "term": "Mid‑term elections",
-     "definition": "US elections held halfway through a president’s four‑year term, often reshaping Congress."
+     "term": "Midterm elections",
+     "definition": "US elections held halfway through a president’s term, often reshaping congressional balance."
     },
-    "exam_use": "Reference in an essay on factors influencing voter behaviour in US elections.",
+    "exam_use": "Reference in an essay analysing factors influencing voter behaviour in US elections.",
     "sources": [
      "16b0ee8ffe8d"
     ]
    },
    {
-    "title": "States could expand voting access after Democratic wins",
+    "title": "Nikki Haley says GOP should move beyond pre‑Trump era",
     "section": "us",
-    "topic": "us-elections",
-    "what_happened": "NPR reported that Democratic victories in Arizona, Pennsylvania and Wisconsin may lead to new efforts to broaden voting rights and ballot access. Proposals include mail‑in voting and same‑day registration.",
-    "why_it_matters": "The story shows how election outcomes can drive policy changes at the state level, illustrating the federalist nature of US elections and the role of state governments in shaping democratic participation.",
+    "topic": "us-parties",
+    "what_happened": "Former UN ambassador Nikki Haley claimed the Republican Party does not want to revert to the period before Donald Trump’s presidency. She made the statement amid ongoing intra‑party debates.",
+    "why_it_matters": "The remark highlights internal party tensions and the evolution of party identity, key themes in the AQA US Parties syllabus.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Voting‑rights groups say expanded access strengthens democracy."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Conservative groups warn that broader access could increase fraud."
+      "label": "From the right",
+      "text": "Haley’s view suggests a strategic shift to broaden the party’s appeal beyond Trump’s base."
      },
      {
       "label": "From the left",
-      "text": "Progressives view the changes as correcting historic disenfranchisement."
+      "text": "Critics argue the GOP remains dominated by Trump‑aligned factions, limiting genuine change."
      }
     ],
     "key_term": {
-     "term": "Voting rights",
-     "definition": "Legal protections that ensure citizens can cast ballots without undue barriers."
+     "term": "Party realignment",
+     "definition": "A significant shift in the coalition of voters supporting a political party."
     },
-    "exam_use": "Use as a case study when comparing electoral systems and reforms in the UK and US.",
+    "exam_use": "Use as evidence when discussing contemporary challenges to party cohesion in the US.",
     "sources": [
-     "ab000e083f45"
+     "839168138ada"
     ]
    }
   ],
   "compare": {
-   "theme": "elections",
-   "uk": "Polls show cross‑party support for Labour on child poverty, influencing voter decisions ahead of the next general election.",
-   "us": "Democratic gains in key states are prompting proposals to expand voting access, potentially reshaping future elections.",
-   "insight": "Both examples illustrate how electoral outcomes can drive policy agendas, but the UK relies on national polls while the US sees change driven by state‑level reforms.",
+   "theme": "courts",
+   "uk": "The UK’s uncodified constitution limits judicial review, with courts traditionally deferring to parliamentary sovereignty.",
+   "us": "The US Supreme Court actively interprets the Constitution, as seen in the AR‑15 case, shaping national policy.",
+   "insight": "The contrast shows how different constitutional frameworks give courts varying degrees of power over policy decisions.",
    "sources": [
-    "f881975f3f20",
-    "ab000e083f45"
+    "09fb3015d365",
+    "4ad6562f1189"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The US Supreme Court case on AR‑15 bans reflects liberalism’s emphasis on individual rights balanced against collective security, echoing John Stuart Mill’s harm principle. Liberal thinkers argue that regulation is justified only when it prevents harm to others.",
+   "text": "The assisted‑dying push reflects liberalism’s emphasis on individual autonomy and personal liberty, ideas championed by thinkers like John Stuart Mill. Liberal arguments support allowing people to choose their own end‑of‑life options.",
    "sources": [
-    "09fb3015d365"
+    "ea9eccb55ebd"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which devolution debates in the UK and gun‑control litigation in the US illustrate the limits of central authority in modern democracies.",
+   "question": "Assess the extent to which courts can influence public policy in the UK and the US, using recent examples.",
    "section": "ideas",
-   "tip": "Structure your answer by comparing constitutional frameworks, then evaluate the political and judicial checks on central power in each case."
+   "tip": "Compare the US Supreme Court’s role in the AR‑15 case with the UK courts’ limited power over devolution disputes."
   }
  },
  "refs": {
@@ -187,16 +179,16 @@
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-11-29T20:50:24Z"
+   "date": "2026-11-29T22:27:24Z"
   },
-  "f881975f3f20": {
-   "id": "f881975f3f20",
-   "title": "Labour must go further in tackling child poverty, UK voters say",
-   "link": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
-   "source": "guardian",
-   "sourceName": "The Guardian",
+  "ea9eccb55ebd": {
+   "id": "ea9eccb55ebd",
+   "title": "Welsh Labour MPs back fresh push for assisted dying law",
+   "link": "https://nation.cymru/news/welsh-labour-mps-back-fresh-push-for-assisted-dying-law/",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-11-29T15:16:13Z"
+   "date": "2026-11-29T20:15:52Z"
   },
   "16b0ee8ffe8d": {
    "id": "16b0ee8ffe8d",
@@ -207,14 +199,14 @@
    "lean": "centre",
    "date": "2026-11-29T20:18:22Z"
   },
-  "ab000e083f45": {
-   "id": "ab000e083f45",
-   "title": "5 ways states could expand voting access after Democrats' election gains",
-   "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-11-29T10:00:00Z"
+  "839168138ada": {
+   "id": "839168138ada",
+   "title": "Nikki Haley says GOP does not 'want to go back to the days before Trump'",
+   "link": "https://thehill.com/homenews/campaign/6246595-haley-magas-future-after-midterms/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-11-29T19:17:19Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
