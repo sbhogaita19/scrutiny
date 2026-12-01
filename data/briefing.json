@@ -1,234 +1,255 @@
 {
- "generated_at": "2026-11-30T16:55:16Z",
+ "generated_at": "2026-12-01T07:43:06Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "AI, asylum, gun rights and childcare dominate politics today",
-  "overview": "UK ministers warn AI risks while Welsh councils scrap an asylum‑housing plan. In the US the Supreme Court will hear a key gun‑rights case and new bipartisan leaders pledge childcare funding. Across both countries parties face internal criticism.",
+  "headline": "AI safeguards, devolution push, US court split and Congress hearings dominate",
+  "overview": "Prime Minister Burnham calls for new AI rules after a cyber‑attack claim. Welsh parties demand more powers for the Senedd. In the US, the Supreme Court is divided over Title IX claims and Congress prepares to hear Nvidia CEO Jensen Huang.",
   "stories": [
    {
-    "title": "AI‑enabled DWP hack disclosed to MPs",
+    "title": "PM Burnham urges AI safeguards",
     "section": "ukgov",
     "topic": "pm-cabinet",
-    "what_happened": "The Department for Work and Pensions suffered a cyber‑attack that the government says was facilitated by artificial intelligence. Prime Minister Andy Burnham told a parliamentary liaison committee about the breach on 30 Nov.",
-    "why_it_matters": "The incident illustrates the executive’s responsibility for national security and the challenges of regulating emerging technology, a key part of the A‑level Constitution and Executive syllabus.",
+    "what_happened": "Prime Minister Andy Burnham warned that artificial intelligence could reach a ‘tipping point’ where it causes more harm than good and called for new regulatory guardrails. He linked the warning to a recent cyber‑attack on the Department for Work and Pensions that he said likely used AI tools.",
+    "why_it_matters": "The issue tests the executive’s power to intervene in emerging technology and raises questions about parliamentary oversight of regulation. It also touches on the balance between innovation and public safety, a key theme in the A‑level Constitution unit.",
     "perspectives": [
      {
-      "label": "Government view",
-      "text": "Burnham argues new AI safeguards are essential to protect public services."
+      "label": "Supporters argue",
+      "text": "Pro‑regulation groups say safeguards are essential to protect citizens and maintain trust in digital services."
      },
      {
-      "label": "Opposition view",
-      "text": "Labour MPs question whether the government acted swiftly enough to prevent the breach."
+      "label": "Critics argue",
+      "text": "Tech industry bodies warn that heavy regulation could stifle innovation and put the UK behind rivals."
      },
      {
-      "label": "Tech experts",
-      "text": "Security analysts warn that AI can both aid attackers and defenders, urging clearer legislation."
+      "label": "From the left",
+      "text": "Labour MPs stress the need for strong consumer protections and public sector investment in AI ethics."
      }
     ],
     "key_term": {
-     "term": "National security",
-     "definition": "The protection of a state’s institutions, economy and citizens from threats."
+     "term": "Regulatory guardrails",
+     "definition": "Rules designed to limit or direct the development and use of a technology."
     },
-    "exam_use": "Use as evidence of executive challenges in managing new security risks in an essay on the limits of governmental power.",
+    "exam_use": "Use as evidence in an essay on executive authority versus parliamentary scrutiny in modern policy making.",
     "sources": [
-     "92f4c18d2673"
+     "d10344a812e1",
+     "30e559957714"
     ]
    },
    {
-    "title": "Welsh councils drop one asylum‑seeker housing site",
+    "title": "Welsh parties call for greater devolution",
     "section": "ukpol",
     "topic": "devolution",
-    "what_happened": "Two proposed sites for asylum‑seeker accommodation in a Welsh seaside town were withdrawn after local councillors raised concerns. The decision was reported on 30 Nov.",
-    "why_it_matters": "The episode highlights how devolved authorities exercise powers over local services, linking to the AQA topic of devolution and the balance between UK and Welsh responsibilities.",
+    "what_happened": "Welsh Labour and Plaid Cymru jointly urged Westminster to grant Wales additional powers over justice, rail and the Crown Estate. The call was made ahead of a Senedd vote on a devolution package.",
+    "why_it_matters": "The demand illustrates how pressure groups and parties use coalition tactics to influence constitutional change. It links to the A‑level topic of devolution and the principle of subsidiarity.",
     "perspectives": [
      {
-      "label": "Local government",
-      "text": "Councillors say the sites would strain community resources."
+      "label": "Supporters argue",
+      "text": "Pro‑devolution advocates claim more powers will improve local accountability and service delivery."
      },
      {
-      "label": "Human‑rights groups",
-      "text": "Advocates argue the withdrawal undermines the UK’s international asylum obligations."
+      "label": "Critics argue",
+      "text": "Unionist voices warn that further devolution could weaken the integrity of the United Kingdom."
      },
      {
-      "label": "Welsh Government",
-      "text": "Welsh ministers stress the need for a coordinated national approach."
+      "label": "From the right",
+      "text": "Conservative commentators stress the need for fiscal responsibility before expanding powers."
      }
     ],
     "key_term": {
      "term": "Devolution",
-     "definition": "The statutory transfer of powers from the central UK government to regional bodies."
+     "definition": "The transfer of powers from a central government to regional or local bodies."
     },
-    "exam_use": "Cite as a case study of devolution tensions in an essay on the effectiveness of devolved governance.",
+    "exam_use": "Cite when discussing arguments for and against constitutional reform in the UK.",
     "sources": [
-     "a7e2c0c7a49d"
+     "ef4a4e86504e",
+     "cfc85f5b608a"
     ]
    },
    {
-    "title": "Supreme Court to hear AR‑15 ban case",
+    "title": "US Supreme Court split on Title IX sex‑discrimination case",
     "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The US Supreme Court scheduled oral arguments on a challenge to Connecticut’s ban on semi‑automatic rifles, questioning whether such bans violate the Second Amendment.",
-    "why_it_matters": "The case tests the balance between individual rights and public safety, a core issue in the US Constitution and civil‑rights components of the A‑level syllabus.",
+    "topic": "civil-rights",
+    "what_happened": "The Supreme Court appeared divided over whether a former professor and a former basketball coach could sue a state university under Title IX for sex discrimination. Oral arguments highlighted differing interpretations of the statute’s scope.",
+    "why_it_matters": "The case tests judicial interpretation of civil‑rights legislation and the Court’s role in shaping gender equality policy, relevant to the A‑level unit on US courts and civil rights.",
     "perspectives": [
      {
-      "label": "Gun‑rights advocates",
-      "text": "Argue the ban infringes on constitutional freedoms."
+      "label": "From the left",
+      "text": "Civil‑rights groups argue the decision could expand protections for women in education."
      },
      {
-      "label": "Gun‑control supporters",
-      "text": "Say the ban is a necessary measure to reduce gun violence."
+      "label": "From the right",
+      "text": "Conservative legal scholars caution that a broad reading may undermine due‑process rights for institutions."
      },
      {
-      "label": "Legal scholars",
-      "text": "Note the Court’s past rulings on the scope of the Second Amendment."
+      "label": "Critics argue",
+      "text": "Some judges worry the Court is over‑stepping its constitutional role by creating new rights."
      }
     ],
     "key_term": {
-     "term": "Second Amendment",
-     "definition": "The US constitutional provision protecting the right to keep and bear arms."
+     "term": "Title IX",
+     "definition": "A federal law prohibiting sex‑based discrimination in any education program receiving federal funds."
     },
-    "exam_use": "Reference in an essay evaluating how courts interpret constitutional rights versus public interest.",
+    "exam_use": "Use as a case study when analysing judicial activism versus restraint in US courts.",
     "sources": [
-     "23452c5f5351"
+     "38f005930364"
     ]
    },
    {
-    "title": "Bipartisan US leaders pledge childcare funding",
+    "title": "Congress prepares for Nvidia CEO testimony",
     "section": "us",
-    "topic": "us-parties",
-    "what_happened": "Newly elected leaders from both major US parties announced plans to increase funding for early childhood education, despite a Republican president’s veto power.",
-    "why_it_matters": "The pledge illustrates party competition and policy‑making under a divided government, relevant to the AQA study of US parties and the executive‑legislative relationship.",
+    "topic": "congress",
+    "what_happened": "Nvidia CEO Jensen Huang is scheduled to appear before multiple House and Senate committees to answer questions about alleged espionage and the security of semiconductor exports. Lawmakers view the hearing as a test of US tech policy.",
+    "why_it_matters": "The hearing highlights congressional oversight of national security and the tension between industry interests and security concerns, linking to the A‑level theme of US legislative powers and pressure groups.",
     "perspectives": [
      {
-      "label": "Democratic supporters",
-      "text": "Welcome the focus on families and argue it will reduce inequality."
+      "label": "Supporters argue",
+      "text": "National security advocates say rigorous questioning is needed to protect critical technology."
      },
      {
-      "label": "Republican critics",
-      "text": "Warn that funding could increase federal spending and require higher taxes."
+      "label": "Critics argue",
+      "text": "Tech industry representatives warn that aggressive scrutiny could harm innovation and competitiveness."
      },
      {
-      "label": "Policy analysts",
-      "text": "Suggest implementation will depend on congressional negotiations."
+      "label": "From the left",
+      "text": "Progressive lawmakers stress the need for stronger export controls to prevent human rights abuses."
      }
     ],
     "key_term": {
-     "term": "Veto power",
-     "definition": "The president’s constitutional right to reject legislation passed by Congress."
+     "term": "Congressional oversight",
+     "definition": "The power of legislative committees to monitor and investigate executive actions and private sector activities."
     },
-    "exam_use": "Use as evidence of inter‑party dynamics and executive checks in an essay on US political institutions.",
+    "exam_use": "Reference when discussing the checks and balances between the US executive, legislature and private sector.",
     "sources": [
-     "dfd92b0ac9d9"
+     "ef43a4542bb6",
+     "da9a5c3ce5c3"
     ]
    },
    {
-    "title": "Union warns pay cuts could halt government services",
-    "section": "ukpol",
-    "topic": "pressure",
-    "what_happened": "The Prospect union warned that real‑terms reductions in public‑sector pay would cripple essential government functions, speaking on 30 Nov.",
-    "why_it_matters": "The statement shows how pressure groups attempt to influence fiscal policy, a key theme in the AQA Pressure Groups unit.",
+    "title": "Melania Trump unveils White House Christmas display",
+    "section": "us",
+    "topic": "president",
+    "what_happened": "First Lady Melania Trump presented a White House Christmas decoration featuring patriotic themes, tributes to Gold Star families and references to America’s 250th anniversary. The display was broadcast on national television.",
+    "why_it_matters": "Presidential symbolism can shape public perception of national identity and values, a point examined in the A‑level study of the US presidency and political communication.",
     "perspectives": [
      {
-      "label": "Union perspective",
-      "text": "Argues pay cuts would demotivate staff and degrade public services."
+      "label": "Supporters argue",
+      "text": "Supporters say the display reinforces national unity and honors military families."
      },
      {
-      "label": "Government view",
-      "text": "Maintains fiscal restraint is necessary to control public spending."
+      "label": "Critics argue",
+      "text": "Opponents claim the emphasis on patriotism masks policy controversies of the administration."
      },
      {
-      "label": "Economic commentators",
-      "text": "Debate the trade‑off between wage growth and budgetary limits."
+      "label": "From the right",
+      "text": "Conservative commentators praise the celebration of American heritage."
      }
     ],
     "key_term": {
-     "term": "Pressure group",
-     "definition": "An organised group that seeks to influence public policy without seeking electoral office."
+     "term": "Political symbolism",
+     "definition": "Use of images, rituals or events to convey political messages and values."
     },
-    "exam_use": "Cite when discussing the impact of interest groups on policy outcomes in a UK politics essay.",
+    "exam_use": "Use as an example of how presidents use symbolic actions to influence public opinion.",
     "sources": [
-     "5fffe9b6790b"
+     "2338e5fdd520"
     ]
    }
   ],
   "compare": {
-   "theme": "parties",
-   "uk": "Welsh Labour MPs are pushing for assisted‑dying legislation, showing intra‑party activism on social issues.",
-   "us": "US parties are negotiating childcare funding despite presidential veto power, highlighting bipartisan policy competition.",
-   "insight": "Both cases reveal how parties can drive policy change from within, but the UK example operates inside a parliamentary party system while the US example must navigate a separation of powers.",
+   "theme": "courts",
+   "uk": "The UK Supreme Court has not yet ruled on AI‑related liability, reflecting a cautious approach to emerging technology within existing legal frameworks.",
+   "us": "The US Supreme Court is actively hearing a Title IX case, showing a willingness to interpret civil‑rights statutes in new contexts.",
+   "insight": "The contrast shows differing judicial engagement: the US court is shaping policy on contemporary issues, while the UK court remains more restrained, highlighting variations in judicial activism.",
    "sources": [
-    "ea9eccb55ebd",
-    "dfd92b0ac9d9"
+    "38f005930364",
+    "d10344a812e1"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The US childcare pledge reflects liberalism’s emphasis on individual opportunity and state‑provided education, echoing John Stuart Mill’s ideas. The UK AI‑security concerns illustrate liberalism’s call for balancing innovation with safeguards for personal liberty.",
+   "text": "Burnham’s call for AI safeguards reflects liberalism’s emphasis on protecting individual rights and preventing harm through state regulation, echoing John Stuart Mill’s harm principle. Critics who oppose regulation invoke a liberal focus on market freedom and minimal state interference.",
    "sources": [
-    "dfd92b0ac9d9",
-    "92f4c18d2673"
+    "d10344a812e1",
+    "30e559957714"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which pressure groups can influence government policy in the UK and the US.",
-   "section": "ukpol | us",
-   "tip": "Compare the Prospect union’s pay‑cut warning with US childcare lobbying, linking each to the relevant political institutions."
+   "question": "Assess the extent to which the UK executive can influence regulation of emerging technologies, using recent statements by the Prime Minister as evidence.",
+   "section": "ukgov",
+   "tip": "Structure your answer by defining executive power, analysing the PM’s statements, and evaluating parliamentary and judicial checks."
   }
  },
  "refs": {
-  "92f4c18d2673": {
-   "id": "92f4c18d2673",
-   "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
-   "link": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-11-30T15:45:27Z"
+  "d10344a812e1": {
+   "id": "d10344a812e1",
+   "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+   "link": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
+   "lean": "centre",
+   "date": "2026-12-01T01:21:27Z"
   },
-  "a7e2c0c7a49d": {
-   "id": "a7e2c0c7a49d",
-   "title": "One of two asylum seeker housing plans withdrawn, councillors claim",
-   "link": "https://nation.cymru/news/one-of-two-asylum-seeker-housing-plans-withdrawn-councillors-claim/",
+  "30e559957714": {
+   "id": "30e559957714",
+   "title": "Burnham warns AI could cause ‘significant harm’ without new rules",
+   "link": "https://nation.cymru/news/burnham-warns-ai-could-cause-significant-harm-without-new-rules/",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-11-30T15:02:05Z"
+   "date": "2026-11-30T15:20:22Z"
   },
-  "23452c5f5351": {
-   "id": "23452c5f5351",
-   "title": "Court to hear major gun-rights case on whether AR-15s and similar semiautomatic rifles can be banned",
-   "link": "https://www.scotusblog.com/2026/11/court-to-hear-major-gun-rights-case-on-whether-ar-15s-and-similar-semiautomatic-rifles-can-be-ba/",
+  "ef4a4e86504e": {
+   "id": "ef4a4e86504e",
+   "title": "Welsh Labour to join Plaid Cymru call for more devolution in Senedd vote",
+   "link": "https://www.bbc.co.uk/news/articles/cm9q81y0l7deo?at_medium=RSS&at_campaign=rss",
+   "source": "bbcwales",
+   "sourceName": "BBC Wales",
+   "lean": "centre",
+   "date": "2026-11-30T23:02:23Z"
+  },
+  "cfc85f5b608a": {
+   "id": "cfc85f5b608a",
+   "title": "Ex-Labour adviser in alleged China spying scandal arrested for 'breaching Official Secrets Act'",
+   "link": "https://www.bbc.co.uk/news/articles/cm20q9v7q094o?at_medium=RSS&at_campaign=rss",
+   "source": "bbcwales",
+   "sourceName": "BBC Wales",
+   "lean": "centre",
+   "date": "2026-11-30T17:13:41Z"
+  },
+  "38f005930364": {
+   "id": "38f005930364",
+   "title": "Court appears divided on whether school employees may sue for sex discrimination under Title IX",
+   "link": "https://www.scotusblog.com/2026/11/court-appears-divided-on-whether-school-employees-may-sue-for-sex-discrimination-under-title-ix/",
    "source": "scotusblog",
    "sourceName": "SCOTUSblog",
    "lean": "non-partisan",
-   "date": "2026-11-30T14:30:00Z"
+   "date": "2026-12-01T00:16:43Z"
   },
-  "dfd92b0ac9d9": {
-   "id": "dfd92b0ac9d9",
-   "title": "Bipartisan candidates campaigned on childcare funding. Now that they've won, can they deliver?",
-   "link": "https://www.pbs.org/newshour/nation/bipartisan-candidates-campaigned-on-childcare-funding-now-that-theyve-won-can-they-deliver",
+  "ef43a4542bb6": {
+   "id": "ef43a4542bb6",
+   "title": "Nvidia CEO testimony and shutdown fight highlight busy week for Congress",
+   "link": "https://www.pbs.org/newshour/show/nvidia-ceo-testimony-and-shutdown-fight-highlight-busy-week-for-congress",
    "source": "pbs",
    "sourceName": "PBS NewsHour",
    "lean": "centre",
-   "date": "2026-11-30T16:41:32Z"
+   "date": "2026-11-30T23:45:45Z"
   },
-  "5fffe9b6790b": {
-   "id": "5fffe9b6790b",
-   "title": "Unions draw new battle line for Burnham over state workers’ pay",
-   "link": "https://www.politico.eu/article/andy-burnham-union-backlash-over-public-sector-pay-cuts/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "source": "politicoeu",
-   "sourceName": "Politico Europe",
+  "da9a5c3ce5c3": {
+   "id": "da9a5c3ce5c3",
+   "title": "Congress must Ignore memes and ask tough questions of Jensen Huang",
+   "link": "https://thehill.com/opinion/national-security/6246437-jensen-huang-testimony-chip-sales/",
+   "source": "thehill",
+   "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-11-30T15:41:48Z"
+   "date": "2026-11-30T14:30:00Z"
   },
-  "ea9eccb55ebd": {
-   "id": "ea9eccb55ebd",
-   "title": "Welsh Labour MPs back fresh push for assisted dying law",
-   "link": "https://nation.cymru/news/welsh-labour-mps-back-fresh-push-for-assisted-dying-law/",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-11-29T20:15:52Z"
+  "2338e5fdd520": {
+   "id": "2338e5fdd520",
+   "title": "Watch: Melania Trump unveils White House Christmas decorations",
+   "link": "https://www.bbc.co.uk/news/videos/c3qj5w2d41qno?at_medium=RSS&at_campaign=rss",
+   "source": "bbcus",
+   "sourceName": "BBC News (US)",
+   "lean": "centre",
+   "date": "2026-11-30T16:39:28Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
