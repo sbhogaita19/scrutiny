@@ -1,236 +1,205 @@
 {
- "generated_at": "2026-12-02T06:55:05Z",
+ "generated_at": "2026-12-03T09:02:02Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "US Senate leadership, UK devolution debates and Supreme Court cases dominate",
-  "overview": "Senate Democrats re‑elect Chuck Schumer as leader while UK officials grapple with language policy in Wales and devolution tensions. In the US, the Supreme Court hears high‑profile cases on gun rights and alcohol fines.",
+  "headline": "US court split on gun bans; UK Parliament bans smart glasses",
+  "overview": "The US Supreme Court is divided over AR‑15 bans, while UK Parliament moves to ban smart glasses for security. In Westminster, devolution talks continue and US Congress wrestles with tech oversight.",
   "stories": [
    {
-    "title": "Schumer retains Senate Democratic leadership",
+    "title": "Supreme Court split on AR‑15 bans",
     "section": "us",
-    "topic": "us-parties",
-    "what_happened": "Senator Chuck Schumer was re‑elected as Senate Democratic leader, defeating challenger Chris Van Hollen. The vote confirms his role as majority leader for the 120th Congress.",
-    "why_it_matters": "The story illustrates party leadership selection, a key element of US party politics. It shows how internal contests can shape legislative agendas and party cohesion.",
+    "topic": "us-courts",
+    "what_happened": "The US Supreme Court appears divided on whether bans on AR‑15‑style semiautomatic rifles violate the Second Amendment. The debate references the 2008 Heller decision that affirmed an individual right to keep and bear arms.",
+    "why_it_matters": "The case tests the balance between public safety and constitutional rights, a core issue in US constitutional law. It illustrates how judicial interpretation can reshape policy.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Democrats say Schumer’s experience ensures stability and effective opposition to Republican policies."
+      "text": "Pro‑gun‑control groups say the bans are necessary to curb mass shootings and protect public safety."
      },
      {
       "label": "Critics argue",
-      "text": "Progressives claim his leadership is too moderate and blocks more ambitious reforms."
-     },
-     {
-      "label": "From the right",
-      "text": "Republicans view his re‑election as a signal that the Senate will continue to block their agenda."
+      "text": "Second‑amendment advocates contend the bans infringe on a fundamental liberty guaranteed by the Constitution."
      }
     ],
     "key_term": {
-     "term": "Party leadership",
-     "definition": "The process by which a political party selects its senior officials to direct strategy and legislative action."
+     "term": "Second Amendment",
+     "definition": "The part of the US Constitution that protects an individual's right to keep and bear arms."
     },
-    "exam_use": "Use as evidence in an essay on how party structures influence policy outcomes in the US Congress.",
+    "exam_use": "Use as evidence in an essay on judicial review and constitutional interpretation in US politics.",
     "sources": [
-     "e9ae6eea5b8b",
-     "1c731f5b0621"
+     "24cf1ac2fb00"
     ]
    },
    {
-    "title": "UK emergency alert language under review",
+    "title": "Smart glasses banned in Parliament",
     "section": "ukgov",
-    "topic": "devolution",
-    "what_happened": "Prime Minister Andy Burnham said he will reconsider whether English should be the first language used in Wales for emergency mobile alerts. The proposal follows concerns about inclusivity and practicality.",
-    "why_it_matters": "The issue highlights the balance between UK‑wide policies and devolved powers in Wales. It connects to debates on the extent of devolution and national identity.",
+    "topic": "parliament",
+    "what_happened": "Parliament announced a ban on smart glasses inside the building for security reasons. Officials said the measure protects the safety of staff and visitors.",
+    "why_it_matters": "The decision highlights parliamentary sovereignty and the government's role in setting security policy for democratic institutions. It also raises questions about technology regulation.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Welsh officials say prioritising English could speed alerts to the majority of residents."
+      "text": "Security officials claim the ban prevents espionage and protects confidential discussions."
      },
      {
       "label": "Critics argue",
-      "text": "Welsh language advocates claim it undermines the status of Welsh and devolution commitments."
+      "text": "Tech libertarians warn the ban may set a precedent for excessive surveillance and limit innovation."
+     }
+    ],
+    "key_term": {
+     "term": "Parliamentary sovereignty",
+     "definition": "The principle that Parliament can make or unmake any law and is not bound by any other body."
+    },
+    "exam_use": "Cite in an essay on the powers and limits of the UK Parliament.",
+    "sources": [
+     "16b43a12c03c"
+    ]
+   },
+   {
+    "title": "PM to meet Stormont ministers on budget",
+    "section": "ukgov",
+    "topic": "devolution",
+    "what_happened": "The Prime Minister is expected to meet Stormont ministers to discuss the UK budget, focusing on public‑sector pay. Sinn Féin and the DUP see the talks as an opportunity for a beneficial resolution.",
+    "why_it_matters": "The meeting illustrates intergovernmental relations within the UK’s devolved system and the challenges of fiscal coordination. It shows how devolution affects policy implementation.",
+    "perspectives": [
+     {
+      "label": "From the unionist view",
+      "text": "The DUP hopes the talks will secure better pay for Northern Irish workers."
      },
      {
-      "label": "From the left",
-      "text": "Labour‑aligned groups view the debate as a test of cultural equality within the UK."
+      "label": "From the nationalist view",
+      "text": "Sinn Féin sees the meeting as a chance to negotiate greater fiscal autonomy."
      }
     ],
     "key_term": {
      "term": "Devolution",
      "definition": "The statutory transfer of powers from the central UK government to regional administrations."
     },
-    "exam_use": "Cite when discussing the limits of UK central authority versus devolved competencies.",
+    "exam_use": "Use as evidence when discussing the strengths and weaknesses of the UK’s devolved governance.",
     "sources": [
-     "f9be06ceae77"
+     "96e66b2a212e"
     ]
    },
    {
-    "title": "Supreme Court to hear AR‑15 ban case",
+    "title": "Congress scrutinises Nvidia CEO",
     "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The US Supreme Court scheduled arguments on whether state bans on AR‑15 rifles violate the Second Amendment. The case could set a precedent on gun‑control legislation.",
-    "why_it_matters": "It illustrates judicial review of constitutional rights, a core topic in US government studies. The decision may reshape the balance between individual rights and public safety.",
+    "topic": "congress",
+    "what_happened": "US lawmakers will question Nvidia CEO Jensen Huang at a livestreamed public hearing after a senior lawyer contradicted his statements. The hearing follows broader concerns about AI and tech regulation.",
+    "why_it_matters": "The hearing reflects congressional oversight of the tech sector and the growing political relevance of AI. It demonstrates how legislative bodies can influence corporate behaviour.",
     "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Gun‑rights groups say the ban infringes on constitutional freedoms."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Gun‑control advocates argue the ban is a reasonable regulation to reduce mass shootings."
-     },
      {
       "label": "From the left",
-      "text": "Progressive commentators view the case as an opportunity to strengthen public‑health protections."
-     }
-    ],
-    "key_term": {
-     "term": "Second Amendment",
-     "definition": "The US constitutional provision protecting the right to keep and bear arms."
-    },
-    "exam_use": "Use as a case study when evaluating the role of the courts in interpreting constitutional rights.",
-    "sources": [
-     "4e5da634b9c2"
-    ]
-   },
-   {
-    "title": "UK parliament debate on Northern Ireland Troubles legislation",
-    "section": "ukpol",
-    "topic": "parliament",
-    "what_happened": "A Conservative amendment sought to delay legislation addressing the legacy of the Northern Ireland Troubles, prompting criticism from victims’ families. The amendment was debated in the House of Lords.",
-    "why_it_matters": "The episode shows how parliamentary procedures can affect policy on sensitive historical issues. It also reflects party strategies in managing regional concerns.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Tories claim the delay allows for better scrutiny and prevents rushed law‑making."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Victims’ groups say any delay harms reconciliation and justice."
+      "text": "Progressive legislators argue stronger regulation is needed to protect jobs and privacy."
      },
      {
       "label": "From the right",
-      "text": "Unionist parties view the amendment as protecting Northern Ireland’s stability."
+      "text": "Pro‑business members claim the hearing could stifle innovation and competitiveness."
      }
     ],
     "key_term": {
-     "term": "Amendment",
-     "definition": "A formal change proposed to a bill during parliamentary debate."
+     "term": "Congressional oversight",
+     "definition": "The power of Congress to monitor, investigate, and influence the actions of the executive and private sectors."
     },
-    "exam_use": "Reference when analysing how parliamentary scrutiny influences legislation on contentious issues.",
+    "exam_use": "Reference in an essay on US legislative functions and pressure groups.",
     "sources": [
-     "b79197415ac2"
+     "ad1c1e1c2f99"
     ]
    },
    {
-    "title": "US Supreme Court split over Alaska alcohol‑plane fine",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The Supreme Court heard arguments on whether confiscating a plane for carrying alcohol to a dry Alaskan village constituted an excessive fine. Justices appeared divided on the legal standards.",
-    "why_it_matters": "The case tests the limits of federal enforcement powers and property rights, linking to constitutional interpretation. It also shows how the Court can influence local governance.",
+    "title": "Unison and Unite oppose 50% turnout rule",
+    "section": "ukpol",
+    "topic": "pressure",
+    "what_happened": "Trade union leaders warned that a proposed 50% turnout rule for public‑sector pay strikes could block industrial action over a potential 2027 pay cut. They are lobbying the business secretary to scrap the rule.",
+    "why_it_matters": "The dispute highlights the role of pressure groups in shaping labour policy and the balance between workers’ rights and government control of industrial action.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "The government says the fine deters illegal alcohol distribution in dry communities."
+      "label": "From the unions",
+      "text": "Unions argue the rule undermines democratic participation and weakens collective bargaining."
      },
      {
-      "label": "Critics argue",
-      "text": "Civil‑liberties groups contend the penalty is disproportionate and violates due process."
-     },
-     {
-      "label": "From the left",
-      "text": "Progressive voices view the case as highlighting over‑reach in remote Indigenous areas."
+      "label": "From the government",
+      "text": "The business secretary says the rule ensures that strikes have sufficient public support before disrupting services."
      }
     ],
     "key_term": {
-     "term": "Due process",
-     "definition": "Legal requirement that the state must respect all legal rights owed to a person."
+     "term": "Pressure group",
+     "definition": "An organised group that seeks to influence public policy without seeking electoral office."
     },
-    "exam_use": "Useful for essays on the role of the US courts in balancing individual rights with regulatory aims.",
+    "exam_use": "Use as a case study in an essay on interest groups and their impact on UK politics.",
     "sources": [
-     "a4d655499dad"
+     "799e1d9f2a76"
     ]
    }
   ],
   "compare": {
-   "theme": "courts",
-   "uk": "UK courts interpret statutes and can be overridden by Parliament under parliamentary sovereignty.",
-   "us": "US courts, especially the Supreme Court, can strike down legislation that conflicts with the Constitution.",
-   "insight": "The contrast shows differing balances of power: the UK favours legislative supremacy, while the US embeds judicial review as a constitutional check.",
+   "theme": "executives",
+   "uk": "The UK Prime Minister leads the executive, appoints the cabinet and is accountable to Parliament, reflecting parliamentary sovereignty.",
+   "us": "The US President heads the executive, appoints cabinet members subject to Senate approval, and operates under a system of checks and balances.",
+   "insight": "The contrast shows how the UK blends executive power with legislative oversight, whereas the US separates them more distinctly, affecting policy speed and accountability.",
    "sources": [
-    "b79197415ac2",
-    "4e5da634b9c2",
-    "a4d655499dad"
+    "96e66b2a212e",
+    "24cf1ac2fb00"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "Schumer's re‑election reflects liberal democratic principles of representative leadership and party cohesion, echoing John Locke's ideas of consent and accountable governance. The US Supreme Court debates on gun rights also engage liberal concerns about individual liberty versus collective security.",
+   "text": "Liberalism stresses individual rights and limited government interference; the US gun‑rights debate and the UK smart‑glasses ban both test how far the state should restrict personal freedoms for collective security, echoing thinkers like John Locke.",
    "sources": [
-    "e9ae6eea5b8b",
-    "4e5da634b9c2"
+    "24cf1ac2fb00",
+    "16b43a12c03c"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which party leadership elections influence policy outcomes in the US Senate.",
-   "section": "us",
-   "tip": "Outline the leadership selection process, cite Schumer’s re‑election, and evaluate its impact on legislative priorities."
+   "question": "Assess the extent to which judicial decisions can shape public policy in the United States and the United Kingdom.",
+   "section": "ideas",
+   "tip": "Compare the US Supreme Court’s role in interpreting the Constitution with the UK’s lack of a codified constitution and the impact of parliamentary sovereignty."
   }
  },
  "refs": {
-  "e9ae6eea5b8b": {
-   "id": "e9ae6eea5b8b",
-   "title": "Eyeing ‘ambitious’ goals, Senate Democrats stay with Schumer as leader",
-   "link": "https://www.csmonitor.com/USA/Politics/2026/1201/schumer-democrats-senate?icid=rss",
-   "source": "csm",
-   "sourceName": "Christian Science Monitor",
-   "lean": "centre",
-   "date": "2026-12-01T21:47:44Z"
+  "24cf1ac2fb00": {
+   "id": "24cf1ac2fb00",
+   "title": "Supreme Court appears divided over whether bans on AR-15-style semiautomatic rifles violate the Second Amendment",
+   "link": "https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/",
+   "source": "scotusblog",
+   "sourceName": "SCOTUSblog",
+   "lean": "non-partisan",
+   "date": "2026-12-02T19:15:58Z"
   },
-  "1c731f5b0621": {
-   "id": "1c731f5b0621",
-   "title": "Live updates: Schumer beats Van Hollen to lead Senate Dems; House passes permitting reform bill",
-   "link": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/",
-   "source": "thehill",
-   "sourceName": "The Hill",
+  "16b43a12c03c": {
+   "id": "16b43a12c03c",
+   "title": "Smart glasses to be banned in Parliament over security concerns",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5xg1075nko?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
    "lean": "centre",
-   "date": "2026-12-01T23:51:08Z"
+   "date": "2026-12-02T19:29:27Z"
   },
-  "f9be06ceae77": {
-   "id": "f9be06ceae77",
-   "title": "Emergency alerts to mobiles should be sent in English first, PM indicates",
-   "link": "https://www.bbc.co.uk/news/articles/c6jeqkq7jxx7o?at_medium=RSS&at_campaign=rss",
-   "source": "bbcwales",
-   "sourceName": "BBC Wales",
+  "96e66b2a212e": {
+   "id": "96e66b2a212e",
+   "title": "PM expected to meet Stormont ministers over budget",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
+   "source": "bbcni",
+   "sourceName": "BBC Northern Ireland",
    "lean": "centre",
-   "date": "2026-12-01T10:52:51Z"
+   "date": "2026-12-03T08:43:06Z"
   },
-  "4e5da634b9c2": {
-   "id": "4e5da634b9c2",
-   "title": "Supreme Court to weigh whether AR-15 bans violate Second Amendment",
-   "link": "https://www.pbs.org/newshour/show/supreme-court-to-weigh-whether-ar-15-bans-violate-second-amendment",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
+  "ad1c1e1c2f99": {
+   "id": "ad1c1e1c2f99",
+   "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "source": "bbcus",
+   "sourceName": "BBC News (US)",
    "lean": "centre",
-   "date": "2026-12-01T23:25:32Z"
+   "date": "2026-12-03T05:14:35Z"
   },
-  "b79197415ac2": {
-   "id": "b79197415ac2",
-   "title": "Tory amendment risks scuppering Northern Ireland Troubles legislation",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/01/tory-amendment-risks-scuppering-northern-ireland-troubles-legislation",
+  "799e1d9f2a76": {
+   "id": "799e1d9f2a76",
+   "title": "Scrap 50% turnout rule for public sector pay strike, business secretary told",
+   "link": "https://www.theguardian.com/politics/2026/dec/02/union-leaders-urge-business-secretary-to-scrap-strict-strike-ballot-requirements",
    "source": "guardian",
    "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-12-01T17:09:29Z"
-  },
-  "a4d655499dad": {
-   "id": "a4d655499dad",
-   "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-12-01T23:33:52Z"
+   "date": "2026-12-03T08:37:38Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
