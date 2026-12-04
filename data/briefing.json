@@ -1,37 +1,66 @@
 {
- "generated_at": "2026-12-04T15:57:17Z",
+ "generated_at": "2026-12-04T23:55:26Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Trump backs Nvidia CEO as US Congress grills tech ties",
-  "overview": "President Trump defended Jensen Huang after a contentious Senate hearing, while a US judge blocked a voter‑approved ban on transgender girls in sports. In the UK, Labour MPs face electoral danger and Welsh campaigners push for devolved broadcasting powers.",
+  "headline": "Key political moves in UK and US spark debate",
+  "overview": "Today's headlines show the UK government unlocking miners' pensions, Welsh campaigners seeking devolved broadcasting powers, and US courts and Congress tackling transgender sports, stock‑trading rules and campaign finance. These developments illustrate ongoing tensions over policy, rights and party politics.",
   "stories": [
    {
-    "title": "Trump defends Nvidia CEO",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "President Trump said chips are \"the most powerful weapon\" and urged protection for Nvidia CEO Jensen Huang after his testimony before Congress. The hearing focused on national security concerns about Chinese influence.",
-    "why_it_matters": "The episode illustrates the interaction between the executive and legislative branches in US politics and the role of party politics in shaping policy debates. It also shows how political leaders frame economic issues as matters of security.",
+    "title": "Chancellor releases miners' pension fund",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "The Treasury announced a £1.2 billion release from a historic miners’ pension pot after years of campaigning. Over 100,000 former miners will receive increased pension payments.",
+    "why_it_matters": "The move highlights executive decision‑making and the role of the Cabinet in addressing legacy welfare issues, linking to the A‑level focus on the Prime Minister and Cabinet. It also raises questions about fiscal policy and social justice.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Trump’s supporters say defending tech leaders safeguards innovation and national security."
+      "text": "The release corrects a historic injustice and demonstrates effective government action."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents claim the defence masks concerns about corporate influence and Chinese ties."
+      "text": "Some claim the payout is fiscally irresponsible and sets a costly precedent."
      },
      {
-      "label": "From the right",
-      "text": "Conservatives view the stance as a defence of free‑market competitiveness."
+      "label": "From the left",
+      "text": "Labour sees it as a partial remedy but urges broader pension reforms."
      }
     ],
     "key_term": {
-     "term": "Executive‑legislative relations",
-     "definition": "The ways in which the President and Congress interact and influence each other."
+     "term": "Cabinet",
+     "definition": "The senior group of ministers headed by the Prime Minister who make key policy decisions."
     },
-    "exam_use": "Use as evidence in an essay on the US executive’s use of rhetoric to influence legislative oversight.",
+    "exam_use": "Use as evidence of executive power in an essay on the Cabinet’s role in welfare policy.",
     "sources": [
-     "cbe6a091e3bb"
+     "b6d9b06a04c8"
+    ]
+   },
+   {
+    "title": "Welsh language campaigners petition for broadcasting powers",
+    "section": "ukpol",
+    "topic": "pressure",
+    "what_happened": "Welsh language activists presented a petition to the UK Government calling for devolved control over broadcasting and communications. They argue current arrangements threaten the Welsh language.",
+    "why_it_matters": "The case illustrates how pressure groups seek policy change and the interaction between devolution and central government, key topics in the A‑level syllabus on pressure groups and devolution.",
+    "perspectives": [
+     {
+      "label": "Campaigners argue",
+      "text": "Devolved powers are essential to protect Welsh culture and language."
+     },
+     {
+      "label": "Government response",
+      "text": "The UK Government cautions that further devolution could fragment national media regulation."
+     },
+     {
+      "label": "From the right",
+      "text": "Some argue that existing UK-wide frameworks already safeguard minority languages."
+     }
+    ],
+    "key_term": {
+     "term": "Devolution",
+     "definition": "The statutory transfer of powers from the central UK government to regional administrations."
+    },
+    "exam_use": "Cite as an example of pressure‑group influence on devolution policy in a comparative essay.",
+    "sources": [
+     "f3b91a2afa38"
     ]
    },
    {
@@ -39,113 +68,84 @@
     "section": "us",
     "topic": "us-courts",
     "what_happened": "A King County Superior Court judge issued a preliminary injunction halting a voter‑approved ban on transgender girls competing in girls’ sports. The ruling pauses enforcement pending further review.",
-    "why_it_matters": "The case highlights judicial review of voter‑initiated laws and the tension between civil‑rights protections and majority rule, key themes in US constitutional politics.",
+    "why_it_matters": "The case shows judicial review of state legislation affecting civil rights, linking to A‑level study of the US courts and the balance between popular vote and constitutional protections.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents say the ban protects fairness in women’s sports."
+      "text": "The ban protects fairness in women’s sports."
      },
      {
       "label": "Critics argue",
-      "text": "Civil‑rights groups argue it discriminates against transgender youth."
+      "text": "The ban discriminates against transgender youth and violates equal protection."
      },
      {
       "label": "From the left",
-      "text": "Progressive voices view the injunction as upholding equality rights."
+      "text": "Civil‑rights groups see the injunction as safeguarding minority rights."
      }
     ],
     "key_term": {
      "term": "Preliminary injunction",
      "definition": "A court order that temporarily stops a law or action until a full hearing can be held."
     },
-    "exam_use": "Cite in an essay on the role of the judiciary in protecting minority rights in the US.",
+    "exam_use": "Use to illustrate judicial checks on state legislation in a court‑powers essay.",
     "sources": [
      "a2ebb530ff3c"
     ]
    },
    {
-    "title": "Labour MPs most at risk as energy costs rise",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "Research identified senior Labour MPs, including the Home Secretary, as most vulnerable to losing their seats amid soaring energy prices. Voter dissatisfaction is linked to the party’s handling of the cost‑of‑living crisis.",
-    "why_it_matters": "The story illustrates electoral accountability and the impact of policy performance on party support, central to the AQA study of parties and elections.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Labour supporters claim the analysis ignores broader economic factors beyond the party’s control."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents say the findings show Labour’s failure to protect voters from rising bills."
-     },
-     {
-      "label": "From the centre",
-      "text": "Political analysts note the data reflects shifting voter priorities in a volatile economy."
-     }
-    ],
-    "key_term": {
-     "term": "Electoral volatility",
-     "definition": "The degree to which voter support for parties changes between elections."
-    },
-    "exam_use": "Use as evidence when discussing how economic issues influence party fortunes in the UK.",
-    "sources": [
-     "a21c71c1b750"
-    ]
-   },
-   {
-    "title": "Welsh campaigners seek devolved broadcasting powers",
-    "section": "ukgov",
-    "topic": "devolution",
-    "what_happened": "Welsh language campaigners presented a petition to the UK Government asking for broadcasting and communications powers to be transferred to Wales. They argue this will protect Welsh media culture.",
-    "why_it_matters": "The petition demonstrates how devolution allows regions to seek greater control over policy areas, a key concept in the UK constitution syllabus.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Campaigners say devolved powers will safeguard the Welsh language."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Some UK officials warn it could fragment national media regulation."
-     },
-     {
-      "label": "From the left",
-      "text": "Left‑leaning groups view it as a step towards greater regional autonomy."
-     }
-    ],
-    "key_term": {
-     "term": "Devolution",
-     "definition": "The statutory transfer of powers from the central government to regional administrations."
-    },
-    "exam_use": "Reference in an essay on the constitutional implications of devolved competencies in the UK.",
-    "sources": [
-     "f3b91a2afa38"
-    ]
-   },
-   {
-    "title": "Trump‑aligned super PAC spends $471m on midterms",
+    "title": "House GOP seeks to curb stock trading by officials",
     "section": "us",
-    "topic": "us-parties",
-    "what_happened": "The MAGA Inc. super PAC spent over $470 million on the 2026 US midterm elections, the largest single‑cycle expenditure to date. Despite the spending, Republicans lost control of both chambers.",
-    "why_it_matters": "The story shows the influence of money in US elections and the role of independent expenditure groups, linking to the AQA focus on parties and elections.",
+    "topic": "us-courts",
+    "what_happened": "House Republicans plan to introduce legislation restricting stock‑trading activities of members of Congress and Supreme Court justices. The bill aims to prevent conflicts of interest.",
+    "why_it_matters": "The proposal touches on the separation of powers and ethical standards for the executive and judiciary, relevant to the A‑level focus on the US Constitution and checks and balances.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents claim the spending reflects robust democratic participation."
+      "text": "Restrictions will restore public trust in government institutions."
      },
      {
       "label": "Critics argue",
-      "text": "Critics argue it skews political competition in favour of wealthy interests."
+      "text": "The measure may over‑reach and infringe on personal freedoms."
      },
      {
       "label": "From the right",
-      "text": "Conservative commentators view the loss as a failure of strategy, not spending."
+      "text": "Some Republicans view it as a political tactic rather than a genuine reform."
+     }
+    ],
+    "key_term": {
+     "term": "Conflict of interest",
+     "definition": "A situation where personal interests could improperly influence official duties."
+    },
+    "exam_use": "Reference when discussing legislative attempts to regulate ethical conduct of officials.",
+    "sources": [
+     "70e2806774e7"
+    ]
+   },
+   {
+    "title": "Trump‑aligned super PAC spends $471 m on midterms",
+    "section": "us",
+    "topic": "us-parties",
+    "what_happened": "The MAGA Inc. super PAC, linked to former President Donald Trump, spent over $470 million on the 2026 midterm elections. Despite the spending, Republicans lost control of both chambers.",
+    "why_it_matters": "The story highlights the role of money in US party politics and electoral outcomes, a core component of the A‑level curriculum on parties and elections.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Heavy spending is necessary to compete in modern campaigns."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Excessive spending undermines democratic equality."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressives call for campaign‑finance reform to limit super‑PAC influence."
      }
     ],
     "key_term": {
      "term": "Super PAC",
-     "definition": "An independent political committee that can raise unlimited funds to influence elections."
+     "definition": "An independent political committee that can raise unlimited funds but cannot coordinate directly with candidates."
     },
-    "exam_use": "Use to discuss the impact of campaign finance on electoral outcomes in the US.",
+    "exam_use": "Use as evidence of financial influence on US elections in an essay on party competition.",
     "sources": [
      "0f00a7f465de"
     ]
@@ -153,55 +153,36 @@
   ],
   "compare": {
    "theme": "parties",
-   "uk": "Labour MPs face electoral risk as voters react to energy costs, showing how party support can shift quickly in response to policy performance.",
-   "us": "Trump‑aligned super PACs poured record money into midterms, yet the party still lost both chambers, highlighting limits of financial advantage.",
-   "insight": "The contrast shows that while UK parties are directly punished at the ballot box, US parties can spend heavily yet still be defeated, underscoring different electoral dynamics.",
+   "uk": "Reform UK MP Luke Campbell quit the party, citing national politics as an obstacle to local duties.",
+   "us": "Trump‑aligned super PAC spent $471 million on the 2026 midterms, yet Republicans lost both chambers.",
+   "insight": "Both cases show how party dynamics and funding can affect political effectiveness, but the UK example reflects internal party cohesion while the US example underscores the impact of money on electoral success.",
    "sources": [
-    "a21c71c1b750",
+    "4b26e9e98a34",
     "0f00a7f465de"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The US judge’s injunction protecting transgender athletes reflects liberalism’s emphasis on individual rights and equality, echoing John Stuart Mill’s harm principle. Similarly, the Welsh petition for devolved broadcasting aligns with liberal ideas of self‑determination and cultural freedom.",
+   "text": "The injunction against Washington’s transgender sports ban reflects liberalism’s emphasis on individual rights and equality before the law, ideas championed by thinkers such as John Locke and John Stuart Mill.",
    "sources": [
-    "a2ebb530ff3c",
-    "f3b91a2afa38"
+    "a2ebb530ff3c"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which party politics influences policy outcomes in the UK and the US, using recent examples.",
-   "section": "ukpol | us",
-   "tip": "Structure your answer by comparing a UK case (e.g., Labour MPs’ electoral risk) with a US case (e.g., super PAC spending), evaluating the mechanisms of party influence in each system."
+   "question": "Assess the extent to which judicial decisions can shape public policy in the UK and the US, using recent examples.",
+   "section": "ideas",
+   "tip": "Structure your answer by comparing the legal basis, political context and policy outcomes of each case."
   }
  },
  "refs": {
-  "cbe6a091e3bb": {
-   "id": "cbe6a091e3bb",
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "source": "bbcus",
-   "sourceName": "BBC News (US)",
-   "lean": "centre",
-   "date": "2026-12-04T15:08:12Z"
-  },
-  "a2ebb530ff3c": {
-   "id": "a2ebb530ff3c",
-   "title": "Judge halts voter-approved ban on transgender students in girls school sports in Washington state",
-   "link": "https://thehill.com/homenews/education/6259306-washington-state-transgender-student-athlete-ban/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-04T15:05:59Z"
-  },
-  "a21c71c1b750": {
-   "id": "a21c71c1b750",
-   "title": "Here are the senior Labour MPs most in peril from voters as energy costs soar",
-   "link": "https://www.politico.eu/article/uk-senior-labour-mp-most-peril-from-voters-energy-cost-soar/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "source": "politicoeu",
-   "sourceName": "Politico Europe",
-   "lean": "centre",
-   "date": "2026-12-04T15:43:47Z"
+  "b6d9b06a04c8": {
+   "id": "b6d9b06a04c8",
+   "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
+   "link": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-04T23:38:44Z"
   },
   "f3b91a2afa38": {
    "id": "f3b91a2afa38",
@@ -212,6 +193,24 @@
    "lean": "centre-left",
    "date": "2026-12-04T13:53:44Z"
   },
+  "a2ebb530ff3c": {
+   "id": "a2ebb530ff3c",
+   "title": "Judge halts voter-approved ban on transgender students in girls school sports in Washington state",
+   "link": "https://thehill.com/homenews/education/6259306-washington-state-transgender-student-athlete-ban/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-04T15:05:59Z"
+  },
+  "70e2806774e7": {
+   "id": "70e2806774e7",
+   "title": "House GOP looks to extend stock trading restrictions to the president and Supreme Court",
+   "link": "https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-04T21:11:49Z"
+  },
   "0f00a7f465de": {
    "id": "0f00a7f465de",
    "title": "Trump super PAC spent $471M on bruising midterms",
@@ -220,6 +219,15 @@
    "sourceName": "The Hill",
    "lean": "centre",
    "date": "2026-12-04T15:17:38Z"
+  },
+  "4b26e9e98a34": {
+   "id": "4b26e9e98a34",
+   "title": "Mayor Luke Campbell quits Reform UK",
+   "link": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
+   "lean": "centre",
+   "date": "2026-12-04T23:19:32Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
