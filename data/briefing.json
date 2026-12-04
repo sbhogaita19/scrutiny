@@ -1,214 +1,225 @@
 {
- "generated_at": "2026-12-04T06:57:59Z",
+ "generated_at": "2026-12-04T15:57:17Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Key debates on courts, budgets and corporate security",
-  "overview": "The US Supreme Court hears challenges to rifle bans while US lawmakers grill Nvidia’s CEO over national‑security concerns. In the UK, devolution budgets spark debate and a strike‑pay rule faces union opposition.",
+  "headline": "Trump backs Nvidia CEO as US Congress grills tech ties",
+  "overview": "President Trump defended Jensen Huang after a contentious Senate hearing, while a US judge blocked a voter‑approved ban on transgender girls in sports. In the UK, Labour MPs face electoral danger and Welsh campaigners push for devolved broadcasting powers.",
   "stories": [
    {
-    "title": "US Supreme Court hears rifle‑ban challenge",
+    "title": "Trump defends Nvidia CEO",
     "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The nine justices heard arguments on whether bans on AR‑15‑style rifles are constitutional. The case follows recent mass‑shootings using such weapons.",
-    "why_it_matters": "It illustrates judicial review of legislation, a core A‑level concept in the US Constitution unit. The outcome will affect the balance between individual rights and public safety.",
+    "topic": "us-parties",
+    "what_happened": "President Trump said chips are \"the most powerful weapon\" and urged protection for Nvidia CEO Jensen Huang after his testimony before Congress. The hearing focused on national security concerns about Chinese influence.",
+    "why_it_matters": "The episode illustrates the interaction between the executive and legislative branches in US politics and the role of party politics in shaping policy debates. It also shows how political leaders frame economic issues as matters of security.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Pro‑ban advocates say the courts must uphold public‑health legislation to reduce gun violence."
+      "text": "Trump’s supporters say defending tech leaders safeguards innovation and national security."
      },
      {
       "label": "Critics argue",
-      "text": "Gun‑rights groups contend the ban infringes the Second Amendment and should be struck down."
+      "text": "Opponents claim the defence masks concerns about corporate influence and Chinese ties."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservatives view the stance as a defence of free‑market competitiveness."
      }
     ],
     "key_term": {
-     "term": "Judicial review",
-     "definition": "The power of courts to assess the legality of legislative or executive actions."
+     "term": "Executive‑legislative relations",
+     "definition": "The ways in which the President and Congress interact and influence each other."
     },
-    "exam_use": "Use as evidence in an essay on the role of the judiciary in protecting rights versus enabling government policy.",
+    "exam_use": "Use as evidence in an essay on the US executive’s use of rhetoric to influence legislative oversight.",
     "sources": [
-     "aeca3f27ceb6"
+     "cbe6a091e3bb"
     ]
    },
    {
-    "title": "Nvidia CEO questioned on chip smuggling",
+    "title": "Judge blocks Washington transgender sports ban",
     "section": "us",
-    "topic": "congress",
-    "what_happened": "Senators on the Senate Banking Committee interrogated Nvidia CEO Jensen Huang about alleged chip smuggling to China and personal misconduct. Lawmakers accused him of misleading them about export controls.",
-    "why_it_matters": "The hearing shows congressional oversight of national‑security issues, relevant to the US Constitution’s checks and balances. It also highlights the political dimension of technology policy.",
+    "topic": "us-courts",
+    "what_happened": "A King County Superior Court judge issued a preliminary injunction halting a voter‑approved ban on transgender girls competing in girls’ sports. The ruling pauses enforcement pending further review.",
+    "why_it_matters": "The case highlights judicial review of voter‑initiated laws and the tension between civil‑rights protections and majority rule, key themes in US constitutional politics.",
     "perspectives": [
      {
-      "label": "From the right",
-      "text": "Republican senators stress the need for tougher export controls to protect American tech."
+      "label": "Supporters argue",
+      "text": "Proponents say the ban protects fairness in women’s sports."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Civil‑rights groups argue it discriminates against transgender youth."
      },
      {
       "label": "From the left",
-      "text": "Democratic members warn that personal misconduct should not distract from substantive security concerns."
+      "text": "Progressive voices view the injunction as upholding equality rights."
      }
     ],
     "key_term": {
-     "term": "Congressional oversight",
-     "definition": "The power of Congress to monitor and investigate the executive and private sector."
+     "term": "Preliminary injunction",
+     "definition": "A court order that temporarily stops a law or action until a full hearing can be held."
     },
-    "exam_use": "Cite when discussing legislative oversight of the executive and private industry in a US politics essay.",
+    "exam_use": "Cite in an essay on the role of the judiciary in protecting minority rights in the US.",
     "sources": [
-     "f6be05b4eae2"
+     "a2ebb530ff3c"
     ]
    },
    {
-    "title": "NI budget impasse prompts PM intervention",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Northern Ireland’s first minister warned of a budget deadlock, and the UK Prime Minister said he is working to resolve it. The meeting with the Irish Taoiseach was described as ‘crunch time.’",
-    "why_it_matters": "The episode illustrates the Prime Minister’s role in managing devolution disputes, linking the executive to inter‑governmental relations in the UK Constitution.",
+    "title": "Labour MPs most at risk as energy costs rise",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "Research identified senior Labour MPs, including the Home Secretary, as most vulnerable to losing their seats amid soaring energy prices. Voter dissatisfaction is linked to the party’s handling of the cost‑of‑living crisis.",
+    "why_it_matters": "The story illustrates electoral accountability and the impact of policy performance on party support, central to the AQA study of parties and elections.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Pro‑government voices say the PM must act to ensure fiscal stability across the UK."
+      "text": "Labour supporters claim the analysis ignores broader economic factors beyond the party’s control."
      },
      {
       "label": "Critics argue",
-      "text": "Opposition parties claim the intervention undermines Northern Ireland’s autonomy."
+      "text": "Opponents say the findings show Labour’s failure to protect voters from rising bills."
+     },
+     {
+      "label": "From the centre",
+      "text": "Political analysts note the data reflects shifting voter priorities in a volatile economy."
+     }
+    ],
+    "key_term": {
+     "term": "Electoral volatility",
+     "definition": "The degree to which voter support for parties changes between elections."
+    },
+    "exam_use": "Use as evidence when discussing how economic issues influence party fortunes in the UK.",
+    "sources": [
+     "a21c71c1b750"
+    ]
+   },
+   {
+    "title": "Welsh campaigners seek devolved broadcasting powers",
+    "section": "ukgov",
+    "topic": "devolution",
+    "what_happened": "Welsh language campaigners presented a petition to the UK Government asking for broadcasting and communications powers to be transferred to Wales. They argue this will protect Welsh media culture.",
+    "why_it_matters": "The petition demonstrates how devolution allows regions to seek greater control over policy areas, a key concept in the UK constitution syllabus.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Campaigners say devolved powers will safeguard the Welsh language."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Some UK officials warn it could fragment national media regulation."
+     },
+     {
+      "label": "From the left",
+      "text": "Left‑leaning groups view it as a step towards greater regional autonomy."
      }
     ],
     "key_term": {
      "term": "Devolution",
-     "definition": "The statutory transfer of powers from the central UK government to regional administrations."
+     "definition": "The statutory transfer of powers from the central government to regional administrations."
     },
-    "exam_use": "Use as evidence when evaluating the limits of the UK executive in managing devolved governments.",
+    "exam_use": "Reference in an essay on the constitutional implications of devolved competencies in the UK.",
     "sources": [
-     "96e66b2a212e"
+     "f3b91a2afa38"
     ]
    },
    {
-    "title": "Scottish Budget faces economist criticism",
-    "section": "ukpol",
-    "topic": "devolution",
-    "what_happened": "Economists criticised First Minister Jenny Gilruth’s first Scottish Budget as a ‘smoke‑and‑mirrors’ plan. Analysis highlighted concerns over spending priorities.",
-    "why_it_matters": "The reaction shows how fiscal policy is contested within devolved administrations, relevant to the A‑level study of political parties and policy making.",
-    "perspectives": [
-     {
-      "label": "From the left",
-      "text": "Progressive commentators argue the budget under‑invests public services."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservative analysts claim the budget is fiscally irresponsible and harms growth."
-     }
-    ],
-    "key_term": {
-     "term": "Fiscal federalism",
-     "definition": "The allocation of taxation and spending powers among different levels of government."
-    },
-    "exam_use": "Reference in an essay on how devolved governments shape public policy.",
-    "sources": [
-     "5d570df532bb"
-    ]
-   },
-   {
-    "title": "Unions push to scrap strike‑pay turnout rule",
-    "section": "ukpol",
-    "topic": "pressure",
-    "what_happened": "Union leaders of Unison and Unite urged the Business Secretary to remove a 50% turnout requirement for public‑sector strike pay. They warn it could block industrial action over a 2027 pay cut.",
-    "why_it_matters": "The dispute highlights the influence of pressure groups on labour policy, a key theme in the UK Politics syllabus on interest groups and democracy.",
+    "title": "Trump‑aligned super PAC spends $471m on midterms",
+    "section": "us",
+    "topic": "us-parties",
+    "what_happened": "The MAGA Inc. super PAC spent over $470 million on the 2026 US midterm elections, the largest single‑cycle expenditure to date. Despite the spending, Republicans lost control of both chambers.",
+    "why_it_matters": "The story shows the influence of money in US elections and the role of independent expenditure groups, linking to the AQA focus on parties and elections.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Unions say the rule undermines workers’ right to collective bargaining."
+      "text": "Proponents claim the spending reflects robust democratic participation."
      },
      {
       "label": "Critics argue",
-      "text": "The Business Secretary argues the rule prevents disruptive strikes and protects public services."
+      "text": "Critics argue it skews political competition in favour of wealthy interests."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservative commentators view the loss as a failure of strategy, not spending."
      }
     ],
     "key_term": {
-     "term": "Pressure group",
-     "definition": "An organised group that seeks to influence public policy without seeking electoral office."
+     "term": "Super PAC",
+     "definition": "An independent political committee that can raise unlimited funds to influence elections."
     },
-    "exam_use": "Use as a case study of how pressure groups attempt to shape government policy.",
+    "exam_use": "Use to discuss the impact of campaign finance on electoral outcomes in the US.",
     "sources": [
-     "799e1d9f2a76"
+     "0f00a7f465de"
     ]
    }
   ],
   "compare": {
-   "theme": "executives",
-   "uk": "The Prime Minister intervenes in the Northern Ireland budget deadlock, showing the UK executive’s role in managing devolved affairs.",
-   "us": "Republican strategist Karl Rove criticised Vice President Vance’s populist speech, illustrating intra‑party executive dynamics in the US.",
-   "insight": "Both cases reveal how executives can be pressured from within their own political systems, but the UK example involves inter‑governmental coordination while the US example is intra‑party.",
+   "theme": "parties",
+   "uk": "Labour MPs face electoral risk as voters react to energy costs, showing how party support can shift quickly in response to policy performance.",
+   "us": "Trump‑aligned super PACs poured record money into midterms, yet the party still lost both chambers, highlighting limits of financial advantage.",
+   "insight": "The contrast shows that while UK parties are directly punished at the ballot box, US parties can spend heavily yet still be defeated, underscoring different electoral dynamics.",
    "sources": [
-    "96e66b2a212e",
-    "75dab2912e8d"
+    "a21c71c1b750",
+    "0f00a7f465de"
    ]
   },
   "ideas_lens": {
-   "ideology": "conservatism",
-   "text": "Conservatives argue that strong executive action, like the UK Prime Minister’s budget intervention, preserves national stability, echoing Edmund Burke’s emphasis on order. In the US, critics of the rifle‑ban case invoke a conservative defence of individual liberty against state overreach.",
+   "ideology": "liberalism",
+   "text": "The US judge’s injunction protecting transgender athletes reflects liberalism’s emphasis on individual rights and equality, echoing John Stuart Mill’s harm principle. Similarly, the Welsh petition for devolved broadcasting aligns with liberal ideas of self‑determination and cultural freedom.",
    "sources": [
-    "96e66b2a212e",
-    "aeca3f27ceb6"
+    "a2ebb530ff3c",
+    "f3b91a2afa38"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which executive power is checked by other institutions in the UK and the US.",
-   "section": "ukgov | us",
-   "tip": "Structure your answer by comparing the UK Prime Minister’s role in devolution with US congressional oversight of the executive, using today’s news as examples."
+   "question": "Assess the extent to which party politics influences policy outcomes in the UK and the US, using recent examples.",
+   "section": "ukpol | us",
+   "tip": "Structure your answer by comparing a UK case (e.g., Labour MPs’ electoral risk) with a US case (e.g., super PAC spending), evaluating the mechanisms of party influence in each system."
   }
  },
  "refs": {
-  "aeca3f27ceb6": {
-   "id": "aeca3f27ceb6",
-   "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-   "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+  "cbe6a091e3bb": {
+   "id": "cbe6a091e3bb",
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
    "source": "bbcus",
    "sourceName": "BBC News (US)",
    "lean": "centre",
-   "date": "2026-12-03T11:04:20Z"
+   "date": "2026-12-04T15:08:12Z"
   },
-  "f6be05b4eae2": {
-   "id": "f6be05b4eae2",
-   "title": "Who were the 8 advisers seated behind Huang in Senate hearing?",
-   "link": "https://thehill.com/homenews/senate/6258612-nvidias-jensen-huang-senate-hearing/",
+  "a2ebb530ff3c": {
+   "id": "a2ebb530ff3c",
+   "title": "Judge halts voter-approved ban on transgender students in girls school sports in Washington state",
+   "link": "https://thehill.com/homenews/education/6259306-washington-state-transgender-student-athlete-ban/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-04T01:09:34Z"
+   "date": "2026-12-04T15:05:59Z"
   },
-  "96e66b2a212e": {
-   "id": "96e66b2a212e",
-   "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
-   "source": "bbcni",
-   "sourceName": "BBC Northern Ireland",
+  "a21c71c1b750": {
+   "id": "a21c71c1b750",
+   "title": "Here are the senior Labour MPs most in peril from voters as energy costs soar",
+   "link": "https://www.politico.eu/article/uk-senior-labour-mp-most-peril-from-voters-energy-cost-soar/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "source": "politicoeu",
+   "sourceName": "Politico Europe",
    "lean": "centre",
-   "date": "2026-12-03T22:57:51Z"
+   "date": "2026-12-04T15:43:47Z"
   },
-  "5d570df532bb": {
-   "id": "5d570df532bb",
-   "title": "Was this a smoke and mirrors Budget?",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y14p200jwo?at_medium=RSS&at_campaign=rss",
-   "source": "bbcscot",
-   "sourceName": "BBC Scotland",
-   "lean": "centre",
-   "date": "2026-12-04T06:28:41Z"
-  },
-  "799e1d9f2a76": {
-   "id": "799e1d9f2a76",
-   "title": "Scrap 50% turnout rule for public sector pay strike, business secretary told",
-   "link": "https://www.theguardian.com/politics/2026/dec/02/union-leaders-urge-business-secretary-to-scrap-strict-strike-ballot-requirements",
-   "source": "guardian",
-   "sourceName": "The Guardian",
+  "f3b91a2afa38": {
+   "id": "f3b91a2afa38",
+   "title": "Campaigners present petition calling for the protection of Welsh broadcasting to UK Government",
+   "link": "https://nation.cymru/news/campaigners-present-petition-calling-for-the-protection-of-welsh-broadcasting-to-uk-government/",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-03T08:37:38Z"
+   "date": "2026-12-04T13:53:44Z"
   },
-  "75dab2912e8d": {
-   "id": "75dab2912e8d",
-   "title": "Rove shreds Vance over populist speech: 'He's not a conservative'",
-   "link": "https://thehill.com/homenews/administration/6258400-rove-vance-populist-criticism/",
+  "0f00a7f465de": {
+   "id": "0f00a7f465de",
+   "title": "Trump super PAC spent $471M on bruising midterms",
+   "link": "https://thehill.com/homenews/6259282-maga-inc-midterm-spending/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-03T23:53:42Z"
+   "date": "2026-12-04T15:17:38Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
