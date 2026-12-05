@@ -1,206 +1,211 @@
 {
- "generated_at": "2026-12-05T14:21:52Z",
+ "generated_at": "2026-12-05T22:18:43Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Parliamentary chaos, US funding talks and legal battles dominate",
-  "overview": "Today’s news shows turmoil in UK party selections, US Senate scrutiny of tech funding, and ongoing court decisions on capital punishment. These events illustrate key concepts in government structure, party politics and constitutional law.",
+  "headline": "Press secretary appointment, US court rulings and Welsh devolution debates dominate",
+  "overview": "The US White House names a new press secretary while courts hear high‑profile cases, and Wales sees renewed calls for more devolved powers. In the UK, party politics face turmoil over candidate selections and gender‑service reviews.",
   "stories": [
    {
-    "title": "Conservative candidate shortlist crisis",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "The Conservative Party has only selected 18 of the 635 candidates needed for the next election, prompting criticism from party activists. Party leader Kemi Badenoch is investigating the use of shortlists imposed by the Central Office.",
-    "why_it_matters": "The story highlights internal party organisation and candidate selection, a core part of the AQA ‘Political parties’ topic. It also raises questions about democratic accountability within parties.",
-    "perspectives": [
-     {
-      "label": "Party officials argue",
-      "text": "The shortlists aim to ensure diverse, high‑quality candidates."
-     },
-     {
-      "label": "Activists argue",
-      "text": "Imposing shortlists undermines local members’ democratic rights."
-     },
-     {
-      "label": "From the right",
-      "text": "Strong central control can prevent electoral chaos."
-     }
-    ],
-    "key_term": {
-     "term": "candidate selection",
-     "definition": "The process by which a party chooses who will stand for election."
-    },
-    "exam_use": "Use as evidence of intra‑party democracy issues in an essay on party politics.",
-    "sources": [
-     "008ee9dfbdd5"
-    ]
-   },
-   {
-    "title": "Nvidia CEO faces Senate funding questions",
+    "title": "White House names new press secretary",
     "section": "us",
-    "topic": "congress",
-    "what_happened": "Nvidia chief Jensen Huang testified before the Senate Banking Committee, repeatedly saying he did not recall details, while Congress debates a government funding bill. The hearing highlighted disagreements over tech subsidies.",
-    "why_it_matters": "The event illustrates legislative oversight and the budgetary process, linking to the AQA ‘Congress’ and ‘Elections & direct democracy’ topics. It shows how Congress can influence economic policy.",
+    "topic": "president",
+    "what_happened": "President Trump appointed former UN ambassador Mike Waltz as press secretary, filling a vacancy that has existed since summer. Waltz previously left his role as national security adviser in 2025.",
+    "why_it_matters": "The appointment illustrates executive control over communications, a key element of the US presidency studied in the A‑level syllabus. It also raises questions about the balance of power between the executive and the media.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Tech investment is vital for US competitiveness."
+      "text": "The administration says Waltz’s diplomatic experience will improve the White House’s messaging."
      },
      {
       "label": "Critics argue",
-      "text": "Subsidising big firms risks fiscal irresponsibility."
-     },
-     {
-      "label": "From the left",
-      "text": "Public funds should prioritize social services over corporate aid."
+      "text": "Opponents warn that his close ties to the administration could reduce transparency."
      }
     ],
     "key_term": {
-     "term": "legislative oversight",
-     "definition": "Parliamentary scrutiny of executive actions and policies."
+     "term": "Executive privilege",
+     "definition": "The right of the president to keep certain communications confidential."
     },
-    "exam_use": "Cite as evidence of Congress exercising oversight in a budgetary essay.",
+    "exam_use": "Use as evidence in an essay on the powers and limits of the US executive.",
     "sources": [
-     "bb964dd6d017"
+     "00123aaa7e41"
     ]
    },
    {
-    "title": "Supreme Court refuses to delay execution",
+    "title": "Supreme Court denies stay for Fort Hood shooter execution",
     "section": "us",
     "topic": "us-courts",
-    "what_happened": "The US Supreme Court declined to grant a stay of execution for Nidal Hasan, setting the date for his firing squad. The decision follows years of legal challenges.",
-    "why_it_matters": "This case illustrates the role of the judiciary in interpreting constitutional rights and the death penalty, relevant to the AQA ‘US courts’ topic. It also raises debates on human rights.",
+    "what_happened": "The US Supreme Court refused a request to halt the firing‑squad execution of former Army major Nidal Hasan. The decision was announced on 5 December after earlier updates on 3‑4 December.",
+    "why_it_matters": "The case highlights the Court’s role in interpreting the Constitution’s Eighth Amendment on cruel and unusual punishment, a core topic in the A‑level constitution unit.",
     "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The decision upholds the rule of law and judicial finality."
-     },
-     {
-      "label": "Critics argue",
-      "text": "It ignores humanitarian concerns and possible wrongful conviction."
-     },
      {
       "label": "From the right",
-      "text": "Maintaining law and order justifies the execution."
-     }
-    ],
-    "key_term": {
-     "term": "judicial review",
-     "definition": "The power of courts to assess the legality of government actions."
-    },
-    "exam_use": "Use to discuss the judiciary’s check on executive power in a constitutional essay.",
-    "sources": [
-     "65b4340dd35e"
-    ]
-   },
-   {
-    "title": "Welsh Conservatives question gender service",
-    "section": "ukgov",
-    "topic": "devolution",
-    "what_happened": "Welsh Conservative MPs called for a review of the Welsh Gender Service after an independent audit found concerns about patient outcomes. The party urges the Welsh Government to reconsider the service.",
-    "why_it_matters": "The story shows devolution in action, with the Welsh Assembly making health policy decisions, linking to the AQA ‘Devolution’ topic. It also touches on public policy evaluation.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "A review ensures patient safety and fiscal responsibility."
-     },
-     {
-      "label": "Critics argue",
-      "text": "The service provides essential care for trans people."
+      "text": "Supporters say the execution upholds law and order."
      },
      {
       "label": "From the left",
-      "text": "Cuts to gender services undermine equality rights."
+      "text": "Critics argue it raises human‑rights concerns and the morality of capital punishment."
      }
     ],
     "key_term": {
-     "term": "devolution",
-     "definition": "The transfer of powers from central to regional governments."
+     "term": "Eighth Amendment",
+     "definition": "A constitutional provision prohibiting cruel and unusual punishment."
     },
-    "exam_use": "Cite as evidence of devolved health policy making in an essay on devolution.",
+    "exam_use": "Cite when discussing judicial review of capital‑punishment cases.",
+    "sources": [
+     "a12c23b659cc"
+    ]
+   },
+   {
+    "title": "Trump pardons Billie Holiday and others",
+    "section": "us",
+    "topic": "president",
+    "what_happened": "President Trump issued a pardon for jazz singer Billie Holiday, convicted in 1947 for a drug offence, along with dozens of other individuals. The pardons were announced on 5 December.",
+    "why_it_matters": "Presidential pardons are an executive power that can override judicial decisions, relevant to the A‑level study of checks and balances.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "They claim the pardons correct historic injustices."
+     },
+     {
+      "label": "Critics argue",
+      "text": "They warn the use of pardons for political favour undermines the rule of law."
+     }
+    ],
+    "key_term": {
+     "term": "Pardon",
+     "definition": "A presidential power to forgive a crime and restore rights."
+    },
+    "exam_use": "Useful when evaluating the scope of presidential clemency in an essay on executive powers.",
+    "sources": [
+     "3dde4e600bdc"
+    ]
+   },
+   {
+    "title": "Welsh Conservatives call for gender service review",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "The Welsh Conservative Party urged a rethink of the Welsh Gender Service after an independent review found complications in five of the first 26 patients. The call was reported on 5 December.",
+    "why_it_matters": "The issue illustrates how pressure groups and party politics influence health policy, linking to the A‑level topic of pressure groups and party behaviour.",
+    "perspectives": [
+     {
+      "label": "From the right",
+      "text": "Conservatives argue the service needs stricter oversight to protect patients."
+     },
+     {
+      "label": "From the left",
+      "text": "LGBTQ+ advocates warn the review could undermine trans rights."
+     }
+    ],
+    "key_term": {
+     "term": "Pressure group",
+     "definition": "An organised group that seeks to influence public policy without seeking election."
+    },
+    "exam_use": "Cite as a case study of party‑pressure‑group interaction in a policy‑change essay.",
     "sources": [
      "f6393f40b2d4"
     ]
    },
    {
-    "title": "UK spy chief warns of AI risks",
+    "title": "Wales demands powers equal to Scotland’s",
     "section": "ukgov",
-    "topic": "constitution",
-    "what_happened": "MI6 Director Blaise Metreweli told a conference that British intelligence is monitoring AI developments that could pose catastrophic risks. He emphasized the need for regulatory oversight.",
-    "why_it_matters": "The briefing touches on national security and the constitutional role of intelligence agencies, relevant to the AQA ‘Constitution’ topic. It raises questions about balancing security and civil liberties.",
+    "topic": "devolution",
+    "what_happened": "Welsh lecturer Stephen Clear argued that the Senedd is being denied the same devolved powers as the Scottish Parliament, citing recent demands for greater authority over broadcasting and procurement. Report published 5 December.",
+    "why_it_matters": "The debate touches on the constitutional arrangement of the UK, a key A‑level focus on devolution and the balance of power between Westminster and the nations.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Strong surveillance is necessary to prevent AI threats."
+      "label": "From the left",
+      "text": "Advocates say parity is essential for democratic fairness."
      },
      {
-      "label": "Critics argue",
-      "text": "Surveillance may infringe on privacy rights."
-     },
-     {
-      "label": "From the centre",
-      "text": "Effective regulation can mitigate risks without overreach."
+      "label": "From the right",
+      "text": "Unionists warn that further devolution could weaken UK cohesion."
      }
     ],
     "key_term": {
-     "term": "civil liberties",
-     "definition": "Individual rights protected from government intrusion."
+     "term": "Devolution",
+     "definition": "The statutory transfer of powers from the central government to regional bodies."
     },
-    "exam_use": "Use to discuss constitutional checks on security agencies in a constitutional essay.",
+    "exam_use": "Use as evidence when comparing the devolution settlements of Wales and Scotland.",
     "sources": [
-     "c9e307b68f20"
+     "57d184f42ed3"
+    ]
+   },
+   {
+    "title": "Conservative candidate selection chaos",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "Only 18 of 635 Conservative candidates had been selected by 5 December, prompting accusations of mismanagement and calls for imposed shortlists by party leadership. The story appeared in The Guardian.",
+    "why_it_matters": "Candidate selection processes are a core aspect of party organisation, examined in the A‑level syllabus on political parties and internal democracy.",
+    "perspectives": [
+     {
+      "label": "From the right",
+      "text": "Party officials claim the delays are due to a need for thorough vetting."
+     },
+     {
+      "label": "From the left",
+      "text": "Activists argue the process shows a lack of grassroots involvement."
+     }
+    ],
+    "key_term": {
+     "term": "Candidate selection",
+     "definition": "The method by which a political party chooses its representatives for elections."
+    },
+    "exam_use": "Reference in an essay on party structures and internal democracy.",
+    "sources": [
+     "008ee9dfbdd5"
     ]
    }
   ],
   "compare": {
-   "theme": "courts",
-   "uk": "UK courts interpret statutes and can strike down secondary legislation, but Parliament remains sovereign.",
-   "us": "US Supreme Court can overturn federal laws as unconstitutional, exercising strong judicial review.",
-   "insight": "The contrast shows the UK’s parliamentary supremacy versus the US’s constitutional supremacy model.",
+   "theme": "constitutions",
+   "uk": "The UK has an uncodified constitution relying on statutes, conventions and judicial decisions, meaning changes often occur through parliamentary legislation.",
+   "us": "The US has a single written constitution that sets out the separation of powers and can only be amended by a rigorous process.",
+   "insight": "The contrast shows how the UK’s flexible system allows quicker adaptation, while the US system provides stronger legal certainty and protection of rights.",
    "sources": [
-    "65b4340dd35e",
-    "c9e307b68f20"
+    "57d184f42ed3",
+    "a12c23b659cc"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The US Senate hearing of Jensen Huang reflects liberalism’s emphasis on free markets and innovation, echoing Adam Smith’s ideas on competition. Liberal thinkers argue that limited government intervention fosters economic growth.",
+   "text": "The presidential pardons of Billie Holiday reflect liberal ideas of individual liberty and correcting past injustices, echoing John Locke’s emphasis on natural rights and the modern liberal view of state intervention to protect freedoms.",
    "sources": [
-    "bb964dd6d017"
+    "3dde4e600bdc"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which devolution influences policy making in Wales, using recent examples.",
-   "section": "ukgov",
-   "tip": "Structure your answer with a definition of devolution, two case studies (e.g., gender service review and AI monitoring), and evaluate both benefits and limits."
+   "question": "Assess the extent to which the US President’s powers of appointment and pardon can be checked by other branches of government.",
+   "section": "us",
+   "tip": "Structure your answer by analysing each power separately, using recent examples of appointments and pardons, and evaluate judicial and legislative checks."
   }
  },
  "refs": {
-  "008ee9dfbdd5": {
-   "id": "008ee9dfbdd5",
-   "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
-   "link": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-12-05T08:00:21Z"
-  },
-  "bb964dd6d017": {
-   "id": "bb964dd6d017",
-   "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points on funding bill",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill",
+  "00123aaa7e41": {
+   "id": "00123aaa7e41",
+   "title": "What you need to know about new White House press secretary Mike Waltz",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
    "source": "npr",
    "sourceName": "NPR",
    "lean": "centre-left",
-   "date": "2026-12-05T12:39:45Z"
+   "date": "2026-12-05T22:01:00Z"
   },
-  "65b4340dd35e": {
-   "id": "65b4340dd35e",
-   "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "source": "bbcus",
-   "sourceName": "BBC News (US)",
-   "lean": "centre",
-   "date": "2026-12-05T12:07:15Z"
+  "a12c23b659cc": {
+   "id": "a12c23b659cc",
+   "title": "Fort Hood shooter executed by firing squad after Supreme Court again denies request to put his execution on hold",
+   "link": "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/",
+   "source": "scotusblog",
+   "sourceName": "SCOTUSblog",
+   "lean": "non-partisan",
+   "date": "2026-12-05T19:54:49Z"
+  },
+  "3dde4e600bdc": {
+   "id": "3dde4e600bdc",
+   "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+   "source": "npr",
+   "sourceName": "NPR",
+   "lean": "centre-left",
+   "date": "2026-12-05T18:25:34Z"
   },
   "f6393f40b2d4": {
    "id": "f6393f40b2d4",
@@ -211,14 +216,23 @@
    "lean": "centre-left",
    "date": "2026-12-05T12:31:47Z"
   },
-  "c9e307b68f20": {
-   "id": "c9e307b68f20",
-   "title": "MI6 tracking ‘potentially catastrophic risks’ linked to AI – spy chief",
-   "link": "https://nation.cymru/news/mi6-tracking-potentially-catastrophic-risks-linked-to-ai-spy-chief/",
+  "57d184f42ed3": {
+   "id": "57d184f42ed3",
+   "title": "Why is Wales being denied the same devolution powers as Scotland?",
+   "link": "https://nation.cymru/feature/why-is-wales-being-denied-the-same-devolution-powers-as-scotland/",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-05T12:59:37Z"
+   "date": "2026-12-05T19:40:27Z"
+  },
+  "008ee9dfbdd5": {
+   "id": "008ee9dfbdd5",
+   "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
+   "link": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-05T08:00:21Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
