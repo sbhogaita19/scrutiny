@@ -1,233 +1,224 @@
 {
- "generated_at": "2026-12-04T23:55:26Z",
+ "generated_at": "2026-12-05T14:21:52Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Key political moves in UK and US spark debate",
-  "overview": "Today's headlines show the UK government unlocking miners' pensions, Welsh campaigners seeking devolved broadcasting powers, and US courts and Congress tackling transgender sports, stock‑trading rules and campaign finance. These developments illustrate ongoing tensions over policy, rights and party politics.",
+  "headline": "Parliamentary chaos, US funding talks and legal battles dominate",
+  "overview": "Today’s news shows turmoil in UK party selections, US Senate scrutiny of tech funding, and ongoing court decisions on capital punishment. These events illustrate key concepts in government structure, party politics and constitutional law.",
   "stories": [
    {
-    "title": "Chancellor releases miners' pension fund",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "The Treasury announced a £1.2 billion release from a historic miners’ pension pot after years of campaigning. Over 100,000 former miners will receive increased pension payments.",
-    "why_it_matters": "The move highlights executive decision‑making and the role of the Cabinet in addressing legacy welfare issues, linking to the A‑level focus on the Prime Minister and Cabinet. It also raises questions about fiscal policy and social justice.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The release corrects a historic injustice and demonstrates effective government action."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Some claim the payout is fiscally irresponsible and sets a costly precedent."
-     },
-     {
-      "label": "From the left",
-      "text": "Labour sees it as a partial remedy but urges broader pension reforms."
-     }
-    ],
-    "key_term": {
-     "term": "Cabinet",
-     "definition": "The senior group of ministers headed by the Prime Minister who make key policy decisions."
-    },
-    "exam_use": "Use as evidence of executive power in an essay on the Cabinet’s role in welfare policy.",
-    "sources": [
-     "b6d9b06a04c8"
-    ]
-   },
-   {
-    "title": "Welsh language campaigners petition for broadcasting powers",
+    "title": "Conservative candidate shortlist crisis",
     "section": "ukpol",
-    "topic": "pressure",
-    "what_happened": "Welsh language activists presented a petition to the UK Government calling for devolved control over broadcasting and communications. They argue current arrangements threaten the Welsh language.",
-    "why_it_matters": "The case illustrates how pressure groups seek policy change and the interaction between devolution and central government, key topics in the A‑level syllabus on pressure groups and devolution.",
+    "topic": "parties",
+    "what_happened": "The Conservative Party has only selected 18 of the 635 candidates needed for the next election, prompting criticism from party activists. Party leader Kemi Badenoch is investigating the use of shortlists imposed by the Central Office.",
+    "why_it_matters": "The story highlights internal party organisation and candidate selection, a core part of the AQA ‘Political parties’ topic. It also raises questions about democratic accountability within parties.",
     "perspectives": [
      {
-      "label": "Campaigners argue",
-      "text": "Devolved powers are essential to protect Welsh culture and language."
+      "label": "Party officials argue",
+      "text": "The shortlists aim to ensure diverse, high‑quality candidates."
      },
      {
-      "label": "Government response",
-      "text": "The UK Government cautions that further devolution could fragment national media regulation."
+      "label": "Activists argue",
+      "text": "Imposing shortlists undermines local members’ democratic rights."
      },
      {
       "label": "From the right",
-      "text": "Some argue that existing UK-wide frameworks already safeguard minority languages."
+      "text": "Strong central control can prevent electoral chaos."
      }
     ],
     "key_term": {
-     "term": "Devolution",
-     "definition": "The statutory transfer of powers from the central UK government to regional administrations."
+     "term": "candidate selection",
+     "definition": "The process by which a party chooses who will stand for election."
     },
-    "exam_use": "Cite as an example of pressure‑group influence on devolution policy in a comparative essay.",
+    "exam_use": "Use as evidence of intra‑party democracy issues in an essay on party politics.",
     "sources": [
-     "f3b91a2afa38"
+     "008ee9dfbdd5"
     ]
    },
    {
-    "title": "Judge blocks Washington transgender sports ban",
+    "title": "Nvidia CEO faces Senate funding questions",
     "section": "us",
-    "topic": "us-courts",
-    "what_happened": "A King County Superior Court judge issued a preliminary injunction halting a voter‑approved ban on transgender girls competing in girls’ sports. The ruling pauses enforcement pending further review.",
-    "why_it_matters": "The case shows judicial review of state legislation affecting civil rights, linking to A‑level study of the US courts and the balance between popular vote and constitutional protections.",
+    "topic": "congress",
+    "what_happened": "Nvidia chief Jensen Huang testified before the Senate Banking Committee, repeatedly saying he did not recall details, while Congress debates a government funding bill. The hearing highlighted disagreements over tech subsidies.",
+    "why_it_matters": "The event illustrates legislative oversight and the budgetary process, linking to the AQA ‘Congress’ and ‘Elections & direct democracy’ topics. It shows how Congress can influence economic policy.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The ban protects fairness in women’s sports."
+      "text": "Tech investment is vital for US competitiveness."
      },
      {
       "label": "Critics argue",
-      "text": "The ban discriminates against transgender youth and violates equal protection."
+      "text": "Subsidising big firms risks fiscal irresponsibility."
      },
      {
       "label": "From the left",
-      "text": "Civil‑rights groups see the injunction as safeguarding minority rights."
+      "text": "Public funds should prioritize social services over corporate aid."
      }
     ],
     "key_term": {
-     "term": "Preliminary injunction",
-     "definition": "A court order that temporarily stops a law or action until a full hearing can be held."
+     "term": "legislative oversight",
+     "definition": "Parliamentary scrutiny of executive actions and policies."
     },
-    "exam_use": "Use to illustrate judicial checks on state legislation in a court‑powers essay.",
+    "exam_use": "Cite as evidence of Congress exercising oversight in a budgetary essay.",
     "sources": [
-     "a2ebb530ff3c"
+     "bb964dd6d017"
     ]
    },
    {
-    "title": "House GOP seeks to curb stock trading by officials",
+    "title": "Supreme Court refuses to delay execution",
     "section": "us",
     "topic": "us-courts",
-    "what_happened": "House Republicans plan to introduce legislation restricting stock‑trading activities of members of Congress and Supreme Court justices. The bill aims to prevent conflicts of interest.",
-    "why_it_matters": "The proposal touches on the separation of powers and ethical standards for the executive and judiciary, relevant to the A‑level focus on the US Constitution and checks and balances.",
+    "what_happened": "The US Supreme Court declined to grant a stay of execution for Nidal Hasan, setting the date for his firing squad. The decision follows years of legal challenges.",
+    "why_it_matters": "This case illustrates the role of the judiciary in interpreting constitutional rights and the death penalty, relevant to the AQA ‘US courts’ topic. It also raises debates on human rights.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Restrictions will restore public trust in government institutions."
+      "text": "The decision upholds the rule of law and judicial finality."
      },
      {
       "label": "Critics argue",
-      "text": "The measure may over‑reach and infringe on personal freedoms."
+      "text": "It ignores humanitarian concerns and possible wrongful conviction."
      },
      {
       "label": "From the right",
-      "text": "Some Republicans view it as a political tactic rather than a genuine reform."
+      "text": "Maintaining law and order justifies the execution."
      }
     ],
     "key_term": {
-     "term": "Conflict of interest",
-     "definition": "A situation where personal interests could improperly influence official duties."
+     "term": "judicial review",
+     "definition": "The power of courts to assess the legality of government actions."
     },
-    "exam_use": "Reference when discussing legislative attempts to regulate ethical conduct of officials.",
+    "exam_use": "Use to discuss the judiciary’s check on executive power in a constitutional essay.",
     "sources": [
-     "70e2806774e7"
+     "65b4340dd35e"
     ]
    },
    {
-    "title": "Trump‑aligned super PAC spends $471 m on midterms",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "The MAGA Inc. super PAC, linked to former President Donald Trump, spent over $470 million on the 2026 midterm elections. Despite the spending, Republicans lost control of both chambers.",
-    "why_it_matters": "The story highlights the role of money in US party politics and electoral outcomes, a core component of the A‑level curriculum on parties and elections.",
+    "title": "Welsh Conservatives question gender service",
+    "section": "ukgov",
+    "topic": "devolution",
+    "what_happened": "Welsh Conservative MPs called for a review of the Welsh Gender Service after an independent audit found concerns about patient outcomes. The party urges the Welsh Government to reconsider the service.",
+    "why_it_matters": "The story shows devolution in action, with the Welsh Assembly making health policy decisions, linking to the AQA ‘Devolution’ topic. It also touches on public policy evaluation.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Heavy spending is necessary to compete in modern campaigns."
+      "text": "A review ensures patient safety and fiscal responsibility."
      },
      {
       "label": "Critics argue",
-      "text": "Excessive spending undermines democratic equality."
+      "text": "The service provides essential care for trans people."
      },
      {
       "label": "From the left",
-      "text": "Progressives call for campaign‑finance reform to limit super‑PAC influence."
+      "text": "Cuts to gender services undermine equality rights."
      }
     ],
     "key_term": {
-     "term": "Super PAC",
-     "definition": "An independent political committee that can raise unlimited funds but cannot coordinate directly with candidates."
+     "term": "devolution",
+     "definition": "The transfer of powers from central to regional governments."
     },
-    "exam_use": "Use as evidence of financial influence on US elections in an essay on party competition.",
+    "exam_use": "Cite as evidence of devolved health policy making in an essay on devolution.",
     "sources": [
-     "0f00a7f465de"
+     "f6393f40b2d4"
+    ]
+   },
+   {
+    "title": "UK spy chief warns of AI risks",
+    "section": "ukgov",
+    "topic": "constitution",
+    "what_happened": "MI6 Director Blaise Metreweli told a conference that British intelligence is monitoring AI developments that could pose catastrophic risks. He emphasized the need for regulatory oversight.",
+    "why_it_matters": "The briefing touches on national security and the constitutional role of intelligence agencies, relevant to the AQA ‘Constitution’ topic. It raises questions about balancing security and civil liberties.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Strong surveillance is necessary to prevent AI threats."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Surveillance may infringe on privacy rights."
+     },
+     {
+      "label": "From the centre",
+      "text": "Effective regulation can mitigate risks without overreach."
+     }
+    ],
+    "key_term": {
+     "term": "civil liberties",
+     "definition": "Individual rights protected from government intrusion."
+    },
+    "exam_use": "Use to discuss constitutional checks on security agencies in a constitutional essay.",
+    "sources": [
+     "c9e307b68f20"
     ]
    }
   ],
   "compare": {
-   "theme": "parties",
-   "uk": "Reform UK MP Luke Campbell quit the party, citing national politics as an obstacle to local duties.",
-   "us": "Trump‑aligned super PAC spent $471 million on the 2026 midterms, yet Republicans lost both chambers.",
-   "insight": "Both cases show how party dynamics and funding can affect political effectiveness, but the UK example reflects internal party cohesion while the US example underscores the impact of money on electoral success.",
+   "theme": "courts",
+   "uk": "UK courts interpret statutes and can strike down secondary legislation, but Parliament remains sovereign.",
+   "us": "US Supreme Court can overturn federal laws as unconstitutional, exercising strong judicial review.",
+   "insight": "The contrast shows the UK’s parliamentary supremacy versus the US’s constitutional supremacy model.",
    "sources": [
-    "4b26e9e98a34",
-    "0f00a7f465de"
+    "65b4340dd35e",
+    "c9e307b68f20"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The injunction against Washington’s transgender sports ban reflects liberalism’s emphasis on individual rights and equality before the law, ideas championed by thinkers such as John Locke and John Stuart Mill.",
+   "text": "The US Senate hearing of Jensen Huang reflects liberalism’s emphasis on free markets and innovation, echoing Adam Smith’s ideas on competition. Liberal thinkers argue that limited government intervention fosters economic growth.",
    "sources": [
-    "a2ebb530ff3c"
+    "bb964dd6d017"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which judicial decisions can shape public policy in the UK and the US, using recent examples.",
-   "section": "ideas",
-   "tip": "Structure your answer by comparing the legal basis, political context and policy outcomes of each case."
+   "question": "Assess the extent to which devolution influences policy making in Wales, using recent examples.",
+   "section": "ukgov",
+   "tip": "Structure your answer with a definition of devolution, two case studies (e.g., gender service review and AI monitoring), and evaluate both benefits and limits."
   }
  },
  "refs": {
-  "b6d9b06a04c8": {
-   "id": "b6d9b06a04c8",
-   "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
-   "link": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+  "008ee9dfbdd5": {
+   "id": "008ee9dfbdd5",
+   "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
+   "link": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
    "source": "guardian",
    "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-12-04T23:38:44Z"
+   "date": "2026-12-05T08:00:21Z"
   },
-  "f3b91a2afa38": {
-   "id": "f3b91a2afa38",
-   "title": "Campaigners present petition calling for the protection of Welsh broadcasting to UK Government",
-   "link": "https://nation.cymru/news/campaigners-present-petition-calling-for-the-protection-of-welsh-broadcasting-to-uk-government/",
+  "bb964dd6d017": {
+   "id": "bb964dd6d017",
+   "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points on funding bill",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill",
+   "source": "npr",
+   "sourceName": "NPR",
+   "lean": "centre-left",
+   "date": "2026-12-05T12:39:45Z"
+  },
+  "65b4340dd35e": {
+   "id": "65b4340dd35e",
+   "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "source": "bbcus",
+   "sourceName": "BBC News (US)",
+   "lean": "centre",
+   "date": "2026-12-05T12:07:15Z"
+  },
+  "f6393f40b2d4": {
+   "id": "f6393f40b2d4",
+   "title": "Welsh Conservatives question future of gender service after surgery review",
+   "link": "https://nation.cymru/news/welsh-conservatives-question-future-of-gender-service-after-surgery-review/",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-04T13:53:44Z"
+   "date": "2026-12-05T12:31:47Z"
   },
-  "a2ebb530ff3c": {
-   "id": "a2ebb530ff3c",
-   "title": "Judge halts voter-approved ban on transgender students in girls school sports in Washington state",
-   "link": "https://thehill.com/homenews/education/6259306-washington-state-transgender-student-athlete-ban/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-04T15:05:59Z"
-  },
-  "70e2806774e7": {
-   "id": "70e2806774e7",
-   "title": "House GOP looks to extend stock trading restrictions to the president and Supreme Court",
-   "link": "https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
-   "lean": "centre",
-   "date": "2026-12-04T21:11:49Z"
-  },
-  "0f00a7f465de": {
-   "id": "0f00a7f465de",
-   "title": "Trump super PAC spent $471M on bruising midterms",
-   "link": "https://thehill.com/homenews/6259282-maga-inc-midterm-spending/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-04T15:17:38Z"
-  },
-  "4b26e9e98a34": {
-   "id": "4b26e9e98a34",
-   "title": "Mayor Luke Campbell quits Reform UK",
-   "link": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
-   "source": "bbc",
-   "sourceName": "BBC News",
-   "lean": "centre",
-   "date": "2026-12-04T23:19:32Z"
+  "c9e307b68f20": {
+   "id": "c9e307b68f20",
+   "title": "MI6 tracking ‘potentially catastrophic risks’ linked to AI – spy chief",
+   "link": "https://nation.cymru/news/mi6-tracking-potentially-catastrophic-risks-linked-to-ai-spy-chief/",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-05T12:59:37Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
