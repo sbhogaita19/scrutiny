@@ -1,221 +1,180 @@
 {
- "generated_at": "2026-12-05T22:18:43Z",
+ "generated_at": "2026-12-06T03:56:18Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Press secretary appointment, US court rulings and Welsh devolution debates dominate",
-  "overview": "The US White House names a new press secretary while courts hear high‑profile cases, and Wales sees renewed calls for more devolved powers. In the UK, party politics face turmoil over candidate selections and gender‑service reviews.",
+  "headline": "Devolution, party turmoil and US legal battles dominate politics today",
+  "overview": "Wales pushes for more powers while UK Conservatives grapple with candidate shortages. In the US, courts continue to check President Trump's projects and stock‑trading rules for officials.",
   "stories": [
    {
-    "title": "White House names new press secretary",
-    "section": "us",
-    "topic": "president",
-    "what_happened": "President Trump appointed former UN ambassador Mike Waltz as press secretary, filling a vacancy that has existed since summer. Waltz previously left his role as national security adviser in 2025.",
-    "why_it_matters": "The appointment illustrates executive control over communications, a key element of the US presidency studied in the A‑level syllabus. It also raises questions about the balance of power between the executive and the media.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The administration says Waltz’s diplomatic experience will improve the White House’s messaging."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents warn that his close ties to the administration could reduce transparency."
-     }
-    ],
-    "key_term": {
-     "term": "Executive privilege",
-     "definition": "The right of the president to keep certain communications confidential."
-    },
-    "exam_use": "Use as evidence in an essay on the powers and limits of the US executive.",
-    "sources": [
-     "00123aaa7e41"
-    ]
-   },
-   {
-    "title": "Supreme Court denies stay for Fort Hood shooter execution",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The US Supreme Court refused a request to halt the firing‑squad execution of former Army major Nidal Hasan. The decision was announced on 5 December after earlier updates on 3‑4 December.",
-    "why_it_matters": "The case highlights the Court’s role in interpreting the Constitution’s Eighth Amendment on cruel and unusual punishment, a core topic in the A‑level constitution unit.",
-    "perspectives": [
-     {
-      "label": "From the right",
-      "text": "Supporters say the execution upholds law and order."
-     },
-     {
-      "label": "From the left",
-      "text": "Critics argue it raises human‑rights concerns and the morality of capital punishment."
-     }
-    ],
-    "key_term": {
-     "term": "Eighth Amendment",
-     "definition": "A constitutional provision prohibiting cruel and unusual punishment."
-    },
-    "exam_use": "Cite when discussing judicial review of capital‑punishment cases.",
-    "sources": [
-     "a12c23b659cc"
-    ]
-   },
-   {
-    "title": "Trump pardons Billie Holiday and others",
-    "section": "us",
-    "topic": "president",
-    "what_happened": "President Trump issued a pardon for jazz singer Billie Holiday, convicted in 1947 for a drug offence, along with dozens of other individuals. The pardons were announced on 5 December.",
-    "why_it_matters": "Presidential pardons are an executive power that can override judicial decisions, relevant to the A‑level study of checks and balances.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "They claim the pardons correct historic injustices."
-     },
-     {
-      "label": "Critics argue",
-      "text": "They warn the use of pardons for political favour undermines the rule of law."
-     }
-    ],
-    "key_term": {
-     "term": "Pardon",
-     "definition": "A presidential power to forgive a crime and restore rights."
-    },
-    "exam_use": "Useful when evaluating the scope of presidential clemency in an essay on executive powers.",
-    "sources": [
-     "3dde4e600bdc"
-    ]
-   },
-   {
-    "title": "Welsh Conservatives call for gender service review",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "The Welsh Conservative Party urged a rethink of the Welsh Gender Service after an independent review found complications in five of the first 26 patients. The call was reported on 5 December.",
-    "why_it_matters": "The issue illustrates how pressure groups and party politics influence health policy, linking to the A‑level topic of pressure groups and party behaviour.",
-    "perspectives": [
-     {
-      "label": "From the right",
-      "text": "Conservatives argue the service needs stricter oversight to protect patients."
-     },
-     {
-      "label": "From the left",
-      "text": "LGBTQ+ advocates warn the review could undermine trans rights."
-     }
-    ],
-    "key_term": {
-     "term": "Pressure group",
-     "definition": "An organised group that seeks to influence public policy without seeking election."
-    },
-    "exam_use": "Cite as a case study of party‑pressure‑group interaction in a policy‑change essay.",
-    "sources": [
-     "f6393f40b2d4"
-    ]
-   },
-   {
-    "title": "Wales demands powers equal to Scotland’s",
+    "title": "Wales seeks powers equal to Scotland",
     "section": "ukgov",
-    "topic": "devolution",
-    "what_happened": "Welsh lecturer Stephen Clear argued that the Senedd is being denied the same devolved powers as the Scottish Parliament, citing recent demands for greater authority over broadcasting and procurement. Report published 5 December.",
-    "why_it_matters": "The debate touches on the constitutional arrangement of the UK, a key A‑level focus on devolution and the balance of power between Westminster and the nations.",
+    "topic": "constitution",
+    "what_happened": "The Senedd voted to demand greater devolved powers, arguing Wales is denied the same authority as Scotland. Legal scholars say the move could require a change to the devolution settlement.",
+    "why_it_matters": "The issue tests the UK’s uncodified constitution and the balance of power between Westminster and devolved bodies, a key AQA topic. It also illustrates how devolution can evolve without a single written document.",
     "perspectives": [
      {
-      "label": "From the left",
-      "text": "Advocates say parity is essential for democratic fairness."
+      "label": "Supporters argue",
+      "text": "Welsh leaders claim parity is needed for fair representation across the UK."
      },
      {
-      "label": "From the right",
-      "text": "Unionists warn that further devolution could weaken UK cohesion."
+      "label": "Critics argue",
+      "text": "Some Westminster officials warn that expanding powers could fragment the union."
+     },
+     {
+      "label": "From the left",
+      "text": "Labour‑aligned groups see the demand as a step toward greater regional democracy."
      }
     ],
     "key_term": {
-     "term": "Devolution",
-     "definition": "The statutory transfer of powers from the central government to regional bodies."
+     "term": "devolution",
+     "definition": "The transfer of powers from central government to regional bodies."
     },
-    "exam_use": "Use as evidence when comparing the devolution settlements of Wales and Scotland.",
+    "exam_use": "Use as evidence in an essay on the flexibility of the UK constitution and the political forces shaping devolution.",
     "sources": [
      "57d184f42ed3"
     ]
    },
    {
-    "title": "Conservative candidate selection chaos",
+    "title": "Conservative candidate shortlist chaos",
     "section": "ukpol",
     "topic": "parties",
-    "what_happened": "Only 18 of 635 Conservative candidates had been selected by 5 December, prompting accusations of mismanagement and calls for imposed shortlists by party leadership. The story appeared in The Guardian.",
-    "why_it_matters": "Candidate selection processes are a core aspect of party organisation, examined in the A‑level syllabus on political parties and internal democracy.",
+    "what_happened": "Only 18 of 635 Conservative parliamentary candidates have been selected, prompting accusations of mismanagement. Party officials are considering imposing shortlists to speed the process.",
+    "why_it_matters": "The story highlights internal party organisation and the role of pressure groups (party activists) in candidate selection, relevant to the AQA unit on political parties and participation.",
     "perspectives": [
      {
-      "label": "From the right",
-      "text": "Party officials claim the delays are due to a need for thorough vetting."
+      "label": "Party insiders argue",
+      "text": "Shortlists would ensure qualified candidates and restore order."
      },
      {
-      "label": "From the left",
-      "text": "Activists argue the process shows a lack of grassroots involvement."
+      "label": "Grassroots critics argue",
+      "text": "Imposing shortlists undermines local democracy within the party."
+     },
+     {
+      "label": "From the right",
+      "text": "Some conservatives view the chaos as evidence of a need for stronger central control."
      }
     ],
     "key_term": {
-     "term": "Candidate selection",
-     "definition": "The method by which a political party chooses its representatives for elections."
+     "term": "candidate selection",
+     "definition": "The process by which a party chooses who will stand for election."
     },
-    "exam_use": "Reference in an essay on party structures and internal democracy.",
+    "exam_use": "Cite when discussing how party structures affect democratic representation.",
     "sources": [
      "008ee9dfbdd5"
+    ]
+   },
+   {
+    "title": "Judge blocks Trump’s memorial arch",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "A federal judge issued an injunction preventing construction of a presidential memorial arch proposed by Donald Trump. This is the second court order halting the project.",
+    "why_it_matters": "The case illustrates judicial review of executive actions, a core concept in the US Constitution unit on the courts and separation of powers.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "The arch violates environmental regulations and public land use laws."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Trump’s team says the ruling infringes on presidential authority."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressive groups view the decision as a win for checks on executive overreach."
+     }
+    ],
+    "key_term": {
+     "term": "judicial review",
+     "definition": "The power of courts to assess the legality of government actions."
+    },
+    "exam_use": "Use as a recent example of how US courts can limit executive projects in an essay on checks and balances.",
+    "sources": [
+     "17f03edd65cf"
+    ]
+   },
+   {
+    "title": "House GOP proposes stock‑trading ban for officials",
+    "section": "us",
+    "topic": "us-parties",
+    "what_happened": "Republicans in the House plan legislation to bar the President and Supreme Court justices from trading stocks while in office. The bill is expected to be debated next week.",
+    "why_it_matters": "The proposal touches on ethics, accountability and the separation of powers, linking to AQA topics on the US executive and judicial branches.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Restricting trades would prevent conflicts of interest and restore public trust."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opponents claim the measure could overreach and limit personal freedoms of officials."
+     },
+     {
+      "label": "From the right",
+      "text": "Some conservatives worry the bill could set a precedent for further constraints on elected leaders."
+     }
+    ],
+    "key_term": {
+     "term": "conflict of interest",
+     "definition": "A situation where personal interests could improperly influence official duties."
+    },
+    "exam_use": "Reference when evaluating reforms aimed at increasing political accountability in the US.",
+    "sources": [
+     "70e2806774e7"
+    ]
+   },
+   {
+    "title": "EU debates carbon‑storage requirement for oil firms",
+    "section": "ideas",
+    "topic": "ecologism",
+    "what_happened": "European officials are considering rules that would force major oil companies to store carbon as a condition for continued fossil‑fuel sales. The policy aims to fund climate‑change technology.",
+    "why_it_matters": "The proposal reflects ecologism’s emphasis on environmental protection and state intervention, linking to the AQA political ideas unit on ideologies.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Carbon storage would drive investment in green technology and reduce emissions."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Industry groups warn it could increase costs and hurt economic competitiveness."
+     },
+     {
+      "label": "From the left",
+      "text": "Green parties see it as a necessary step toward a sustainable economy."
+     }
+    ],
+    "key_term": {
+     "term": "ecologism",
+     "definition": "A political ideology prioritising environmental sustainability and ecological balance."
+    },
+    "exam_use": "Use as contemporary evidence when comparing ecologism with other ideologies in an essay.",
+    "sources": [
+     "680aee1c5bd2"
     ]
    }
   ],
   "compare": {
-   "theme": "constitutions",
-   "uk": "The UK has an uncodified constitution relying on statutes, conventions and judicial decisions, meaning changes often occur through parliamentary legislation.",
-   "us": "The US has a single written constitution that sets out the separation of powers and can only be amended by a rigorous process.",
-   "insight": "The contrast shows how the UK’s flexible system allows quicker adaptation, while the US system provides stronger legal certainty and protection of rights.",
+   "theme": "courts",
+   "uk": "UK courts operate under parliamentary sovereignty, with the Supreme Court able to review legislation but not overturn primary law without Parliament’s consent.",
+   "us": "US courts, especially the Supreme Court, can strike down federal laws and executive actions as unconstitutional through judicial review.",
+   "insight": "The contrast shows the UK’s more limited judicial power versus the US’s strong check on both legislature and executive, highlighting different constitutional balances.",
    "sources": [
     "57d184f42ed3",
-    "a12c23b659cc"
+    "17f03edd65cf"
    ]
   },
   "ideas_lens": {
-   "ideology": "liberalism",
-   "text": "The presidential pardons of Billie Holiday reflect liberal ideas of individual liberty and correcting past injustices, echoing John Locke’s emphasis on natural rights and the modern liberal view of state intervention to protect freedoms.",
+   "ideology": "conservatism",
+   "text": "The Conservative push for candidate shortlists reflects a desire for order and tradition within the party, echoing Burke’s emphasis on preserving established institutions while adapting to modern challenges.",
    "sources": [
-    "3dde4e600bdc"
+    "008ee9dfbdd5"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which the US President’s powers of appointment and pardon can be checked by other branches of government.",
+   "question": "Assess the extent to which courts can limit executive power in the UK and the US, using recent examples.",
    "section": "us",
-   "tip": "Structure your answer by analysing each power separately, using recent examples of appointments and pardons, and evaluate judicial and legislative checks."
+   "tip": "Compare judicial review in the US (Trump arch case) with the UK’s limited court powers, linking to constitutional principles."
   }
  },
  "refs": {
-  "00123aaa7e41": {
-   "id": "00123aaa7e41",
-   "title": "What you need to know about new White House press secretary Mike Waltz",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-12-05T22:01:00Z"
-  },
-  "a12c23b659cc": {
-   "id": "a12c23b659cc",
-   "title": "Fort Hood shooter executed by firing squad after Supreme Court again denies request to put his execution on hold",
-   "link": "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/",
-   "source": "scotusblog",
-   "sourceName": "SCOTUSblog",
-   "lean": "non-partisan",
-   "date": "2026-12-05T19:54:49Z"
-  },
-  "3dde4e600bdc": {
-   "id": "3dde4e600bdc",
-   "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-12-05T18:25:34Z"
-  },
-  "f6393f40b2d4": {
-   "id": "f6393f40b2d4",
-   "title": "Welsh Conservatives question future of gender service after surgery review",
-   "link": "https://nation.cymru/news/welsh-conservatives-question-future-of-gender-service-after-surgery-review/",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-05T12:31:47Z"
-  },
   "57d184f42ed3": {
    "id": "57d184f42ed3",
    "title": "Why is Wales being denied the same devolution powers as Scotland?",
@@ -223,7 +182,7 @@
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-05T19:40:27Z"
+   "date": "2026-12-05T20:30:27Z"
   },
   "008ee9dfbdd5": {
    "id": "008ee9dfbdd5",
@@ -233,6 +192,33 @@
    "sourceName": "The Guardian",
    "lean": "centre-left",
    "date": "2026-12-05T08:00:21Z"
+  },
+  "17f03edd65cf": {
+   "id": "17f03edd65cf",
+   "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
+   "link": "https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-04T17:31:26Z"
+  },
+  "70e2806774e7": {
+   "id": "70e2806774e7",
+   "title": "House GOP looks to extend stock trading restrictions to the president and Supreme Court",
+   "link": "https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-04T21:11:49Z"
+  },
+  "680aee1c5bd2": {
+   "id": "680aee1c5bd2",
+   "title": "EU considers forcing Big Oil to store carbon as a condition to keep selling fossil fuels",
+   "link": "https://www.politico.eu/article/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-fossil-fuels/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "source": "politicoeu",
+   "sourceName": "Politico Europe",
+   "lean": "centre",
+   "date": "2026-12-04T18:06:57Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
