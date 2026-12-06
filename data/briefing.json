@@ -1,224 +1,233 @@
 {
- "generated_at": "2026-12-06T03:56:18Z",
+ "generated_at": "2026-12-06T14:24:40Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Devolution, party turmoil and US legal battles dominate politics today",
-  "overview": "Wales pushes for more powers while UK Conservatives grapple with candidate shortages. In the US, courts continue to check President Trump's projects and stock‑trading rules for officials.",
+  "headline": "Parliamentary reforms, US Senate shift and tech hearings dominate",
+  "overview": "Britain debates a £40bn Westminster upgrade and a SNP bill to strip a peerage, while the US sees Senate leader Chuck Schumer announce his 2028 retirement and tech CEO Jensen Huang faces a lengthy Senate grilling.",
   "stories": [
    {
-    "title": "Wales seeks powers equal to Scotland",
+    "title": "£40bn Westminster modernisation plan",
     "section": "ukgov",
-    "topic": "constitution",
-    "what_happened": "The Senedd voted to demand greater devolved powers, arguing Wales is denied the same authority as Scotland. Legal scholars say the move could require a change to the devolution settlement.",
-    "why_it_matters": "The issue tests the UK’s uncodified constitution and the balance of power between Westminster and devolved bodies, a key AQA topic. It also illustrates how devolution can evolve without a single written document.",
+    "topic": "parliament",
+    "what_happened": "Four major trade‑union leaders have urged MPs to support a £40bn scheme to modernise the Palace of Westminster, with a free‑vote scheduled before 2030. The proposal aims to upgrade safety, accessibility and digital infrastructure.",
+    "why_it_matters": "The plan illustrates how the UK government can use public spending to address institutional decay, linking to the A‑level focus on the role of Parliament and its relationship with the executive. It also raises questions about fiscal priority and accountability.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Welsh leaders claim parity is needed for fair representation across the UK."
+      "text": "Unions say the investment is essential to protect MPs and staff and to keep the historic building fit for modern democracy."
      },
      {
       "label": "Critics argue",
-      "text": "Some Westminster officials warn that expanding powers could fragment the union."
+      "text": "Some MPs worry the cost is excessive and could divert funds from public services such as health and education."
      },
      {
-      "label": "From the left",
-      "text": "Labour‑aligned groups see the demand as a step toward greater regional democracy."
+      "label": "From the right",
+      "text": "Conservative commentators stress the need for a cost‑benefit analysis and warn against unchecked spending."
      }
     ],
     "key_term": {
-     "term": "devolution",
-     "definition": "The transfer of powers from central government to regional bodies."
+     "term": "Public spending",
+     "definition": "Government expenditure on goods, services or projects for the public good."
     },
-    "exam_use": "Use as evidence in an essay on the flexibility of the UK constitution and the political forces shaping devolution.",
+    "exam_use": "Use as evidence in a ‘evaluate’ essay on whether large‑scale public investment in parliamentary infrastructure is justified.",
     "sources": [
-     "57d184f42ed3"
+     "ec220d13a2d3"
     ]
    },
    {
-    "title": "Conservative candidate shortlist chaos",
+    "title": "SNP proposes bill to remove Mandelson’s peerage",
     "section": "ukpol",
     "topic": "parties",
-    "what_happened": "Only 18 of 635 Conservative parliamentary candidates have been selected, prompting accusations of mismanagement. Party officials are considering imposing shortlists to speed the process.",
-    "why_it_matters": "The story highlights internal party organisation and the role of pressure groups (party activists) in candidate selection, relevant to the AQA unit on political parties and participation.",
+    "what_happened": "The Scottish National Party will table a private‑member’s bill in Westminster seeking to strip former Labour minister Peter Mandelson of his life peerage. The SNP claims the government has failed to act on its own recommendations.",
+    "why_it_matters": "The move highlights party competition and the use of parliamentary procedures to achieve political aims, key concepts in the A‑level study of political parties and pressure groups.",
     "perspectives": [
      {
-      "label": "Party insiders argue",
-      "text": "Shortlists would ensure qualified candidates and restore order."
+      "label": "Supporters argue",
+      "text": "SNP members say the bill upholds standards of public life and holds the establishment to account."
      },
      {
-      "label": "Grassroots critics argue",
-      "text": "Imposing shortlists undermines local democracy within the party."
+      "label": "Critics argue",
+      "text": "Opponents view it as a symbolic gesture that wastes parliamentary time and could set a precedent for politicising honours."
      },
      {
-      "label": "From the right",
-      "text": "Some conservatives view the chaos as evidence of a need for stronger central control."
+      "label": "From the left",
+      "text": "Labour supporters argue the focus should be on policy reforms rather than targeting individuals."
      }
     ],
     "key_term": {
-     "term": "candidate selection",
-     "definition": "The process by which a party chooses who will stand for election."
+     "term": "Private‑member’s bill",
+     "definition": "A proposal for new legislation introduced by an MP or peer who is not a government minister."
     },
-    "exam_use": "Cite when discussing how party structures affect democratic representation.",
+    "exam_use": "Cite in a ‘discuss’ essay on the effectiveness of parliamentary tactics used by opposition parties.",
     "sources": [
-     "008ee9dfbdd5"
+     "7674f87794d3"
     ]
    },
    {
-    "title": "Judge blocks Trump’s memorial arch",
+    "title": "Chuck Schumer to stand down in 2028",
+    "section": "us",
+    "topic": "congress",
+    "what_happened": "Senate Majority Leader Chuck Schumer announced he will not seek re‑election in 2028, ending a 54‑year congressional career. He will remain leader for the next two years.",
+    "why_it_matters": "Schumer’s exit will trigger a leadership contest and could shift Senate dynamics, illustrating the US Congress’s institutional continuity and the impact of individual careers on party leadership.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Democrats welcome the chance for fresh leadership and new strategic direction."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Republicans warn the change may embolden Democratic agenda ahead of the 2028 elections."
+     },
+     {
+      "label": "From the centre",
+      "text": "Political analysts note the retirement reflects normal turnover and may stabilise intra‑party tensions."
+     }
+    ],
+    "key_term": {
+     "term": "Majority leader",
+     "definition": "The head of the party with the most seats in a legislative chamber, responsible for setting the agenda."
+    },
+    "exam_use": "Use as evidence in a ‘to what extent’ essay on how leadership changes affect legislative priorities in the US Senate.",
+    "sources": [
+     "d259017cb711"
+    ]
+   },
+   {
+    "title": "Supreme Court refuses to halt Fort Hood execution",
     "section": "us",
     "topic": "us-courts",
-    "what_happened": "A federal judge issued an injunction preventing construction of a presidential memorial arch proposed by Donald Trump. This is the second court order halting the project.",
-    "why_it_matters": "The case illustrates judicial review of executive actions, a core concept in the US Constitution unit on the courts and separation of powers.",
+    "what_happened": "The US Supreme Court declined a petition to stay the execution of former Army major Nidal Hasan, allowing the firing‑squad sentence to proceed. The decision was issued on 5 December.",
+    "why_it_matters": "The case underscores the Court’s role in interpreting constitutional protections and the limits of judicial intervention in criminal sentencing, a core topic in the US Constitution and courts unit.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The arch violates environmental regulations and public land use laws."
+      "text": "Proponents of the decision say it respects the rule of law and the executive’s authority over criminal punishment."
      },
      {
       "label": "Critics argue",
-      "text": "Trump’s team says the ruling infringes on presidential authority."
-     },
-     {
-      "label": "From the left",
-      "text": "Progressive groups view the decision as a win for checks on executive overreach."
-     }
-    ],
-    "key_term": {
-     "term": "judicial review",
-     "definition": "The power of courts to assess the legality of government actions."
-    },
-    "exam_use": "Use as a recent example of how US courts can limit executive projects in an essay on checks and balances.",
-    "sources": [
-     "17f03edd65cf"
-    ]
-   },
-   {
-    "title": "House GOP proposes stock‑trading ban for officials",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "Republicans in the House plan legislation to bar the President and Supreme Court justices from trading stocks while in office. The bill is expected to be debated next week.",
-    "why_it_matters": "The proposal touches on ethics, accountability and the separation of powers, linking to AQA topics on the US executive and judicial branches.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Restricting trades would prevent conflicts of interest and restore public trust."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents claim the measure could overreach and limit personal freedoms of officials."
+      "text": "Human‑rights groups argue the Court missed an opportunity to address due‑process concerns."
      },
      {
       "label": "From the right",
-      "text": "Some conservatives worry the bill could set a precedent for further constraints on elected leaders."
+      "text": "Conservatives view the ruling as a reaffirmation of judicial restraint."
      }
     ],
     "key_term": {
-     "term": "conflict of interest",
-     "definition": "A situation where personal interests could improperly influence official duties."
+     "term": "Stay of execution",
+     "definition": "A court order temporarily halting the carrying out of a death sentence."
     },
-    "exam_use": "Reference when evaluating reforms aimed at increasing political accountability in the US.",
+    "exam_use": "Reference in a ‘evaluate’ essay on the balance of power between the US judiciary and executive in capital‑punishment cases.",
     "sources": [
-     "70e2806774e7"
+     "a12c23b659cc"
     ]
    },
    {
-    "title": "EU debates carbon‑storage requirement for oil firms",
-    "section": "ideas",
-    "topic": "ecologism",
-    "what_happened": "European officials are considering rules that would force major oil companies to store carbon as a condition for continued fossil‑fuel sales. The policy aims to fund climate‑change technology.",
-    "why_it_matters": "The proposal reflects ecologism’s emphasis on environmental protection and state intervention, linking to the AQA political ideas unit on ideologies.",
+    "title": "Jensen Huang’s Senate hearing on AI funding",
+    "section": "us",
+    "topic": "us-elections",
+    "what_happened": "Nvidia CEO Jensen Huang testified for nearly 12 hours before the Senate Banking Committee, answering 138 repeated questions about AI development and government funding. A 253‑page transcript was released.",
+    "why_it_matters": "The hearing illustrates congressional oversight of high‑tech industry and the political stakes of AI policy, linking to the A‑level theme of elections and policy making in the US.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Carbon storage would drive investment in green technology and reduce emissions."
+      "text": "Democrats say the scrutiny ensures transparency and safeguards public interest in emerging technologies."
      },
      {
       "label": "Critics argue",
-      "text": "Industry groups warn it could increase costs and hurt economic competitiveness."
+      "text": "Tech industry observers warn the grilling could stifle innovation and reflect partisan bias."
      },
      {
       "label": "From the left",
-      "text": "Green parties see it as a necessary step toward a sustainable economy."
+      "text": "Progressive groups call for stricter regulation of AI to protect workers."
      }
     ],
     "key_term": {
-     "term": "ecologism",
-     "definition": "A political ideology prioritising environmental sustainability and ecological balance."
+     "term": "Oversight",
+     "definition": "The process by which a legislative body monitors and reviews the actions of the executive and other agencies."
     },
-    "exam_use": "Use as contemporary evidence when comparing ecologism with other ideologies in an essay.",
+    "exam_use": "Use as evidence in a ‘discuss’ essay on the effectiveness of congressional oversight of the tech sector.",
     "sources": [
-     "680aee1c5bd2"
+     "63a5f53530d6"
     ]
    }
   ],
   "compare": {
-   "theme": "courts",
-   "uk": "UK courts operate under parliamentary sovereignty, with the Supreme Court able to review legislation but not overturn primary law without Parliament’s consent.",
-   "us": "US courts, especially the Supreme Court, can strike down federal laws and executive actions as unconstitutional through judicial review.",
-   "insight": "The contrast shows the UK’s more limited judicial power versus the US’s strong check on both legislature and executive, highlighting different constitutional balances.",
+   "theme": "legislatures",
+   "uk": "The UK Parliament is a single, sovereign body that can pass legislation without a written constitution, as shown by the SNP’s private‑member’s bill initiative.",
+   "us": "The US Congress is a bicameral legislature constrained by a written constitution, with leadership changes like Schumer’s retirement influencing party control.",
+   "insight": "The contrast highlights how the UK’s flexible parliamentary system allows rapid procedural moves, whereas the US system embeds more structural checks and balances.",
    "sources": [
-    "57d184f42ed3",
-    "17f03edd65cf"
+    "7674f87794d3",
+    "d259017cb711"
    ]
   },
   "ideas_lens": {
-   "ideology": "conservatism",
-   "text": "The Conservative push for candidate shortlists reflects a desire for order and tradition within the party, echoing Burke’s emphasis on preserving established institutions while adapting to modern challenges.",
+   "ideology": "liberalism",
+   "text": "Trump’s pardon of Billie Holiday reflects liberalism’s emphasis on individual liberty and the correction of past injustices, echoing John Stuart Mill’s argument for protecting personal freedoms against state overreach.",
    "sources": [
-    "008ee9dfbdd5"
+    "3dde4e600bdc"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which courts can limit executive power in the UK and the US, using recent examples.",
-   "section": "us",
-   "tip": "Compare judicial review in the US (Trump arch case) with the UK’s limited court powers, linking to constitutional principles."
+   "question": "Assess the extent to which parliamentary reforms in the UK and leadership changes in the US Senate influence democratic accountability.",
+   "section": "ukgov | us",
+   "tip": "Compare the mechanisms of parliamentary scrutiny and Senate leadership succession, using the Westminster upgrade plan and Schumer’s retirement as case studies."
   }
  },
  "refs": {
-  "57d184f42ed3": {
-   "id": "57d184f42ed3",
-   "title": "Why is Wales being denied the same devolution powers as Scotland?",
-   "link": "https://nation.cymru/feature/why-is-wales-being-denied-the-same-devolution-powers-as-scotland/",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-05T20:30:27Z"
-  },
-  "008ee9dfbdd5": {
-   "id": "008ee9dfbdd5",
-   "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
-   "link": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
+  "ec220d13a2d3": {
+   "id": "ec220d13a2d3",
+   "title": "Unions urge MPs to back plan of up to £40bn for parliament – or put lives at risk",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/06/unions-palace-of-westminster-modernise",
    "source": "guardian",
    "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-12-05T08:00:21Z"
+   "date": "2026-12-06T10:00:53Z"
   },
-  "17f03edd65cf": {
-   "id": "17f03edd65cf",
-   "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
-   "link": "https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
-   "lean": "centre",
-   "date": "2026-12-04T17:31:26Z"
+  "7674f87794d3": {
+   "id": "7674f87794d3",
+   "title": "SNP to lodge Bill on stripping Peter Mandelson of peerage",
+   "link": "https://nation.cymru/news/snp-to-lodge-bill-on-stripping-peter-mandelson-of-peerage/",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-06T12:33:33Z"
   },
-  "70e2806774e7": {
-   "id": "70e2806774e7",
-   "title": "House GOP looks to extend stock trading restrictions to the president and Supreme Court",
-   "link": "https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
+  "d259017cb711": {
+   "id": "d259017cb711",
+   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+   "source": "bbcus",
+   "sourceName": "BBC News (US)",
    "lean": "centre",
-   "date": "2026-12-04T21:11:49Z"
+   "date": "2026-12-06T12:50:20Z"
   },
-  "680aee1c5bd2": {
-   "id": "680aee1c5bd2",
-   "title": "EU considers forcing Big Oil to store carbon as a condition to keep selling fossil fuels",
-   "link": "https://www.politico.eu/article/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-fossil-fuels/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "source": "politicoeu",
-   "sourceName": "Politico Europe",
-   "lean": "centre",
-   "date": "2026-12-04T18:06:57Z"
+  "a12c23b659cc": {
+   "id": "a12c23b659cc",
+   "title": "Fort Hood shooter executed by firing squad after Supreme Court again denies request to put his execution on hold",
+   "link": "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/",
+   "source": "scotusblog",
+   "sourceName": "SCOTUSblog",
+   "lean": "non-partisan",
+   "date": "2026-12-05T19:54:49Z"
+  },
+  "63a5f53530d6": {
+   "id": "63a5f53530d6",
+   "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+   "source": "npr",
+   "sourceName": "NPR",
+   "lean": "centre-left",
+   "date": "2026-12-05T03:49:54Z"
+  },
+  "3dde4e600bdc": {
+   "id": "3dde4e600bdc",
+   "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+   "source": "npr",
+   "sourceName": "NPR",
+   "lean": "centre-left",
+   "date": "2026-12-05T18:25:34Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
