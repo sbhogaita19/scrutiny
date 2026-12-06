@@ -1,180 +1,216 @@
 {
- "generated_at": "2026-12-06T14:24:40Z",
+ "generated_at": "2026-12-06T22:22:24Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Parliamentary reforms, US Senate shift and tech hearings dominate",
-  "overview": "Britain debates a £40bn Westminster upgrade and a SNP bill to strip a peerage, while the US sees Senate leader Chuck Schumer announce his 2028 retirement and tech CEO Jensen Huang faces a lengthy Senate grilling.",
+  "headline": "Schumer retirement sparks US Senate race; UK parties eye reforms",
+  "overview": "US Senate Democratic leader Chuck Schumer announced he will not stand in 2028, prompting both parties to plan succession. In the UK, Labour warns the Tories’ plan to leave the European Court of Human Rights could damage the Good Friday Agreement, while Plaid Cymru sees a chance to double its Westminster seats.",
   "stories": [
    {
-    "title": "£40bn Westminster modernisation plan",
-    "section": "ukgov",
-    "topic": "parliament",
-    "what_happened": "Four major trade‑union leaders have urged MPs to support a £40bn scheme to modernise the Palace of Westminster, with a free‑vote scheduled before 2030. The proposal aims to upgrade safety, accessibility and digital infrastructure.",
-    "why_it_matters": "The plan illustrates how the UK government can use public spending to address institutional decay, linking to the A‑level focus on the role of Parliament and its relationship with the executive. It also raises questions about fiscal priority and accountability.",
+    "title": "Senate leader Schumer steps down",
+    "section": "us",
+    "topic": "us-constitution",
+    "what_happened": "Democratic Senate leader Chuck Schumer said he will not seek re‑election in 2028, describing his exit as passing the baton. He first won office in 1974.",
+    "why_it_matters": "The change affects the balance of power in the US Senate, a key element of the constitutional separation of powers. It also illustrates party leadership succession, relevant to A‑level study of the US Constitution and legislative politics.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Unions say the investment is essential to protect MPs and staff and to keep the historic building fit for modern democracy."
+      "text": "Democrats see an opportunity to refresh leadership and appeal to younger voters."
      },
      {
       "label": "Critics argue",
-      "text": "Some MPs worry the cost is excessive and could divert funds from public services such as health and education."
+      "text": "Republicans warn the vacancy could open a path for a GOP gain in New York."
      },
      {
       "label": "From the right",
-      "text": "Conservative commentators stress the need for a cost‑benefit analysis and warn against unchecked spending."
+      "text": "Conservative commentators stress the need for a strong opposition to check the Biden administration."
      }
     ],
     "key_term": {
-     "term": "Public spending",
-     "definition": "Government expenditure on goods, services or projects for the public good."
+     "term": "Senate majority leader",
+     "definition": "The senior senator of the majority party who sets the legislative agenda."
     },
-    "exam_use": "Use as evidence in a ‘evaluate’ essay on whether large‑scale public investment in parliamentary infrastructure is justified.",
-    "sources": [
-     "ec220d13a2d3"
-    ]
-   },
-   {
-    "title": "SNP proposes bill to remove Mandelson’s peerage",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "The Scottish National Party will table a private‑member’s bill in Westminster seeking to strip former Labour minister Peter Mandelson of his life peerage. The SNP claims the government has failed to act on its own recommendations.",
-    "why_it_matters": "The move highlights party competition and the use of parliamentary procedures to achieve political aims, key concepts in the A‑level study of political parties and pressure groups.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "SNP members say the bill upholds standards of public life and holds the establishment to account."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents view it as a symbolic gesture that wastes parliamentary time and could set a precedent for politicising honours."
-     },
-     {
-      "label": "From the left",
-      "text": "Labour supporters argue the focus should be on policy reforms rather than targeting individuals."
-     }
-    ],
-    "key_term": {
-     "term": "Private‑member’s bill",
-     "definition": "A proposal for new legislation introduced by an MP or peer who is not a government minister."
-    },
-    "exam_use": "Cite in a ‘discuss’ essay on the effectiveness of parliamentary tactics used by opposition parties.",
-    "sources": [
-     "7674f87794d3"
-    ]
-   },
-   {
-    "title": "Chuck Schumer to stand down in 2028",
-    "section": "us",
-    "topic": "congress",
-    "what_happened": "Senate Majority Leader Chuck Schumer announced he will not seek re‑election in 2028, ending a 54‑year congressional career. He will remain leader for the next two years.",
-    "why_it_matters": "Schumer’s exit will trigger a leadership contest and could shift Senate dynamics, illustrating the US Congress’s institutional continuity and the impact of individual careers on party leadership.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Democrats welcome the chance for fresh leadership and new strategic direction."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Republicans warn the change may embolden Democratic agenda ahead of the 2028 elections."
-     },
-     {
-      "label": "From the centre",
-      "text": "Political analysts note the retirement reflects normal turnover and may stabilise intra‑party tensions."
-     }
-    ],
-    "key_term": {
-     "term": "Majority leader",
-     "definition": "The head of the party with the most seats in a legislative chamber, responsible for setting the agenda."
-    },
-    "exam_use": "Use as evidence in a ‘to what extent’ essay on how leadership changes affect legislative priorities in the US Senate.",
+    "exam_use": "Use as evidence of how leadership changes can shift legislative dynamics in an essay on the US Congress.",
     "sources": [
      "d259017cb711"
     ]
    },
    {
-    "title": "Supreme Court refuses to halt Fort Hood execution",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The US Supreme Court declined a petition to stay the execution of former Army major Nidal Hasan, allowing the firing‑squad sentence to proceed. The decision was issued on 5 December.",
-    "why_it_matters": "The case underscores the Court’s role in interpreting constitutional protections and the limits of judicial intervention in criminal sentencing, a core topic in the US Constitution and courts unit.",
+    "title": "Labour warns of ECHR exit plan",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "Labour claims the government’s proposal to leave the European Court of Human Rights could undermine the Good Friday Agreement. The issue is being debated in Parliament.",
+    "why_it_matters": "The debate links to the A‑level topic of political parties and their role in shaping foreign‑policy decisions. It also touches on human rights protections under the UK’s constitutional framework.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Proponents of the decision say it respects the rule of law and the executive’s authority over criminal punishment."
+      "label": "Labour perspective",
+      "text": "Labour argues the move would damage peace in Northern Ireland and reduce rights protections."
      },
      {
-      "label": "Critics argue",
-      "text": "Human‑rights groups argue the Court missed an opportunity to address due‑process concerns."
+      "label": "Conservative perspective",
+      "text": "The government says leaving the ECHR would restore UK sovereignty over its laws."
      },
      {
-      "label": "From the right",
-      "text": "Conservatives view the ruling as a reaffirmation of judicial restraint."
+      "label": "Human‑rights groups",
+      "text": "Rights organisations warn the exit could weaken legal safeguards for citizens."
      }
     ],
     "key_term": {
-     "term": "Stay of execution",
-     "definition": "A court order temporarily halting the carrying out of a death sentence."
+     "term": "Good Friday Agreement",
+     "definition": "The 1998 peace accord that helped end conflict in Northern Ireland."
     },
-    "exam_use": "Reference in a ‘evaluate’ essay on the balance of power between the US judiciary and executive in capital‑punishment cases.",
+    "exam_use": "Cite as evidence when discussing how parties influence constitutional and international commitments.",
     "sources": [
-     "a12c23b659cc"
+     "4a59adeafc19"
     ]
    },
    {
-    "title": "Jensen Huang’s Senate hearing on AI funding",
-    "section": "us",
-    "topic": "us-elections",
-    "what_happened": "Nvidia CEO Jensen Huang testified for nearly 12 hours before the Senate Banking Committee, answering 138 repeated questions about AI development and government funding. A 253‑page transcript was released.",
-    "why_it_matters": "The hearing illustrates congressional oversight of high‑tech industry and the political stakes of AI policy, linking to the A‑level theme of elections and policy making in the US.",
+    "title": "Plaid Cymru seats projection",
+    "section": "ukpol",
+    "topic": "elections",
+    "what_happened": "A new poll suggests Plaid Cymru could increase its Westminster MPs from four to eight if a general election were held now. Labour would likely retain a majority.",
+    "why_it_matters": "The story illustrates electoral dynamics in a devolved nation, relevant to the A‑level study of elections and party systems in the UK.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Democrats say the scrutiny ensures transparency and safeguards public interest in emerging technologies."
+      "label": "Plaid Cymru view",
+      "text": "The party sees the projection as evidence of growing support for Welsh nationalism."
      },
      {
-      "label": "Critics argue",
-      "text": "Tech industry observers warn the grilling could stifle innovation and reflect partisan bias."
+      "label": "Labour view",
+      "text": "Labour acknowledges the rise but expects to hold the overall election."
      },
      {
-      "label": "From the left",
-      "text": "Progressive groups call for stricter regulation of AI to protect workers."
+      "label": "Analysts view",
+      "text": "Political analysts note the projection reflects shifting voter attitudes in Wales."
      }
     ],
     "key_term": {
-     "term": "Oversight",
-     "definition": "The process by which a legislative body monitors and reviews the actions of the executive and other agencies."
+     "term": "Devolution",
+     "definition": "The statutory granting of powers from the central UK government to regional bodies."
     },
-    "exam_use": "Use as evidence in a ‘discuss’ essay on the effectiveness of congressional oversight of the tech sector.",
+    "exam_use": "Use to illustrate how regional parties can affect national election outcomes in an essay on UK elections.",
     "sources": [
-     "63a5f53530d6"
+     "a38ff4a8aeda"
+    ]
+   },
+   {
+    "title": "GOP midterm losses open 2028 presidential field",
+    "section": "us",
+    "topic": "us-elections",
+    "what_happened": "Republicans suffered losses in the recent midterm elections, prompting several potential candidates to reconsider their 2028 presidential ambitions. Some are now making moves to boost their profiles.",
+    "why_it_matters": "Midterm results often reshape party strategies ahead of presidential elections, a key concept in the A‑level US elections and parties syllabus.",
+    "perspectives": [
+     {
+      "label": "Republican perspective",
+      "text": "Party leaders see the losses as a chance to reposition for 2028."
+     },
+     {
+      "label": "Democratic perspective",
+      "text": "Democrats view the outcome as validation of current policies."
+     },
+     {
+      "label": "Political analysts",
+      "text": "Experts suggest the setbacks could lead to a more moderate GOP candidate."
+     }
+    ],
+    "key_term": {
+     "term": "Midterm elections",
+     "definition": "US elections held halfway through a president’s four‑year term, mainly for Congress."
+    },
+    "exam_use": "Reference when discussing how electoral setbacks influence party candidate selection in an essay on US politics.",
+    "sources": [
+     "0ed2ce36deba"
+    ]
+   },
+   {
+    "title": "Union call for £40bn Westminster rebuild",
+    "section": "ukgov",
+    "topic": "parliament",
+    "what_happened": "Four major trade union leaders urged MPs to support a £40 billion plan to modernise the Palace of Westminster, warning that inaction could endanger lives.",
+    "why_it_matters": "The proposal raises questions about parliamentary funding, executive‑legislative relations, and the role of pressure groups, all covered in the UK Government syllabus.",
+    "perspectives": [
+     {
+      "label": "Union perspective",
+      "text": "Unions argue the investment is essential for safety and democratic function."
+     },
+     {
+      "label": "Government perspective",
+      "text": "The Treasury cautions about the cost and fiscal constraints."
+     },
+     {
+      "label": "Opposition perspective",
+      "text": "Opposition MPs claim the plan lacks transparency and accountability."
+     }
+    ],
+    "key_term": {
+     "term": "Pressure group",
+     "definition": "An organised group that seeks to influence public policy without seeking election."
+    },
+    "exam_use": "Use as evidence of pressure‑group influence on parliamentary decision‑making in an essay on UK government.",
+    "sources": [
+     "ec220d13a2d3"
     ]
    }
   ],
   "compare": {
-   "theme": "legislatures",
-   "uk": "The UK Parliament is a single, sovereign body that can pass legislation without a written constitution, as shown by the SNP’s private‑member’s bill initiative.",
-   "us": "The US Congress is a bicameral legislature constrained by a written constitution, with leadership changes like Schumer’s retirement influencing party control.",
-   "insight": "The contrast highlights how the UK’s flexible parliamentary system allows rapid procedural moves, whereas the US system embeds more structural checks and balances.",
+   "theme": "elections",
+   "uk": "UK general elections use a first‑past‑the‑post system, determining the composition of the House of Commons and the government.",
+   "us": "US elections include midterms for Congress and a separate presidential election, with a winner‑takes‑all Electoral College for the president.",
+   "insight": "The contrast shows how electoral structures shape party strategies and government stability in each system.",
    "sources": [
-    "7674f87794d3",
-    "d259017cb711"
+    "a38ff4a8aeda",
+    "0ed2ce36deba"
    ]
   },
   "ideas_lens": {
-   "ideology": "liberalism",
-   "text": "Trump’s pardon of Billie Holiday reflects liberalism’s emphasis on individual liberty and the correction of past injustices, echoing John Stuart Mill’s argument for protecting personal freedoms against state overreach.",
+   "ideology": "nationalism",
+   "text": "Plaid Cymru’s projected seat gains reflect Welsh nationalist aspirations for greater representation, echoing ideas from early 20th‑century nationalist thinkers who linked cultural identity with political autonomy.",
    "sources": [
-    "3dde4e600bdc"
+    "a38ff4a8aeda"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which parliamentary reforms in the UK and leadership changes in the US Senate influence democratic accountability.",
-   "section": "ukgov | us",
-   "tip": "Compare the mechanisms of parliamentary scrutiny and Senate leadership succession, using the Westminster upgrade plan and Schumer’s retirement as case studies."
+   "question": "Assess the extent to which party strategies influence constitutional change in the UK and the US.",
+   "section": "ideas",
+   "tip": "Compare a UK party’s stance on the ECHR with US parties’ approaches to midterm election outcomes and their impact on constitutional norms."
   }
  },
  "refs": {
+  "d259017cb711": {
+   "id": "d259017cb711",
+   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+   "source": "bbcus",
+   "sourceName": "BBC News (US)",
+   "lean": "centre",
+   "date": "2026-12-06T18:02:44Z"
+  },
+  "4a59adeafc19": {
+   "id": "4a59adeafc19",
+   "title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
+   "link": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-06T22:00:06Z"
+  },
+  "a38ff4a8aeda": {
+   "id": "a38ff4a8aeda",
+   "title": "Plaid Cymru could double Westminster seats – new poll",
+   "link": "https://nation.cymru/news/plaid-cymru-could-double-westminster-seats-new-poll/",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-06T21:08:10Z"
+  },
+  "0ed2ce36deba": {
+   "id": "0ed2ce36deba",
+   "title": "GOP midterm losses mean new openings and risks for potential 2028 presidential candidates",
+   "link": "https://www.pbs.org/newshour/politics/gop-midterm-losses-mean-new-openings-and-risks-for-potential-2028-presidential-candidates",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-06T21:24:54Z"
+  },
   "ec220d13a2d3": {
    "id": "ec220d13a2d3",
    "title": "Unions urge MPs to back plan of up to £40bn for parliament – or put lives at risk",
@@ -183,51 +219,6 @@
    "sourceName": "The Guardian",
    "lean": "centre-left",
    "date": "2026-12-06T10:00:53Z"
-  },
-  "7674f87794d3": {
-   "id": "7674f87794d3",
-   "title": "SNP to lodge Bill on stripping Peter Mandelson of peerage",
-   "link": "https://nation.cymru/news/snp-to-lodge-bill-on-stripping-peter-mandelson-of-peerage/",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-06T12:33:33Z"
-  },
-  "d259017cb711": {
-   "id": "d259017cb711",
-   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-   "source": "bbcus",
-   "sourceName": "BBC News (US)",
-   "lean": "centre",
-   "date": "2026-12-06T12:50:20Z"
-  },
-  "a12c23b659cc": {
-   "id": "a12c23b659cc",
-   "title": "Fort Hood shooter executed by firing squad after Supreme Court again denies request to put his execution on hold",
-   "link": "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/",
-   "source": "scotusblog",
-   "sourceName": "SCOTUSblog",
-   "lean": "non-partisan",
-   "date": "2026-12-05T19:54:49Z"
-  },
-  "63a5f53530d6": {
-   "id": "63a5f53530d6",
-   "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-12-05T03:49:54Z"
-  },
-  "3dde4e600bdc": {
-   "id": "3dde4e600bdc",
-   "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-12-05T18:25:34Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
