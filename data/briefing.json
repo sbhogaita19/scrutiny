@@ -1,224 +1,234 @@
 {
- "generated_at": "2026-12-07T04:15:59Z",
+ "generated_at": "2026-12-07T16:59:20Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Schumer steps down, UK parties jostle over EU ties, Plaid Cymru eyes growth",
-  "overview": "US Senate leader Chuck Schumer announced he will not run in 2028, prompting Republican strategising. In the UK, Labour warns the Tories’ plan to leave the ECHR could damage the Good Friday Agreement, while Plaid Cymru’s poll suggests a potential doubling of Westminster seats.",
+  "headline": "UK re‑joins Erasmus+, US Supreme Court limits wage case, Labour education plan",
+  "overview": "The UK will re‑enter the EU Erasmus+ scheme from 2027, while US courts refuse a wage‑rights challenge. In Britain, Labour’s new education policy sparks debate over support for disadvantaged pupils.",
   "stories": [
    {
-    "title": "US Senate leader announces retirement",
-    "section": "us",
-    "topic": "us-constitution",
-    "what_happened": "Democratic Senate leader Chuck Schumer said he will not seek re‑election in 2028. He framed his departure as passing the baton to the next generation.",
-    "why_it_matters": "The Senate is a key constitutional chamber; a change in its leadership can affect legislative agendas and party balance. A‑level students study how constitutional structures shape political outcomes.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Democrats view Schumer’s exit as an opportunity to refresh leadership and pursue progressive policies."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Republicans see the vacancy as a chance to capture a pivotal New York seat and shift the Senate majority."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservative commentators warn the loss could weaken the party’s ability to block Republican initiatives."
-     }
-    ],
-    "key_term": {
-     "term": "Senate leadership",
-     "definition": "The senior elected officials who guide the Senate's agenda and represent their party."
-    },
-    "exam_use": "Use as evidence in a constitutional essay on how changes in legislative leadership affect policy direction.",
-    "sources": [
-     "d259017cb711"
-    ]
-   },
-   {
-    "title": "Tories’ plan to leave ECHR sparks Labour criticism",
+    "title": "UK to re‑join Erasmus+ programme",
     "section": "ukgov",
-    "topic": "judiciary",
-    "what_happened": "Labour warned that the government’s proposal to withdraw from the European Court of Human Rights could undermine the Good Friday Agreement. The debate is ongoing in Parliament.",
-    "why_it_matters": "The judiciary protects rights; altering the UK’s external human‑rights framework raises constitutional questions about devolution and peace accords. This links to A‑level topics on the constitution and the role of courts.",
+    "topic": "constitution",
+    "what_happened": "The UK will re‑join the EU Erasmus+ programme on 1 January 2027 for an initial one‑year period. Future participation will be reviewed after that year.",
+    "why_it_matters": "The move tests the UK’s post‑Brexit constitutional relationship with the EU and raises questions about the limits of parliamentary sovereignty. It also illustrates how executive decisions can shape education policy.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The government claims leaving the ECHR would restore parliamentary sovereignty."
+      "text": "Re‑joining boosts student mobility and signals a pragmatic, outward‑looking foreign policy."
      },
      {
       "label": "Critics argue",
-      "text": "Labour argues it would damage the peace process and reduce human‑rights protections."
-     },
-     {
-      "label": "From the left",
-      "text": "Left‑leaning analysts stress the risk to civil liberties and the Good Friday Agreement."
-     }
-    ],
-    "key_term": {
-     "term": "European Court of Human Rights",
-     "definition": "An international court that enforces the European Convention on Human Rights."
-    },
-    "exam_use": "Cite in an essay evaluating the balance between national sovereignty and international legal obligations.",
-    "sources": [
-     "4a59adeafc19"
-    ]
-   },
-   {
-    "title": "Plaid Cymru could double Westminster seats",
-    "section": "ukpol",
-    "topic": "elections",
-    "what_happened": "A new poll projects Plaid Cymru could increase its MPs from four to eight if a general election were held now. Labour would likely retain power.",
-    "why_it_matters": "Election results illustrate party competition and the impact of devolution on UK politics, core to the A‑level syllabus on parties and elections.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Plaid supporters see the rise as evidence of growing Welsh nationalist sentiment."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents suggest the figures are speculative and depend on broader UK trends."
+      "text": "Opponents say it undermines UK independence and may cost taxpayers without clear benefit."
      },
      {
       "label": "From the right",
-      "text": "Conservative commentators caution that a surge could fragment the vote and complicate coalition building."
+      "text": "Conservatives warn the scheme could re‑introduce EU influence over domestic education."
      }
     ],
     "key_term": {
-     "term": "Devolution",
-     "definition": "The statutory granting of powers from the central government to regional bodies."
+     "term": "parliamentary sovereignty",
+     "definition": "the principle that Parliament can make or repeal any law and is not bound by external authorities."
     },
-    "exam_use": "Use to discuss how regional parties influence national election outcomes in a comparative essay.",
+    "exam_use": "Use as evidence in a ‘compare constitutional arrangements’ essay to show how executive choices affect the UK’s relationship with the EU.",
     "sources": [
-     "a38ff4a8aeda"
+     "3a2c804fb78a"
     ]
    },
    {
-    "title": "GOP midterm losses open 2028 presidential field",
+    "title": "Labour education plan for left‑behind children",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "Labour’s education policy proposes broader curricula and additional support for disadvantaged pupils. Headteacher Polly Toynbee comments that the plan moves away from exam‑focused schooling.",
+    "why_it_matters": "The proposal illustrates intra‑party policy development and the role of pressure groups advocating for equity. It also highlights how parties translate ideology into concrete programmes.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "The plan will close attainment gaps and reflect Labour’s social‑democratic values."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opponents claim it will increase spending and dilute academic standards."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressive groups praise the focus on inclusion and child welfare."
+     }
+    ],
+    "key_term": {
+     "term": "policy platform",
+     "definition": "the set of proposals a political party offers to voters."
+    },
+    "exam_use": "Cite in a ‘evaluate the impact of party policies on education’ essay to assess Labour’s approach to equality.",
+    "sources": [
+     "4d8dfad32a50"
+    ]
+   },
+   {
+    "title": "US Supreme Court declines wage‑rights case",
     "section": "us",
-    "topic": "us-elections",
-    "what_happened": "Republicans suffered losses in the 2026 midterms, prompting several potential candidates to reconsider their 2028 presidential ambitions. Some are now making strategic moves to raise their profiles.",
-    "why_it_matters": "Midterm results often reshape party strategies and candidate selection, illustrating the US electoral cycle studied in A‑level politics.",
+    "topic": "us-courts",
+    "what_happened": "The US Supreme Court refused to hear a challenge over whether Washington state can require a private ICE contractor to pay the state minimum wage to detained immigrants. The case was dismissed without comment.",
+    "why_it_matters": "The decision shows the Court’s limited role in expanding civil‑rights protections for non‑citizens and highlights federal‑state tensions in immigration enforcement.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Republicans view the setbacks as a catalyst for renewal and fresh leadership."
+      "text": "Advocates say the refusal leaves vulnerable workers without basic wage safeguards."
      },
      {
       "label": "Critics argue",
-      "text": "Democrats warn the losses could signal voter backlash against current policies."
+      "text": "Conservatives contend the Court avoided over‑stepping into state legislative matters."
      },
      {
       "label": "From the left",
-      "text": "Progressive voices argue the results reflect public demand for more aggressive climate action."
+      "text": "Progressive groups view the outcome as a setback for immigrant rights."
      }
     ],
     "key_term": {
-     "term": "Midterm elections",
-     "definition": "U.S. elections held halfway through a president’s term, affecting Congress composition."
+     "term": "judicial review",
+     "definition": "the process by which courts examine the legality of legislative or executive actions."
     },
-    "exam_use": "Reference in an essay on how electoral outcomes influence party leadership contests.",
+    "exam_use": "Use in a ‘compare the role of courts in the US and UK’ essay to illustrate judicial restraint.",
     "sources": [
-     "0ed2ce36deba"
+     "eb36c49d1873"
     ]
    },
    {
-    "title": "Microsoft surveillance claim raises privacy concerns",
-    "section": "ideas",
-    "topic": "ecologism",
-    "what_happened": "Rights groups filed a request for a privacy probe into Microsoft’s alleged large‑scale biometric data collection of Palestinians via a Dutch data centre.",
-    "why_it_matters": "The case highlights tensions between technological advancement, corporate power, and individual rights—key themes in political ideas, especially ecologism’s focus on sustainable and ethical practices.",
+    "title": "Senate leader Schumer announces retirement",
+    "section": "us",
+    "topic": "congress",
+    "what_happened": "Senate Majority Leader Chuck Schumer said he will not seek re‑election, ending a 30‑year Senate career. Republicans hailed the news as a political victory.",
+    "why_it_matters": "Schumer’s departure may shift the balance of power in the Senate and affect legislative agendas, illustrating the impact of individual legislators on party dynamics.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Advocates for digital rights stress the need for strict regulation to protect privacy."
+      "text": "Democrats stress the need for fresh leadership and new policy ideas."
      },
      {
       "label": "Critics argue",
-      "text": "Tech industry representatives claim the surveillance is necessary for security and efficiency."
+      "text": "Republicans claim his exit weakens Democratic control of the chamber."
      },
      {
-      "label": "From the left",
-      "text": "Progressive critics link the issue to broader concerns about corporate exploitation of vulnerable populations."
+      "label": "From the centre",
+      "text": "Analysts note the retirement could open a competitive race in New York."
      }
     ],
     "key_term": {
-     "term": "Ecologism",
-     "definition": "A political ideology emphasizing environmental sustainability and ethical stewardship of resources."
+     "term": "majority leader",
+     "definition": "the senior member of the majority party who sets the legislative agenda in the Senate."
     },
-    "exam_use": "Use as contemporary evidence in an essay evaluating how ecologism addresses digital surveillance.",
+    "exam_use": "Reference in a ‘evaluate the influence of individual politicians on US legislative outcomes’ essay.",
     "sources": [
-     "d553eda09c30"
+     "0f0d7c228c6b"
+    ]
+   },
+   {
+    "title": "Cardiff University staff vote to strike over redundancies",
+    "section": "ukpol",
+    "topic": "pressure",
+    "what_happened": "Members of the University and College Union at Cardiff University voted for strike action to oppose compulsory redundancies planned for 2027. The vote reflects growing industrial tension in higher education.",
+    "why_it_matters": "The strike illustrates how pressure groups can mobilise staff to challenge government‑funded university policies, linking labour relations to broader political debates on public sector funding.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Unions say the strike defends job security and public‑service values."
+     },
+     {
+      "label": "Critics argue",
+      "text": "University managers argue redundancies are necessary for financial sustainability."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressive activists view the action as part of a wider fight against austerity."
+     }
+    ],
+    "key_term": {
+     "term": "industrial action",
+     "definition": "collective work stoppage by employees to press for demands."
+    },
+    "exam_use": "Use as evidence in a ‘discuss the role of pressure groups in UK politics’ essay.",
+    "sources": [
+     "64616c2aabf4"
     ]
    }
   ],
   "compare": {
-   "theme": "elections",
-   "uk": "UK general elections use a first‑past‑the‑post system, determining constituency MPs and influencing party dominance.",
-   "us": "US Senate elections are statewide, with staggered six‑year terms, affecting party control of Congress.",
-   "insight": "The contrast shows how electoral design shapes party strategy and representation, a key point for comparative politics essays.",
+   "theme": "courts",
+   "uk": "UK courts can issue judicial reviews of government actions, but Parliament remains supreme and can legislate to override decisions.",
+   "us": "US Supreme Court can strike down federal or state laws that conflict with the Constitution, exercising strong judicial review.",
+   "insight": "The contrast shows a more limited judicial check in the UK, reflecting parliamentary sovereignty, versus a robust constitutional court in the US.",
    "sources": [
-    "a38ff4a8aeda",
-    "0ed2ce36deba"
+    "eb36c49d1873",
+    "0e8852cc6677"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The debate over the UK leaving the ECHR reflects liberalism’s emphasis on individual rights and the rule of law, echoing thinkers like John Locke who argued for legal protections against state overreach.",
+   "text": "The UK’s re‑entry to Erasmus+ embodies liberal ideas of individual freedom and cross‑border exchange, echoing John Stuart Mill’s advocacy for open societies. Similarly, US debates over immigrant wage rights draw on liberal principles of equality before the law.",
    "sources": [
-    "4a59adeafc19"
+    "3a2c804fb78a",
+    "eb36c49d1873"
    ]
   },
   "exam_question": {
-   "question": "Assess the impact of constitutional and electoral structures on party competition in the UK and the US.",
-   "section": "ukgov | us",
-   "tip": "Compare the UK’s parliamentary system and first‑past‑the‑post elections with the US’s presidential system and Senate elections, using recent examples."
+   "question": "Assess the extent to which courts can limit executive action in the UK and the US, using recent cases as examples.",
+   "section": "ideas",
+   "tip": "Compare the US Supreme Court’s refusal to hear the wage case with the UK’s use of judicial review, noting constitutional differences."
   }
  },
  "refs": {
-  "d259017cb711": {
-   "id": "d259017cb711",
-   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-   "source": "bbcus",
-   "sourceName": "BBC News (US)",
-   "lean": "centre",
-   "date": "2026-12-06T18:02:44Z"
+  "3a2c804fb78a": {
+   "id": "3a2c804fb78a",
+   "title": "UK participation in the EU Erasmus+ programme 2027/2028",
+   "link": "https://commonslibrary.parliament.uk/research-briefings/cbp-12397/",
+   "source": "commonslib",
+   "sourceName": "House of Commons Library",
+   "lean": "non-partisan",
+   "date": "2026-12-07T15:53:48Z"
   },
-  "4a59adeafc19": {
-   "id": "4a59adeafc19",
-   "title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
-   "link": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour",
+  "4d8dfad32a50": {
+   "id": "4d8dfad32a50",
+   "title": "What will Labour’s education plan mean for England’s left-behind children? This headteacher told me | Polly Toynbee",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/07/labour-education-plan-england-children-teacher-schools-exam",
    "source": "guardian",
    "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-12-06T22:00:06Z"
+   "date": "2026-12-07T16:33:48Z"
   },
-  "a38ff4a8aeda": {
-   "id": "a38ff4a8aeda",
-   "title": "Plaid Cymru could double Westminster seats – new poll",
-   "link": "https://nation.cymru/news/plaid-cymru-could-double-westminster-seats-new-poll/",
+  "eb36c49d1873": {
+   "id": "eb36c49d1873",
+   "title": "Supreme Court turns away detainee wage fight from ICE facility operator",
+   "link": "https://thehill.com/regulation/court-battles/6263166-supreme-court-geo-group-minimum-wage-detainees/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-07T14:59:21Z"
+  },
+  "0f0d7c228c6b": {
+   "id": "0f0d7c228c6b",
+   "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+   "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+   "source": "npr",
+   "sourceName": "NPR",
+   "lean": "centre-left",
+   "date": "2026-12-07T12:09:08Z"
+  },
+  "64616c2aabf4": {
+   "id": "64616c2aabf4",
+   "title": "Cardiff University academics vote to back strike over new redundancies threat",
+   "link": "https://nation.cymru/news/cardiff-university-academics-vote-to-back-strike-over-new-redundancies-threat/",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-06T21:08:10Z"
+   "date": "2026-12-07T14:45:21Z"
   },
-  "0ed2ce36deba": {
-   "id": "0ed2ce36deba",
-   "title": "GOP midterm losses mean new openings and risks for potential 2028 presidential candidates",
-   "link": "https://www.pbs.org/newshour/politics/gop-midterm-losses-mean-new-openings-and-risks-for-potential-2028-presidential-candidates",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
+  "0e8852cc6677": {
+   "id": "0e8852cc6677",
+   "title": "Peer calls for Hillsborough Law duty of candour to cover MPs and Lords",
+   "link": "https://www.bbc.co.uk/news/articles/cwe854ze5pgmo?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
    "lean": "centre",
-   "date": "2026-12-06T21:24:54Z"
-  },
-  "d553eda09c30": {
-   "id": "d553eda09c30",
-   "title": "Microsoft enabling ‘large-scale’ surveillance of Palestinians via Dutch data center, complaint claims",
-   "link": "https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "source": "politicoeu",
-   "sourceName": "Politico Europe",
-   "lean": "centre",
-   "date": "2026-12-07T03:00:00Z"
+   "date": "2026-12-07T16:44:46Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
