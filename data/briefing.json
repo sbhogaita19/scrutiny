@@ -1,233 +1,235 @@
 {
- "generated_at": "2026-12-08T05:40:39Z",
+ "generated_at": "2026-12-08T19:31:08Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "EU reset bill passes amid Brexit divisions",
-  "overview": "Parliament approved the Prime Minister's EU reset legislation, sparking debate over the UK's post‑Brexit relationship with Europe. The vote highlights tensions between government aims and opposition concerns.",
+  "headline": "Parliament refurb, US Senate run, and voter‑registration court case dominate headlines",
+  "overview": "Britain debates a £3bn Westminster refurbishment while Wales weighs a data‑centre plan. In the US, Alexandria Ocasio‑Cortez launches a Senate bid and the Supreme Court hears an Arizona voter‑registration challenge.",
   "stories": [
    {
-    "title": "EU reset bill cleared by Commons",
+    "title": "Westminster refurbishment vote",
     "section": "ukgov",
     "topic": "parliament",
-    "what_happened": "MPs voted to approve a draft law delivering the Prime Minister's proposed EU deals. The legislation aims to reset relations after Brexit.",
-    "why_it_matters": "The bill illustrates how Parliament scrutinises executive proposals, a key aspect of the UK constitution. It also shows the role of legislation in shaping foreign policy.",
+    "what_happened": "MPs voted on a £3bn first stage of restoring the Palace of Westminster. The government warned delays would increase costs, while opposition members called the spend \"unforgivable\".",
+    "why_it_matters": "The decision illustrates how the UK Parliament controls public spending and the tension between fiscal prudence and heritage preservation, a key issue in the A‑level Constitution and Parliament topics.",
     "perspectives": [
      {
-      "label": "Government supporters argue",
-      "text": "The reset will secure trade benefits and restore stability with the EU."
+      "label": "Government argument",
+      "text": "Spending now avoids higher future costs and protects democratic infrastructure."
      },
      {
-      "label": "Opposition critics argue",
-      "text": "The bill may compromise sovereignty and undermine the Good Friday Agreement."
+      "label": "Opposition criticism",
+      "text": "The £3bn outlay is excessive and harms the economy."
      },
      {
-      "label": "From the right",
-      "text": "Emphasises the need for clear, enforceable agreements to protect national interests."
+      "label": "Public interest view",
+      "text": "Citizens value both heritage and responsible use of taxpayer money."
      }
     ],
     "key_term": {
-     "term": "Parliamentary sovereignty",
-     "definition": "The principle that Parliament can make or repeal any law."
+     "term": "Public spending",
+     "definition": "Government expenditure on goods, services and projects funded by taxation."
     },
-    "exam_use": "Use as evidence in an essay on the balance of power between the executive and Parliament.",
+    "exam_use": "Use as evidence of parliamentary scrutiny of executive spending in an essay on checks and balances.",
     "sources": [
-     "6029136a6f70"
+     "d4a2e859f360"
     ]
    },
    {
-    "title": "Senedd candidate controversy",
-    "section": "ukpol",
-    "topic": "devolution",
-    "what_happened": "A former Reform UK candidate quit after racist posts surfaced and later hinted at standing in a future Welsh election. The incident sparked debate over candidate vetting.",
-    "why_it_matters": "The case highlights challenges of devolved institutions maintaining standards and public trust, linking to the concept of democratic accountability.",
+    "title": "Household levy to fund BBC considered",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Culture Secretary Lisa Nandy announced a proposal for a household levy to fund the BBC. The plan is being discussed at a Cabinet meeting.",
+    "why_it_matters": "The proposal shows the Cabinet’s role in shaping fiscal policy and media regulation, linking to the AQA topics of the Prime Minister, Cabinet and devolution of powers.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Vetting processes are improving, protecting the integrity of the Senedd."
+      "text": "A levy ensures stable, independent funding for public service broadcasting."
      },
      {
       "label": "Critics argue",
-      "text": "The episode shows persistent issues with party discipline and racism in politics."
+      "text": "It adds a new tax burden on households already facing cost‑of‑living pressures."
      },
      {
-      "label": "From the left",
-      "text": "Calls for stronger anti‑racism measures within Welsh politics."
+      "label": "Devolution perspective",
+      "text": "Scotland and Wales may seek separate funding arrangements for their broadcasters."
      }
     ],
     "key_term": {
-     "term": "Devolution",
-     "definition": "The transfer of powers from central government to regional bodies."
+     "term": "Levy",
+     "definition": "A compulsory charge or tax imposed by the government."
     },
-    "exam_use": "Cite when discussing the strengths and weaknesses of devolved legislatures.",
+    "exam_use": "Cite when discussing the Cabinet’s influence on public finance and media policy.",
     "sources": [
-     "360aa9c47d81"
+     "f6639cced568"
     ]
    },
    {
-    "title": "Supreme Court declines Madigan appeal",
+    "title": "Ocasio‑Cortez announces Senate run",
+    "section": "us",
+    "topic": "us-elections",
+    "what_happened": "U.S. Representative Alexandria Ocasio‑Cortez declared she will run for the New York Senate seat in 2028, abandoning a presidential bid. The move follows low favourability for Senate leader Chuck Schumer.",
+    "why_it_matters": "The announcement highlights candidate selection, party strategy and the impact of personal popularity on electoral politics, core to the US Elections and Parties sections of the syllabus.",
+    "perspectives": [
+     {
+      "label": "Progressive supporters",
+      "text": "See her candidacy as a chance to advance bold climate and social policies."
+     },
+     {
+      "label": "Conservative critics",
+      "text": "Question her electability in a statewide race."
+     },
+     {
+      "label": "Party leadership view",
+      "text": "Democrats view the run as a way to rejuvenate the Senate ticket."
+     }
+    ],
+    "key_term": {
+     "term": "Primary election",
+     "definition": "An intra‑party vote to select a party’s candidate for the general election."
+    },
+    "exam_use": "Use as evidence of how individual politicians influence party dynamics in an essay on US electoral competition.",
+    "sources": [
+     "d79bdef32f9c",
+     "f7097f3888c0"
+    ]
+   },
+   {
+    "title": "Supreme Court hears Arizona voter‑registration case",
     "section": "us",
     "topic": "us-courts",
-    "what_happened": "The US Supreme Court refused to hear former Illinois House Speaker Michael Madigan's request to review his federal corruption conviction. The decision leaves the lower court ruling in place.",
-    "why_it_matters": "The case shows the Court's role in limiting judicial review of lower‑court decisions, relevant to the US constitutional separation of powers.",
+    "what_happened": "The U.S. Supreme Court agreed to hear a case challenging two provisions of Arizona’s voting law that purge voter rolls and require citizenship documents for registration. The case tests state power over elections.",
+    "why_it_matters": "The case illustrates judicial review of state election laws, linking to the US Courts and Elections topics and the balance of federal versus state authority.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "The Court is respecting the finality of lower‑court judgments."
+      "label": "Civil‑rights advocates",
+      "text": "Argue the law suppresses voter participation, especially among minorities."
      },
      {
-      "label": "Critics argue",
-      "text": "Refusing review may deny a high‑profile politician a fair chance to appeal."
+      "label": "State officials",
+      "text": "Defend the law as a safeguard against fraud."
      },
      {
-      "label": "From the left",
-      "text": "Highlights concerns about political corruption and accountability."
+      "label": "Legal scholars",
+      "text": "Debate the constitutional limits of state control over voting."
      }
     ],
     "key_term": {
      "term": "Judicial review",
-     "definition": "The power of courts to examine the legality of legislative or executive actions."
+     "definition": "The power of courts to assess the legality of legislative or executive actions."
     },
-    "exam_use": "Useful for essays on the checks and balances between the judiciary and other branches in the US.",
+    "exam_use": "Reference when analysing the role of the judiciary in protecting voting rights in a comparative essay.",
     "sources": [
-     "6174713fae70"
+     "91a875e44a68"
     ]
    },
    {
-    "title": "Bipartisan farm bill passes Congress",
-    "section": "us",
-    "topic": "congress",
-    "what_happened": "Congress approved a farm bill allowing E15 ethanol sales and postponing EPA reviews. The legislation was negotiated across party lines.",
-    "why_it_matters": "The bill demonstrates how Congress can achieve compromise on policy, illustrating the legislative process and interest‑group influence.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The bill supports farmers and promotes renewable fuel use."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Delaying EPA reviews could weaken environmental protections."
-     },
-     {
-      "label": "From the right",
-      "text": "Shows effective bipartisan cooperation on economic issues."
-     }
-    ],
-    "key_term": {
-     "term": "Bicameralism",
-     "definition": "A legislature with two separate chambers, such as the US House and Senate."
-    },
-    "exam_use": "Reference when analysing how US parties negotiate legislation.",
-    "sources": [
-     "dc2f9725fe2c"
-    ]
-   },
-   {
-    "title": "Doctors in Scotland vote to strike",
+    "title": "Welsh councils back pension divestment",
     "section": "ukpol",
     "topic": "pressure",
-    "what_happened": "79.9% of consultant doctors in Scotland voted for industrial action over pay and working conditions. The strike vote follows ongoing disputes with the Scottish Government.",
-    "why_it_matters": "The move illustrates the influence of pressure groups on public policy and the role of industrial action in a democratic society.",
+    "what_happened": "A majority of Welsh local authorities have endorsed calls for pension funds to divest from companies linked to Israeli human‑rights abuses. Campaigners say the move pressures ethical investment.",
+    "why_it_matters": "The story shows how pressure groups influence policy and the role of local government in ethical finance, relevant to the Pressure Groups and Devolution sections of the syllabus.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Strikes are necessary to secure fair pay and safe working conditions."
+      "label": "Human‑rights activists",
+      "text": "Support divestment as a moral imperative."
      },
      {
-      "label": "Critics argue",
-      "text": "Industrial action could disrupt essential health services."
+      "label": "Business groups",
+      "text": "Warn that divestment could harm financial returns."
      },
      {
-      "label": "From the left",
-      "text": "Emphasises workers' rights and public sector funding."
+      "label": "Local government view",
+      "text": "See the move as reflecting constituent values."
      }
     ],
     "key_term": {
-     "term": "Pressure group",
-     "definition": "An organised group that seeks to influence public policy without seeking office."
+     "term": "Divestment",
+     "definition": "The withdrawal of investment from a particular sector or company for ethical or political reasons."
     },
-    "exam_use": "Use as a case study of interest‑group impact on government decisions.",
+    "exam_use": "Use as a case study of pressure‑group influence on public policy in an essay on interest groups.",
     "sources": [
-     "e34ef3b68a2a"
+     "5df70ae764bb"
     ]
    }
   ],
   "compare": {
    "theme": "elections",
-   "uk": "The UK will re‑enter the Erasmus+ programme in 2027, a decision made by Parliament after a vote on EU cooperation.",
-   "us": "US Congress passed a bipartisan farm bill, reflecting negotiation between parties ahead of the 2026 mid‑term elections.",
-   "insight": "Both systems show how elected bodies shape policy, but the UK relies on a single‑chamber vote while the US requires agreement between two chambers.",
+   "uk": "The UK Parliament’s vote on a £3bn refurbishment reflects indirect elections, where MPs (elected by constituencies) decide spending priorities.",
+   "us": "In the US, Ocasio‑Cortez’s Senate bid and the Arizona voting‑law case involve direct voter choice and judicial oversight of election rules.",
+   "insight": "The contrast shows the UK’s parliamentary system centralises decisions in elected representatives, while the US system combines direct voter input with strong judicial checks.",
    "sources": [
-    "3a2c804fb78a",
-    "dc2f9725fe2c"
+    "d4a2e859f360",
+    "d79bdef32f9c",
+    "91a875e44a68"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The EU reset bill reflects liberal ideas of free trade and individual rights across borders, echoing John Locke's emphasis on consent and economic liberty. Critics warn it may clash with nationalist sentiments that prioritize sovereignty.",
+   "text": "Ocasio‑Cortez’s Senate campaign embodies liberal ideas of individual rights and government action on social justice, echoing John Stuart Mill’s advocacy for expanding political participation.",
    "sources": [
-    "6029136a6f70"
+    "d79bdef32f9c"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which the UK Parliament can check the executive in shaping post‑Brexit EU policy.",
-   "section": "ukgov",
-   "tip": "Structure your answer by defining parliamentary sovereignty, analysing the EU reset bill, and comparing with a historical example."
+   "question": "Assess the extent to which pressure groups can influence public policy in the UK and the US, using recent examples.",
+   "section": "ukpol",
+   "tip": "Structure your answer by comparing a UK case (e.g., Welsh pension divestment) with a US case (e.g., Arizona voter‑registration lawsuit), evaluating effectiveness and limits."
   }
  },
  "refs": {
-  "6029136a6f70": {
-   "id": "6029136a6f70",
-   "title": "MPs back Burnham's EU reset bill as Brexit divisions return",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&at_campaign=rss",
-   "source": "bbc",
-   "sourceName": "BBC News",
-   "lean": "centre",
-   "date": "2026-12-07T23:15:11Z"
+  "d4a2e859f360": {
+   "id": "d4a2e859f360",
+   "title": "MPs vote on spending £3bn on first stage of restoring parliament – UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-08T19:17:58Z"
   },
-  "360aa9c47d81": {
-   "id": "360aa9c47d81",
-   "title": "Reform Senedd candidate who quit over racist posts hints at new election ambitions",
-   "link": "https://nation.cymru/news/reform-senedd-candidate-who-quit-over-racist-posts-hints-at-new-election-ambitions/",
+  "f6639cced568": {
+   "id": "f6639cced568",
+   "title": "Household levy to fund BBC is being considered, Lisa Nandy confirms",
+   "link": "https://nation.cymru/news/household-levy-to-fund-bbc-is-being-considered-lisa-nandy-confirms",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-07T21:27:26Z"
+   "date": "2026-12-08T09:39:16Z"
   },
-  "6174713fae70": {
-   "id": "6174713fae70",
-   "title": "Supreme Court turns away appeal from ex-Illinois House Speaker Michael Madigan over corruption conviction",
-   "link": "https://thehill.com/regulation/court-battles/6263150-scotus-denies-madigan-appeal/",
+  "d79bdef32f9c": {
+   "id": "d79bdef32f9c",
+   "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer",
+   "link": "https://www.pbs.org/newshour/politics/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-08T15:57:49Z"
+  },
+  "f7097f3888c0": {
+   "id": "f7097f3888c0",
+   "title": "Schumer's favorability in New York hits previous all-time low: Poll",
+   "link": "https://thehill.com/homenews/senate/6266409-schumer-new-york-poll-lows/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-07T14:55:23Z"
+   "date": "2026-12-08T18:10:54Z"
   },
-  "dc2f9725fe2c": {
-   "id": "dc2f9725fe2c",
-   "title": "Bipartisan farm bill allows E15 sales, delays EPA reviews",
-   "link": "https://thehill.com/newsletters/energy-environment/6264577-bipartisan-farm-bill-allows-e15-sales-delays-epa-reviews/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-07T23:03:03Z"
+  "91a875e44a68": {
+   "id": "91a875e44a68",
+   "title": "A Supreme Court case tests the limits of a state's power over voter registration",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
+   "source": "npr",
+   "sourceName": "NPR",
+   "lean": "centre-left",
+   "date": "2026-12-08T10:00:00Z"
   },
-  "e34ef3b68a2a": {
-   "id": "e34ef3b68a2a",
-   "title": "Senior doctors in Scotland vote to strike in pay dispute",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy8xxq1wz7o?at_medium=RSS&at_campaign=rss",
-   "source": "bbcscot",
-   "sourceName": "BBC Scotland",
-   "lean": "centre",
-   "date": "2026-12-07T18:01:11Z"
-  },
-  "3a2c804fb78a": {
-   "id": "3a2c804fb78a",
-   "title": "UK participation in the EU Erasmus+ programme 2027/2028",
-   "link": "https://commonslibrary.parliament.uk/research-briefings/cbp-12397/",
-   "source": "commonslib",
-   "sourceName": "House of Commons Library",
-   "lean": "non-partisan",
-   "date": "2026-12-07T15:53:48Z"
+  "5df70ae764bb": {
+   "id": "5df70ae764bb",
+   "title": "Majority of Welsh councils now back pension divestment calls, campaigners say",
+   "link": "https://nation.cymru/news/majority-of-welsh-councils-now-back-pension-divestment-calls-campaigners-say",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-08T17:47:37Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
