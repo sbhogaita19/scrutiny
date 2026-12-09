@@ -1,177 +1,177 @@
 {
- "generated_at": "2026-12-09T05:44:33Z",
+ "generated_at": "2026-12-09T22:26:37Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Parliament revamp, US Senate vote, and student loan strike dominate headlines",
-  "overview": "Britain authorises £3bn for an initial Parliament refurbishment while Welsh student‑loan staff prepare to strike over outsourcing. In the US, Senate Republicans rejected a motion to block a Saudi nuclear deal, highlighting partisan splits.",
+  "headline": "Parliament revamp approved as US shutdown looms",
+  "overview": "Britain moves ahead with a £3bn Parliament restoration while US Congress faces a shutdown threat. Both highlight fiscal and institutional pressures in Westminster and Washington.",
   "stories": [
    {
-    "title": "Parliament refurbishment funding approved",
+    "title": "Parliament restoration funding secured",
     "section": "ukgov",
     "topic": "parliament",
-    "what_happened": "MPs voted to allocate an initial £3bn for the first phase of a major refurbishment of the Palace of Westminster. A decision on a longer‑term, more expensive restoration is expected in 2030.",
-    "why_it_matters": "The decision illustrates how the UK Parliament manages public spending and the constitutional principle of parliamentary sovereignty over its own estate. It also raises questions about fiscal priorities in a period of economic strain.",
+    "what_happened": "MPs approved an initial £3bn to start the revamp of the Palace of Westminster. A longer‑term, more expensive plan will be considered in 2030.",
+    "why_it_matters": "The decision shows how the UK government allocates public money for heritage and democratic infrastructure, linking to the AQA focus on the role of Parliament. It also raises questions about fiscal priorities and accountability.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The funding secures the safety and functionality of the historic building, protecting democratic processes."
+      "text": "Investing in the building safeguards the symbol of democracy and creates jobs."
      },
      {
       "label": "Critics argue",
-      "text": "Spending billions on a symbol of power diverts resources from public services such as health and education."
+      "text": "Spending billions on a building diverts funds from public services."
      },
      {
       "label": "From the right",
-      "text": "Emphasises the need to preserve national heritage and maintain confidence in institutions."
+      "text": "Emphasises tradition and national identity."
      }
     ],
     "key_term": {
-     "term": "Parliamentary sovereignty",
-     "definition": "The principle that Parliament can make or unmake any law and is not bound by any other body."
+     "term": "Public spending",
+     "definition": "Government expenditure on goods, services and projects."
     },
-    "exam_use": "Use as evidence in a ‘evaluate the importance of parliamentary sovereignty’ essay, showing practical implications of the principle.",
+    "exam_use": "Use as evidence in a essay on the balance between heritage preservation and public service funding.",
     "sources": [
      "96f7ec186c26"
     ]
    },
    {
-    "title": "Welsh student‑loan staff plan strike over outsourcing",
-    "section": "ukpol",
-    "topic": "pressure",
-    "what_happened": "The PCS union announced that staff at the Student Loans Company will strike over plans to outsource 140 jobs to Capgemini. The dispute centres on concerns about job security and service quality.",
-    "why_it_matters": "The action highlights the role of pressure groups in influencing government policy and the broader debate about public‑sector privatisation, a key theme in A‑level politics.",
+    "title": "Republicans split over shutdown avoidance",
+    "section": "us",
+    "topic": "congress",
+    "what_happened": "Republican leaders in the House and Senate proposed different funding plans to keep the government open. A shutdown deadline remains unresolved.",
+    "why_it_matters": "Shows intra‑party conflict in the US executive‑legislative relationship, a key AQA topic. Highlights how partisan strategies affect public administration.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Outsourcing can bring efficiency and cost‑savings for taxpayers."
+      "label": "From the left",
+      "text": "Division shows a failure to protect essential services."
+     },
+     {
+      "label": "From the right",
+      "text": "Different approaches reflect genuine policy disagreements."
      },
      {
       "label": "Critics argue",
-      "text": "It threatens workers’ rights and may reduce service standards for borrowers."
+      "text": "Political gamesmanship puts citizens at risk."
+     }
+    ],
+    "key_term": {
+     "term": "Government shutdown",
+     "definition": "A closure of non‑essential federal services due to funding gaps."
+    },
+    "exam_use": "Cite in a comparative essay on executive‑legislative relations in the US.",
+    "sources": [
+     "f61e3d028bf2"
+    ]
+   },
+   {
+    "title": "Plaid Cymru MP urges action on male suicide",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Ynys Môn MP Llinos Medi called on Prime Minister Andy Burnham to increase support for men’s mental health and community groups. The appeal follows rising suicide rates among men.",
+    "why_it_matters": "Links to the AQA theme of the Prime Minister’s role in policy leadership and public health. Highlights pressure‑group influence on cabinet decisions.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Government must act urgently on a public health crisis."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Resources are limited; priorities lie elsewhere."
      },
      {
       "label": "From the left",
-      "text": "Views the strike as a defence of the public sector against neoliberal reforms."
+      "text": "Calls for broader welfare reforms."
      }
     ],
     "key_term": {
      "term": "Pressure group",
-     "definition": "An organised group that seeks to influence public policy without seeking electoral office."
+     "definition": "An organised group seeking to influence public policy."
     },
-    "exam_use": "Cite in an essay on the impact of pressure groups on policy making, comparing union action with other interest groups.",
+    "exam_use": "Use as evidence when discussing how MPs can shape the cabinet agenda.",
     "sources": [
-     "1ea6cf9e26cd"
+     "5f176bcc660a"
     ]
    },
    {
-    "title": "Senate rejects motion to block Saudi nuclear deal",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "Republican senators defeated a Democratic motion to prevent President Trump from proceeding with a civilian nuclear programme for Saudi Arabia. The vote kept the deal on track.",
-    "why_it_matters": "The outcome shows partisan dynamics in US foreign policy and the Senate’s role in authorising international agreements, linking to the US Constitution’s checks and balances.",
+    "title": "Welsh Conservatives win council by‑election",
+    "section": "ukpol",
+    "topic": "elections",
+    "what_happened": "The Welsh Conservatives captured a county council seat in a four‑way contest after a resignation triggered a by‑election. The win adds to their local representation.",
+    "why_it_matters": "Illustrates the dynamics of local elections and party competition, core to the AQA study of UK politics. Shows how by‑elections can shift council control.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The deal strengthens US strategic ties with a key Middle‑East ally and promotes non‑proliferation."
+      "text": "The win reflects voter confidence in Conservative policies."
      },
      {
       "label": "Critics argue",
-      "text": "It risks enabling a regime with a poor human‑rights record and may entangle the US in regional conflicts."
-     },
-     {
-      "label": "From the left",
-      "text": "Views the deal as corporate‑driven foreign policy that overlooks ethical concerns."
-     }
-    ],
-    "key_term": {
-     "term": "Checks and balances",
-     "definition": "A system where each branch of government can limit the powers of the others to prevent abuse."
-    },
-    "exam_use": "Use as evidence when evaluating the effectiveness of congressional oversight of the executive in foreign affairs.",
-    "sources": [
-     "73cba39f7c5d"
-    ]
-   },
-   {
-    "title": "House GOP releases $1.15 trillion defence bill",
-    "section": "us",
-    "topic": "congress",
-    "what_happened": "The House leadership unveiled the final text of a defence policy bill worth $1.15 trillion, aligning with the Trump administration’s priorities. The bill now moves to the Senate for consideration.",
-    "why_it_matters": "The legislation illustrates the legislative process in Congress and the interplay between the House and Senate, relevant to the study of US legislative institutions.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "A robust defence budget is essential for national security and global leadership."
-     },
-     {
-      "label": "Critics argue",
-      "text": "The size of the bill raises concerns about fiscal responsibility and opportunity costs for domestic programmes."
+      "text": "Local issues, not national trends, drove the result."
      },
      {
       "label": "From the right",
-      "text": "Emphasises the need for a strong military to counter emerging threats."
+      "text": "Demonstrates effective grassroots campaigning."
      }
     ],
     "key_term": {
-     "term": "Bicameralism",
-     "definition": "A legislature with two separate chambers, typically a lower house and an upper house."
+     "term": "By‑election",
+     "definition": "An election held to fill a political office that has become vacant between general elections."
     },
-    "exam_use": "Reference in an essay on the strengths and weaknesses of the US bicameral system.",
+    "exam_use": "Cite when analysing the impact of local elections on party strategy.",
     "sources": [
-     "26a311073721"
+     "63ff71b4bfc0"
     ]
    },
    {
-    "title": "UK climate adviser warns of weakened pledges",
-    "section": "ideas",
-    "topic": "ecologism",
-    "what_happened": "Julia King, the UK’s climate adviser, expressed concern that ministers might dilute existing climate commitments, citing recent reports on insufficient action in Scotland. She called for stronger leadership on extreme weather.",
-    "why_it_matters": "The statement connects ecological politics with government policy, illustrating how environmental ideas influence public decision‑making and the role of expert advice.",
+    "title": "Animal charities warn new pet travel rules",
+    "section": "ukpol",
+    "topic": "pressure",
+    "what_happened": "Cats Protection and Dogs Trust said the new UK‑EU pet travel regulations could be exploited by smugglers of puppies and kittens. They urged stricter controls.",
+    "why_it_matters": "Shows how pressure groups seek to shape policy on animal welfare and border controls, linking to AQA topics on interest groups. Highlights post‑Brexit regulatory challenges.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Stronger pledges are needed to meet international climate targets and protect citizens."
+      "text": "Stricter rules protect animals from illegal trade."
      },
      {
       "label": "Critics argue",
-      "text": "Aggressive climate policies could harm economic growth and competitiveness."
+      "text": "Over‑regulation could hinder legitimate pet owners."
      },
      {
       "label": "From the left",
-      "text": "Frames climate action as a matter of social justice and intergenerational equity."
+      "text": "Calls for comprehensive animal rights legislation."
      }
     ],
     "key_term": {
-     "term": "Ecologism",
-     "definition": "A political ideology that prioritises environmental protection and sustainable development."
+     "term": "Interest group",
+     "definition": "An organisation that tries to influence public policy without seeking election."
     },
-    "exam_use": "Use to illustrate how ecological ideas shape policy debates in a contemporary UK context.",
+    "exam_use": "Use as a case study of pressure‑group influence on legislation.",
     "sources": [
-     "54ecd3285b8a"
+     "06bd58fb4a8a"
     ]
    }
   ],
   "compare": {
    "theme": "executives",
-   "uk": "The UK Prime Minister leads the Cabinet and can propose legislation, but must retain the confidence of Parliament to stay in office.",
-   "us": "The US President heads the executive branch, can propose policies and negotiate treaties, but must obtain Senate approval for many actions.",
-   "insight": "The contrast shows the UK’s reliance on parliamentary confidence versus the US system of fixed terms and legislative checks, highlighting different balances of power.",
+   "uk": "The UK Prime Minister can direct policy on mental health, as seen in calls for action on male suicide.",
+   "us": "US Republican leaders in Congress each propose separate funding plans, reflecting fragmented executive‑legislative coordination.",
+   "insight": "The contrast shows the UK’s more centralized executive authority versus the US’s divided party control within the legislature.",
    "sources": [
-    "f6639cced568",
-    "73cba39f7c5d"
+    "5f176bcc660a",
+    "f61e3d028bf2"
    ]
   },
   "ideas_lens": {
-   "ideology": "ecologism",
-   "text": "Julia King’s warning reflects ecologism’s core belief that governments must act urgently to mitigate climate change, echoing thinkers like Rachel Carson who argued for systemic environmental stewardship.",
+   "ideology": "liberalism",
+   "text": "Liberalism’s emphasis on individual rights underpins the animal charities’ demand for stronger pet travel safeguards, echoing thinkers like John Stuart Mill who argued for protecting vulnerable individuals from exploitation.",
    "sources": [
-    "54ecd3285b8a"
+    "06bd58fb4a8a"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which parliamentary sovereignty influences fiscal decisions in the UK, using the recent £3bn Parliament refurbishment as a case study.",
-   "section": "ukgov",
-   "tip": "Structure your answer by defining parliamentary sovereignty, outlining the refurbishment decision, and evaluating arguments for and against its impact on fiscal policy."
+   "question": "Evaluate the extent to which pressure groups influence government policy in the UK, using recent examples.",
+   "section": "ukpol",
+   "tip": "Compare the animal charities’ campaign with the MP’s call on mental‑health funding, assessing methods and outcomes."
   }
  },
  "refs": {
@@ -184,50 +184,41 @@
    "lean": "centre",
    "date": "2026-12-08T20:35:24Z"
   },
-  "1ea6cf9e26cd": {
-   "id": "1ea6cf9e26cd",
-   "title": "Student loans staff to strike over plans to outsource jobs to tech giant Capgemini",
-   "link": "https://www.bbc.co.uk/news/articles/c6q8lww49w8vo?at_medium=RSS&at_campaign=rss",
-   "source": "bbcscot",
-   "sourceName": "BBC Scotland",
-   "lean": "centre",
-   "date": "2026-12-08T23:00:25Z"
-  },
-  "73cba39f7c5d": {
-   "id": "73cba39f7c5d",
-   "title": "Senate Republicans defeat attempt to block US-Saudi nuclear deal",
-   "link": "https://thehill.com/homenews/senate/6266139-senate-blocks-saudi-nuclear-deal/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-08T23:48:17Z"
-  },
-  "26a311073721": {
-   "id": "26a311073721",
-   "title": "House GOP releases $1.15 trillion defense policy bill",
-   "link": "https://thehill.com/homenews/house/6267602-house-gop-unveils-ndaa-text/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-09T01:02:10Z"
-  },
-  "54ecd3285b8a": {
-   "id": "54ecd3285b8a",
-   "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
-   "link": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
-   "source": "guardian",
-   "sourceName": "The Guardian",
+  "f61e3d028bf2": {
+   "id": "f61e3d028bf2",
+   "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
+   "source": "npr",
+   "sourceName": "NPR",
    "lean": "centre-left",
-   "date": "2026-12-09T05:00:04Z"
+   "date": "2026-12-09T18:20:36Z"
   },
-  "f6639cced568": {
-   "id": "f6639cced568",
-   "title": "Household levy to fund BBC is being considered, Lisa Nandy confirms",
-   "link": "https://nation.cymru/news/household-levy-to-fund-bbc-is-being-considered-lisa-nandy-confirms",
+  "5f176bcc660a": {
+   "id": "5f176bcc660a",
+   "title": "Plaid Cymru MP urges Prime Minister to do more to prevent suicide among men",
+   "link": "https://nation.cymru/news/plaid-cymru-mp-urges-prime-minister-to-do-more-to-prevent-suicide-among-men",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-08T09:39:16Z"
+   "date": "2026-12-09T18:08:26Z"
+  },
+  "63ff71b4bfc0": {
+   "id": "63ff71b4bfc0",
+   "title": "Welsh Conservatives win council seat in four-way by-election battle",
+   "link": "https://nation.cymru/news/welsh-conservatives-win-council-seat-in-four-way-by-election-battle",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-09T14:06:11Z"
+  },
+  "06bd58fb4a8a": {
+   "id": "06bd58fb4a8a",
+   "title": "Animal charities warn new UK-EU pet travel rules will encourage smuggling",
+   "link": "https://nation.cymru/news/cats-protection",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-09T11:29:07Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
