@@ -1,190 +1,224 @@
 {
- "generated_at": "2026-12-08T19:31:08Z",
+ "generated_at": "2026-12-09T05:44:33Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Parliament refurb, US Senate run, and voter‑registration court case dominate headlines",
-  "overview": "Britain debates a £3bn Westminster refurbishment while Wales weighs a data‑centre plan. In the US, Alexandria Ocasio‑Cortez launches a Senate bid and the Supreme Court hears an Arizona voter‑registration challenge.",
+  "headline": "Parliament revamp, US Senate vote, and student loan strike dominate headlines",
+  "overview": "Britain authorises £3bn for an initial Parliament refurbishment while Welsh student‑loan staff prepare to strike over outsourcing. In the US, Senate Republicans rejected a motion to block a Saudi nuclear deal, highlighting partisan splits.",
   "stories": [
    {
-    "title": "Westminster refurbishment vote",
+    "title": "Parliament refurbishment funding approved",
     "section": "ukgov",
     "topic": "parliament",
-    "what_happened": "MPs voted on a £3bn first stage of restoring the Palace of Westminster. The government warned delays would increase costs, while opposition members called the spend \"unforgivable\".",
-    "why_it_matters": "The decision illustrates how the UK Parliament controls public spending and the tension between fiscal prudence and heritage preservation, a key issue in the A‑level Constitution and Parliament topics.",
-    "perspectives": [
-     {
-      "label": "Government argument",
-      "text": "Spending now avoids higher future costs and protects democratic infrastructure."
-     },
-     {
-      "label": "Opposition criticism",
-      "text": "The £3bn outlay is excessive and harms the economy."
-     },
-     {
-      "label": "Public interest view",
-      "text": "Citizens value both heritage and responsible use of taxpayer money."
-     }
-    ],
-    "key_term": {
-     "term": "Public spending",
-     "definition": "Government expenditure on goods, services and projects funded by taxation."
-    },
-    "exam_use": "Use as evidence of parliamentary scrutiny of executive spending in an essay on checks and balances.",
-    "sources": [
-     "d4a2e859f360"
-    ]
-   },
-   {
-    "title": "Household levy to fund BBC considered",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Culture Secretary Lisa Nandy announced a proposal for a household levy to fund the BBC. The plan is being discussed at a Cabinet meeting.",
-    "why_it_matters": "The proposal shows the Cabinet’s role in shaping fiscal policy and media regulation, linking to the AQA topics of the Prime Minister, Cabinet and devolution of powers.",
+    "what_happened": "MPs voted to allocate an initial £3bn for the first phase of a major refurbishment of the Palace of Westminster. A decision on a longer‑term, more expensive restoration is expected in 2030.",
+    "why_it_matters": "The decision illustrates how the UK Parliament manages public spending and the constitutional principle of parliamentary sovereignty over its own estate. It also raises questions about fiscal priorities in a period of economic strain.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "A levy ensures stable, independent funding for public service broadcasting."
+      "text": "The funding secures the safety and functionality of the historic building, protecting democratic processes."
      },
      {
       "label": "Critics argue",
-      "text": "It adds a new tax burden on households already facing cost‑of‑living pressures."
+      "text": "Spending billions on a symbol of power diverts resources from public services such as health and education."
      },
      {
-      "label": "Devolution perspective",
-      "text": "Scotland and Wales may seek separate funding arrangements for their broadcasters."
+      "label": "From the right",
+      "text": "Emphasises the need to preserve national heritage and maintain confidence in institutions."
      }
     ],
     "key_term": {
-     "term": "Levy",
-     "definition": "A compulsory charge or tax imposed by the government."
+     "term": "Parliamentary sovereignty",
+     "definition": "The principle that Parliament can make or unmake any law and is not bound by any other body."
     },
-    "exam_use": "Cite when discussing the Cabinet’s influence on public finance and media policy.",
+    "exam_use": "Use as evidence in a ‘evaluate the importance of parliamentary sovereignty’ essay, showing practical implications of the principle.",
     "sources": [
-     "f6639cced568"
+     "96f7ec186c26"
     ]
    },
    {
-    "title": "Ocasio‑Cortez announces Senate run",
-    "section": "us",
-    "topic": "us-elections",
-    "what_happened": "U.S. Representative Alexandria Ocasio‑Cortez declared she will run for the New York Senate seat in 2028, abandoning a presidential bid. The move follows low favourability for Senate leader Chuck Schumer.",
-    "why_it_matters": "The announcement highlights candidate selection, party strategy and the impact of personal popularity on electoral politics, core to the US Elections and Parties sections of the syllabus.",
-    "perspectives": [
-     {
-      "label": "Progressive supporters",
-      "text": "See her candidacy as a chance to advance bold climate and social policies."
-     },
-     {
-      "label": "Conservative critics",
-      "text": "Question her electability in a statewide race."
-     },
-     {
-      "label": "Party leadership view",
-      "text": "Democrats view the run as a way to rejuvenate the Senate ticket."
-     }
-    ],
-    "key_term": {
-     "term": "Primary election",
-     "definition": "An intra‑party vote to select a party’s candidate for the general election."
-    },
-    "exam_use": "Use as evidence of how individual politicians influence party dynamics in an essay on US electoral competition.",
-    "sources": [
-     "d79bdef32f9c",
-     "f7097f3888c0"
-    ]
-   },
-   {
-    "title": "Supreme Court hears Arizona voter‑registration case",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The U.S. Supreme Court agreed to hear a case challenging two provisions of Arizona’s voting law that purge voter rolls and require citizenship documents for registration. The case tests state power over elections.",
-    "why_it_matters": "The case illustrates judicial review of state election laws, linking to the US Courts and Elections topics and the balance of federal versus state authority.",
-    "perspectives": [
-     {
-      "label": "Civil‑rights advocates",
-      "text": "Argue the law suppresses voter participation, especially among minorities."
-     },
-     {
-      "label": "State officials",
-      "text": "Defend the law as a safeguard against fraud."
-     },
-     {
-      "label": "Legal scholars",
-      "text": "Debate the constitutional limits of state control over voting."
-     }
-    ],
-    "key_term": {
-     "term": "Judicial review",
-     "definition": "The power of courts to assess the legality of legislative or executive actions."
-    },
-    "exam_use": "Reference when analysing the role of the judiciary in protecting voting rights in a comparative essay.",
-    "sources": [
-     "91a875e44a68"
-    ]
-   },
-   {
-    "title": "Welsh councils back pension divestment",
+    "title": "Welsh student‑loan staff plan strike over outsourcing",
     "section": "ukpol",
     "topic": "pressure",
-    "what_happened": "A majority of Welsh local authorities have endorsed calls for pension funds to divest from companies linked to Israeli human‑rights abuses. Campaigners say the move pressures ethical investment.",
-    "why_it_matters": "The story shows how pressure groups influence policy and the role of local government in ethical finance, relevant to the Pressure Groups and Devolution sections of the syllabus.",
+    "what_happened": "The PCS union announced that staff at the Student Loans Company will strike over plans to outsource 140 jobs to Capgemini. The dispute centres on concerns about job security and service quality.",
+    "why_it_matters": "The action highlights the role of pressure groups in influencing government policy and the broader debate about public‑sector privatisation, a key theme in A‑level politics.",
     "perspectives": [
      {
-      "label": "Human‑rights activists",
-      "text": "Support divestment as a moral imperative."
+      "label": "Supporters argue",
+      "text": "Outsourcing can bring efficiency and cost‑savings for taxpayers."
      },
      {
-      "label": "Business groups",
-      "text": "Warn that divestment could harm financial returns."
+      "label": "Critics argue",
+      "text": "It threatens workers’ rights and may reduce service standards for borrowers."
      },
      {
-      "label": "Local government view",
-      "text": "See the move as reflecting constituent values."
+      "label": "From the left",
+      "text": "Views the strike as a defence of the public sector against neoliberal reforms."
      }
     ],
     "key_term": {
-     "term": "Divestment",
-     "definition": "The withdrawal of investment from a particular sector or company for ethical or political reasons."
+     "term": "Pressure group",
+     "definition": "An organised group that seeks to influence public policy without seeking electoral office."
     },
-    "exam_use": "Use as a case study of pressure‑group influence on public policy in an essay on interest groups.",
+    "exam_use": "Cite in an essay on the impact of pressure groups on policy making, comparing union action with other interest groups.",
     "sources": [
-     "5df70ae764bb"
+     "1ea6cf9e26cd"
+    ]
+   },
+   {
+    "title": "Senate rejects motion to block Saudi nuclear deal",
+    "section": "us",
+    "topic": "us-parties",
+    "what_happened": "Republican senators defeated a Democratic motion to prevent President Trump from proceeding with a civilian nuclear programme for Saudi Arabia. The vote kept the deal on track.",
+    "why_it_matters": "The outcome shows partisan dynamics in US foreign policy and the Senate’s role in authorising international agreements, linking to the US Constitution’s checks and balances.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "The deal strengthens US strategic ties with a key Middle‑East ally and promotes non‑proliferation."
+     },
+     {
+      "label": "Critics argue",
+      "text": "It risks enabling a regime with a poor human‑rights record and may entangle the US in regional conflicts."
+     },
+     {
+      "label": "From the left",
+      "text": "Views the deal as corporate‑driven foreign policy that overlooks ethical concerns."
+     }
+    ],
+    "key_term": {
+     "term": "Checks and balances",
+     "definition": "A system where each branch of government can limit the powers of the others to prevent abuse."
+    },
+    "exam_use": "Use as evidence when evaluating the effectiveness of congressional oversight of the executive in foreign affairs.",
+    "sources": [
+     "73cba39f7c5d"
+    ]
+   },
+   {
+    "title": "House GOP releases $1.15 trillion defence bill",
+    "section": "us",
+    "topic": "congress",
+    "what_happened": "The House leadership unveiled the final text of a defence policy bill worth $1.15 trillion, aligning with the Trump administration’s priorities. The bill now moves to the Senate for consideration.",
+    "why_it_matters": "The legislation illustrates the legislative process in Congress and the interplay between the House and Senate, relevant to the study of US legislative institutions.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "A robust defence budget is essential for national security and global leadership."
+     },
+     {
+      "label": "Critics argue",
+      "text": "The size of the bill raises concerns about fiscal responsibility and opportunity costs for domestic programmes."
+     },
+     {
+      "label": "From the right",
+      "text": "Emphasises the need for a strong military to counter emerging threats."
+     }
+    ],
+    "key_term": {
+     "term": "Bicameralism",
+     "definition": "A legislature with two separate chambers, typically a lower house and an upper house."
+    },
+    "exam_use": "Reference in an essay on the strengths and weaknesses of the US bicameral system.",
+    "sources": [
+     "26a311073721"
+    ]
+   },
+   {
+    "title": "UK climate adviser warns of weakened pledges",
+    "section": "ideas",
+    "topic": "ecologism",
+    "what_happened": "Julia King, the UK’s climate adviser, expressed concern that ministers might dilute existing climate commitments, citing recent reports on insufficient action in Scotland. She called for stronger leadership on extreme weather.",
+    "why_it_matters": "The statement connects ecological politics with government policy, illustrating how environmental ideas influence public decision‑making and the role of expert advice.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Stronger pledges are needed to meet international climate targets and protect citizens."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Aggressive climate policies could harm economic growth and competitiveness."
+     },
+     {
+      "label": "From the left",
+      "text": "Frames climate action as a matter of social justice and intergenerational equity."
+     }
+    ],
+    "key_term": {
+     "term": "Ecologism",
+     "definition": "A political ideology that prioritises environmental protection and sustainable development."
+    },
+    "exam_use": "Use to illustrate how ecological ideas shape policy debates in a contemporary UK context.",
+    "sources": [
+     "54ecd3285b8a"
     ]
    }
   ],
   "compare": {
-   "theme": "elections",
-   "uk": "The UK Parliament’s vote on a £3bn refurbishment reflects indirect elections, where MPs (elected by constituencies) decide spending priorities.",
-   "us": "In the US, Ocasio‑Cortez’s Senate bid and the Arizona voting‑law case involve direct voter choice and judicial oversight of election rules.",
-   "insight": "The contrast shows the UK’s parliamentary system centralises decisions in elected representatives, while the US system combines direct voter input with strong judicial checks.",
+   "theme": "executives",
+   "uk": "The UK Prime Minister leads the Cabinet and can propose legislation, but must retain the confidence of Parliament to stay in office.",
+   "us": "The US President heads the executive branch, can propose policies and negotiate treaties, but must obtain Senate approval for many actions.",
+   "insight": "The contrast shows the UK’s reliance on parliamentary confidence versus the US system of fixed terms and legislative checks, highlighting different balances of power.",
    "sources": [
-    "d4a2e859f360",
-    "d79bdef32f9c",
-    "91a875e44a68"
+    "f6639cced568",
+    "73cba39f7c5d"
    ]
   },
   "ideas_lens": {
-   "ideology": "liberalism",
-   "text": "Ocasio‑Cortez’s Senate campaign embodies liberal ideas of individual rights and government action on social justice, echoing John Stuart Mill’s advocacy for expanding political participation.",
+   "ideology": "ecologism",
+   "text": "Julia King’s warning reflects ecologism’s core belief that governments must act urgently to mitigate climate change, echoing thinkers like Rachel Carson who argued for systemic environmental stewardship.",
    "sources": [
-    "d79bdef32f9c"
+    "54ecd3285b8a"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which pressure groups can influence public policy in the UK and the US, using recent examples.",
-   "section": "ukpol",
-   "tip": "Structure your answer by comparing a UK case (e.g., Welsh pension divestment) with a US case (e.g., Arizona voter‑registration lawsuit), evaluating effectiveness and limits."
+   "question": "Assess the extent to which parliamentary sovereignty influences fiscal decisions in the UK, using the recent £3bn Parliament refurbishment as a case study.",
+   "section": "ukgov",
+   "tip": "Structure your answer by defining parliamentary sovereignty, outlining the refurbishment decision, and evaluating arguments for and against its impact on fiscal policy."
   }
  },
  "refs": {
-  "d4a2e859f360": {
-   "id": "d4a2e859f360",
-   "title": "MPs vote on spending £3bn on first stage of restoring parliament – UK politics live",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+  "96f7ec186c26": {
+   "id": "96f7ec186c26",
+   "title": "MPs approve initial £3bn to begin revamp of Parliament",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
+   "lean": "centre",
+   "date": "2026-12-08T20:35:24Z"
+  },
+  "1ea6cf9e26cd": {
+   "id": "1ea6cf9e26cd",
+   "title": "Student loans staff to strike over plans to outsource jobs to tech giant Capgemini",
+   "link": "https://www.bbc.co.uk/news/articles/c6q8lww49w8vo?at_medium=RSS&at_campaign=rss",
+   "source": "bbcscot",
+   "sourceName": "BBC Scotland",
+   "lean": "centre",
+   "date": "2026-12-08T23:00:25Z"
+  },
+  "73cba39f7c5d": {
+   "id": "73cba39f7c5d",
+   "title": "Senate Republicans defeat attempt to block US-Saudi nuclear deal",
+   "link": "https://thehill.com/homenews/senate/6266139-senate-blocks-saudi-nuclear-deal/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-08T23:48:17Z"
+  },
+  "26a311073721": {
+   "id": "26a311073721",
+   "title": "House GOP releases $1.15 trillion defense policy bill",
+   "link": "https://thehill.com/homenews/house/6267602-house-gop-unveils-ndaa-text/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-09T01:02:10Z"
+  },
+  "54ecd3285b8a": {
+   "id": "54ecd3285b8a",
+   "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
+   "link": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
    "source": "guardian",
    "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-12-08T19:17:58Z"
+   "date": "2026-12-09T05:00:04Z"
   },
   "f6639cced568": {
    "id": "f6639cced568",
@@ -194,42 +228,6 @@
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
    "date": "2026-12-08T09:39:16Z"
-  },
-  "d79bdef32f9c": {
-   "id": "d79bdef32f9c",
-   "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer",
-   "link": "https://www.pbs.org/newshour/politics/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
-   "lean": "centre",
-   "date": "2026-12-08T15:57:49Z"
-  },
-  "f7097f3888c0": {
-   "id": "f7097f3888c0",
-   "title": "Schumer's favorability in New York hits previous all-time low: Poll",
-   "link": "https://thehill.com/homenews/senate/6266409-schumer-new-york-poll-lows/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-08T18:10:54Z"
-  },
-  "91a875e44a68": {
-   "id": "91a875e44a68",
-   "title": "A Supreme Court case tests the limits of a state's power over voter registration",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-12-08T10:00:00Z"
-  },
-  "5df70ae764bb": {
-   "id": "5df70ae764bb",
-   "title": "Majority of Welsh councils now back pension divestment calls, campaigners say",
-   "link": "https://nation.cymru/news/majority-of-welsh-councils-now-back-pension-divestment-calls-campaigners-say",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-08T17:47:37Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
