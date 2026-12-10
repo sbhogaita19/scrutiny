@@ -1,64 +1,56 @@
 {
- "generated_at": "2026-12-09T22:26:37Z",
+ "generated_at": "2026-12-10T11:17:10Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Parliament revamp approved as US shutdown looms",
-  "overview": "Britain moves ahead with a £3bn Parliament restoration while US Congress faces a shutdown threat. Both highlight fiscal and institutional pressures in Westminster and Washington.",
+  "headline": "US courts, UK cabinet and party battles dominate politics today",
+  "overview": "The US Supreme Court is hearing a key immigration case, while in the UK the Prime Minister faces pressure over mental‑health policy and parties jostle for local power. Across the Atlantic, US parties grapple with a looming shutdown.",
   "stories": [
    {
-    "title": "Parliament restoration funding secured",
-    "section": "ukgov",
-    "topic": "parliament",
-    "what_happened": "MPs approved an initial £3bn to start the revamp of the Palace of Westminster. A longer‑term, more expensive plan will be considered in 2030.",
-    "why_it_matters": "The decision shows how the UK government allocates public money for heritage and democratic infrastructure, linking to the AQA focus on the role of Parliament. It also raises questions about fiscal priorities and accountability.",
+    "title": "Supreme Court hears Trump deportation case",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "The US Supreme Court heard arguments on the Trump administration's policy of sending migrants to third countries for deportation. Around 30,000 people have already been removed under the scheme.",
+    "why_it_matters": "The case tests the limits of executive power over immigration, a core issue in the US Constitution syllabus. It also raises questions about civil‑rights protections.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Investing in the building safeguards the symbol of democracy and creates jobs."
+      "text": "Proponents say the policy deters illegal entry and protects national security."
      },
      {
       "label": "Critics argue",
-      "text": "Spending billions on a building diverts funds from public services."
-     },
-     {
-      "label": "From the right",
-      "text": "Emphasises tradition and national identity."
+      "text": "Opponents claim it breaches international law and the rights of asylum seekers."
      }
     ],
     "key_term": {
-     "term": "Public spending",
-     "definition": "Government expenditure on goods, services and projects."
+     "term": "Judicial review",
+     "definition": "The power of courts to assess the legality of government actions."
     },
-    "exam_use": "Use as evidence in a essay on the balance between heritage preservation and public service funding.",
+    "exam_use": "Use as evidence in an essay on the balance of powers between the executive and judiciary.",
     "sources": [
-     "96f7ec186c26"
+     "f2401bf7dc56"
     ]
    },
    {
     "title": "Republicans split over shutdown avoidance",
     "section": "us",
     "topic": "congress",
-    "what_happened": "Republican leaders in the House and Senate proposed different funding plans to keep the government open. A shutdown deadline remains unresolved.",
-    "why_it_matters": "Shows intra‑party conflict in the US executive‑legislative relationship, a key AQA topic. Highlights how partisan strategies affect public administration.",
+    "what_happened": "The House passed a narrowly‑tailored stopgap funding bill to keep the government open, while the Senate has not agreed on a comparable measure. A shutdown deadline looms.",
+    "why_it_matters": "Illustrates how congressional divisions can affect executive functioning, relevant to the US Constitution and Congress unit. Highlights the role of party cohesion.",
     "perspectives": [
      {
-      "label": "From the left",
-      "text": "Division shows a failure to protect essential services."
-     },
-     {
       "label": "From the right",
-      "text": "Different approaches reflect genuine policy disagreements."
+      "text": "Some Republicans view the stopgap as an overreach of Democratic control."
      },
      {
-      "label": "Critics argue",
-      "text": "Political gamesmanship puts citizens at risk."
+      "label": "From the left",
+      "text": "Democrats argue the bill prevents a harmful shutdown and protects public services."
      }
     ],
     "key_term": {
-     "term": "Government shutdown",
-     "definition": "A closure of non‑essential federal services due to funding gaps."
+     "term": "Continuing resolution",
+     "definition": "A temporary funding measure that prevents a government shutdown."
     },
-    "exam_use": "Cite in a comparative essay on executive‑legislative relations in the US.",
+    "exam_use": "Cite when discussing how legislative gridlock can impact governance in the US.",
     "sources": [
      "f61e3d028bf2"
     ]
@@ -67,27 +59,23 @@
     "title": "Plaid Cymru MP urges action on male suicide",
     "section": "ukgov",
     "topic": "pm-cabinet",
-    "what_happened": "Ynys Môn MP Llinos Medi called on Prime Minister Andy Burnham to increase support for men’s mental health and community groups. The appeal follows rising suicide rates among men.",
-    "why_it_matters": "Links to the AQA theme of the Prime Minister’s role in policy leadership and public health. Highlights pressure‑group influence on cabinet decisions.",
+    "what_happened": "Plaid Cymru MP Llinos Medi called on Prime Minister Andy Burnham to expand measures preventing male suicide and to support community groups. The appeal follows rising suicide rates among men.",
+    "why_it_matters": "Shows how the Prime Minister and Cabinet respond to public‑health pressures, linking to the AQA topic on the executive and devolution. Highlights ministerial accountability.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Government must act urgently on a public health crisis."
+      "text": "Advocates say stronger government action is needed to address a pressing health crisis."
      },
      {
       "label": "Critics argue",
-      "text": "Resources are limited; priorities lie elsewhere."
-     },
-     {
-      "label": "From the left",
-      "text": "Calls for broader welfare reforms."
+      "text": "Some argue the issue should be tackled by local authorities rather than central government."
      }
     ],
     "key_term": {
-     "term": "Pressure group",
-     "definition": "An organised group seeking to influence public policy."
+     "term": "Ministerial responsibility",
+     "definition": "The duty of ministers to answer for their department's actions."
     },
-    "exam_use": "Use as evidence when discussing how MPs can shape the cabinet agenda.",
+    "exam_use": "Useful for an essay on how the UK executive interacts with devolved bodies and pressure groups.",
     "sources": [
      "5f176bcc660a"
     ]
@@ -95,94 +83,86 @@
    {
     "title": "Welsh Conservatives win council by‑election",
     "section": "ukpol",
-    "topic": "elections",
-    "what_happened": "The Welsh Conservatives captured a county council seat in a four‑way contest after a resignation triggered a by‑election. The win adds to their local representation.",
-    "why_it_matters": "Illustrates the dynamics of local elections and party competition, core to the AQA study of UK politics. Shows how by‑elections can shift council control.",
+    "topic": "parties",
+    "what_happened": "The Welsh Conservative candidate Bruce Sinclair won a four‑way contest for a county council seat vacated after a resignation. The win adds to the party’s local representation.",
+    "why_it_matters": "Demonstrates party competition at sub‑national level, relevant to the AQA study of political parties and elections. Reflects shifting voter alignments in Wales.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "The win reflects voter confidence in Conservative policies."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Local issues, not national trends, drove the result."
-     },
-     {
       "label": "From the right",
-      "text": "Demonstrates effective grassroots campaigning."
+      "text": "The victory is seen as evidence of growing Conservative appeal in Wales."
+     },
+     {
+      "label": "From the left",
+      "text": "Labour supporters warn it could signal a fragmentation of progressive votes."
      }
     ],
     "key_term": {
-     "term": "By‑election",
-     "definition": "An election held to fill a political office that has become vacant between general elections."
+     "term": "Local elections",
+     "definition": "Elections that choose representatives for local authorities such as councils."
     },
-    "exam_use": "Cite when analysing the impact of local elections on party strategy.",
+    "exam_use": "Can illustrate party performance trends in an essay on UK party politics.",
     "sources": [
      "63ff71b4bfc0"
     ]
    },
    {
-    "title": "Animal charities warn new pet travel rules",
+    "title": "Labour MP reinstated after Covid loan probe",
     "section": "ukpol",
-    "topic": "pressure",
-    "what_happened": "Cats Protection and Dogs Trust said the new UK‑EU pet travel regulations could be exploited by smugglers of puppies and kittens. They urged stricter controls.",
-    "why_it_matters": "Shows how pressure groups seek to shape policy on animal welfare and border controls, linking to AQA topics on interest groups. Highlights post‑Brexit regulatory challenges.",
+    "topic": "parliament",
+    "what_happened": "Labour MP Perran Moon was reinstated to the party after being suspended during a probe into alleged misuse of Covid‑related loans. He described the period as \"a tough couple of months\".",
+    "why_it_matters": "Highlights parliamentary standards and party disciplinary procedures, key to the AQA focus on democracy and participation. Shows interaction between individual MPs and party structures.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Stricter rules protect animals from illegal trade."
+      "text": "They claim the reinstatement shows due process was followed."
      },
      {
       "label": "Critics argue",
-      "text": "Over‑regulation could hinder legitimate pet owners."
-     },
-     {
-      "label": "From the left",
-      "text": "Calls for comprehensive animal rights legislation."
+      "text": "Opponents suggest the probe exposed deeper issues of accountability."
      }
     ],
     "key_term": {
-     "term": "Interest group",
-     "definition": "An organisation that tries to influence public policy without seeking election."
+     "term": "Party whip",
+     "definition": "A party official who ensures members vote according to party lines."
     },
-    "exam_use": "Use as a case study of pressure‑group influence on legislation.",
+    "exam_use": "Relevant when discussing mechanisms of parliamentary accountability.",
     "sources": [
-     "06bd58fb4a8a"
+     "8ea36164e0ec"
     ]
    }
   ],
   "compare": {
-   "theme": "executives",
-   "uk": "The UK Prime Minister can direct policy on mental health, as seen in calls for action on male suicide.",
-   "us": "US Republican leaders in Congress each propose separate funding plans, reflecting fragmented executive‑legislative coordination.",
-   "insight": "The contrast shows the UK’s more centralized executive authority versus the US’s divided party control within the legislature.",
+   "theme": "parties",
+   "uk": "Welsh Conservatives gained a council seat, showing how local elections can shift party strength in devolved regions.",
+   "us": "Republicans are divided over a stopgap funding bill, illustrating intra‑party conflict at the national level.",
+   "insight": "The contrast shows UK parties often compete for local control, while US parties may fracture over national policy, reflecting different electoral systems and party structures.",
    "sources": [
-    "5f176bcc660a",
+    "63ff71b4bfc0",
     "f61e3d028bf2"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "Liberalism’s emphasis on individual rights underpins the animal charities’ demand for stronger pet travel safeguards, echoing thinkers like John Stuart Mill who argued for protecting vulnerable individuals from exploitation.",
+   "text": "The Supreme Court case on third‑country deportations raises liberal concerns about individual liberty versus state authority, echoing John Stuart Mill's principle of protecting personal freedom from government overreach.",
    "sources": [
-    "06bd58fb4a8a"
+    "f2401bf7dc56"
    ]
   },
   "exam_question": {
-   "question": "Evaluate the extent to which pressure groups influence government policy in the UK, using recent examples.",
-   "section": "ukpol",
-   "tip": "Compare the animal charities’ campaign with the MP’s call on mental‑health funding, assessing methods and outcomes."
+   "question": "Assess the extent to which the executive can shape public policy in the UK and the US, using recent examples.",
+   "section": "ukgov | us",
+   "tip": "Compare the UK Prime Minister’s response to mental‑health pressures with the US President’s role in the immigration case, focusing on constitutional limits and political accountability."
   }
  },
  "refs": {
-  "96f7ec186c26": {
-   "id": "96f7ec186c26",
-   "title": "MPs approve initial £3bn to begin revamp of Parliament",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss",
-   "source": "bbc",
-   "sourceName": "BBC News",
+  "f2401bf7dc56": {
+   "id": "f2401bf7dc56",
+   "title": "Supreme Court weighs Trump's third-country deportations",
+   "link": "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
    "lean": "centre",
-   "date": "2026-12-08T20:35:24Z"
+   "date": "2026-12-09T23:35:11Z"
   },
   "f61e3d028bf2": {
    "id": "f61e3d028bf2",
@@ -211,14 +191,14 @@
    "lean": "centre-left",
    "date": "2026-12-09T14:06:11Z"
   },
-  "06bd58fb4a8a": {
-   "id": "06bd58fb4a8a",
-   "title": "Animal charities warn new UK-EU pet travel rules will encourage smuggling",
-   "link": "https://nation.cymru/news/cats-protection",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-09T11:29:07Z"
+  "8ea36164e0ec": {
+   "id": "8ea36164e0ec",
+   "title": "Labour MP reinstated after Covid loan probe",
+   "link": "https://www.bbc.co.uk/news/articles/ck3rg25wd155o?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
+   "lean": "centre",
+   "date": "2026-12-10T07:20:17Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
