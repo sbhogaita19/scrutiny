@@ -1,204 +1,234 @@
 {
- "generated_at": "2026-12-10T11:17:10Z",
+ "generated_at": "2026-12-11T04:29:10Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "US courts, UK cabinet and party battles dominate politics today",
-  "overview": "The US Supreme Court is hearing a key immigration case, while in the UK the Prime Minister faces pressure over mental‑health policy and parties jostle for local power. Across the Atlantic, US parties grapple with a looming shutdown.",
+  "headline": "UK and US political developments shape upcoming elections and rights",
+  "overview": "Britain's prime minister prepares a 10‑year plan ahead of a possible election, while Wales reverses a funding cut for a coal‑field charity. In the US, the Supreme Court hears a deportation case and Democrats surge in a 2028 presidential poll.",
   "stories": [
    {
-    "title": "Supreme Court hears Trump deportation case",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The US Supreme Court heard arguments on the Trump administration's policy of sending migrants to third countries for deportation. Around 30,000 people have already been removed under the scheme.",
-    "why_it_matters": "The case tests the limits of executive power over immigration, a core issue in the US Constitution syllabus. It also raises questions about civil‑rights protections.",
+    "title": "Burnham unveils 10‑year plan",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Prime Minister Andy Burnham will present a \"Plan for Britain\" that combines a long‑term vision, spending promises and a potential election manifesto. The plan is due next week and is framed as a response to economic and social challenges.",
+    "why_it_matters": "The story illustrates the role of the executive in setting policy direction and the link between government programmes and electoral strategy, a key AQA focus on the Prime Minister and Cabinet. It also touches on the relationship between the UK government and the EU post‑Brexit.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents say the policy deters illegal entry and protects national security."
+      "text": "Burnham’s supporters say the plan offers clear, forward‑looking policies that can boost growth and public services."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents claim it breaches international law and the rights of asylum seekers."
+      "text": "Opponents warn it may be a political gimmick designed to win votes rather than deliver substantive change."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservative commentators question the fiscal sustainability of the spending commitments."
+     }
+    ],
+    "key_term": {
+     "term": "Mandate",
+     "definition": "The authority granted by voters to a government to implement its policies."
+    },
+    "exam_use": "Use as evidence of how a prime minister can use policy proposals to seek a democratic mandate in an essay on executive power.",
+    "sources": [
+     "c6129a2b6705",
+     "c3d585b8e8ec"
+    ]
+   },
+   {
+    "title": "Welsh government restores charity funding",
+    "section": "ukpol",
+    "topic": "devolution",
+    "what_happened": "The Welsh government reversed a decision to cut funding for a coal‑field charity after concerns it would harm cancer, regeneration and sport projects. The charity had warned of severe impacts on local services.",
+    "why_it_matters": "This shows devolution in action, with the Welsh Senedd influencing policy for regional needs, a core AQA topic on the distribution of power within the UK. It also highlights pressure‑group influence on government decisions.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Local groups praise the reversal as a defence of community health and wellbeing."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Fiscal conservatives argue the funding is unsustainable and diverts money from other priorities."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressive voices see the move as evidence of devolved governments prioritising social welfare."
+     }
+    ],
+    "key_term": {
+     "term": "Devolution",
+     "definition": "The statutory transfer of powers from the central UK government to regional bodies."
+    },
+    "exam_use": "Cite as an example of devolved authority affecting public services in a comparative essay on UK governance.",
+    "sources": [
+     "262ae3868ea7"
+    ]
+   },
+   {
+    "title": "SCOTUS hears third‑country deportation case",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "The US Supreme Court heard arguments in a case concerning the deportation of individuals from a third country, alongside a separate data‑privacy dispute. The justices examined constitutional limits on executive immigration powers.",
+    "why_it_matters": "The case illustrates judicial review of executive action, a key AQA focus on the US courts' role in checking the President. It also touches on civil‑rights protections under the Constitution.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Civil‑rights advocates say the case could curb over‑broad deportation powers and protect vulnerable migrants."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Immigration officials argue the decision may hinder enforcement of immigration law."
+     },
+     {
+      "label": "From the liberal perspective",
+      "text": "Liberals view the case as a test of individual liberties against state authority."
      }
     ],
     "key_term": {
      "term": "Judicial review",
-     "definition": "The power of courts to assess the legality of government actions."
+     "definition": "The power of courts to assess the legality of actions by the executive or legislature."
     },
-    "exam_use": "Use as evidence in an essay on the balance of powers between the executive and judiciary.",
+    "exam_use": "Use to demonstrate how US courts can limit presidential authority in an essay on separation of powers.",
     "sources": [
-     "f2401bf7dc56"
+     "78c3cacd4674"
     ]
    },
    {
-    "title": "Republicans split over shutdown avoidance",
+    "title": "Democrats lead in 2028 presidential poll",
     "section": "us",
-    "topic": "congress",
-    "what_happened": "The House passed a narrowly‑tailored stopgap funding bill to keep the government open, while the Senate has not agreed on a comparable measure. A shutdown deadline looms.",
-    "why_it_matters": "Illustrates how congressional divisions can affect executive functioning, relevant to the US Constitution and Congress unit. Highlights the role of party cohesion.",
-    "perspectives": [
-     {
-      "label": "From the right",
-      "text": "Some Republicans view the stopgap as an overreach of Democratic control."
-     },
-     {
-      "label": "From the left",
-      "text": "Democrats argue the bill prevents a harmful shutdown and protects public services."
-     }
-    ],
-    "key_term": {
-     "term": "Continuing resolution",
-     "definition": "A temporary funding measure that prevents a government shutdown."
-    },
-    "exam_use": "Cite when discussing how legislative gridlock can impact governance in the US.",
-    "sources": [
-     "f61e3d028bf2"
-    ]
-   },
-   {
-    "title": "Plaid Cymru MP urges action on male suicide",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Plaid Cymru MP Llinos Medi called on Prime Minister Andy Burnham to expand measures preventing male suicide and to support community groups. The appeal follows rising suicide rates among men.",
-    "why_it_matters": "Shows how the Prime Minister and Cabinet respond to public‑health pressures, linking to the AQA topic on the executive and devolution. Highlights ministerial accountability.",
+    "topic": "us-elections",
+    "what_happened": "A national poll shows Democratic candidates ahead of Republicans by double digits in a generic presidential ballot test for the 2028 election. The survey reflects early voter sentiment ahead of primary contests.",
+    "why_it_matters": "The story provides a snapshot of electoral dynamics and party competition, linking to AQA topics on US elections, party systems and public opinion. It also shows how polling influences campaign strategies.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Advocates say stronger government action is needed to address a pressing health crisis."
+      "text": "Democrats claim the lead reflects public approval of their policies on the economy and rights."
      },
      {
       "label": "Critics argue",
-      "text": "Some argue the issue should be tackled by local authorities rather than central government."
+      "text": "Republicans caution that polls are volatile and early and warn against complacency."
+     },
+     {
+      "label": "From the centrist view",
+      "text": "Moderates suggest the gap indicates a potential shift in voter priorities toward centrist issues."
+     }
+    ],
+    "key_term": {
+     "term": "Generic ballot",
+     "definition": "A poll that asks respondents which party’s candidate they would vote for in a presidential election, without naming individuals."
+    },
+    "exam_use": "Reference as evidence of how public opinion can shape party strategies in an essay on US electoral politics.",
+    "sources": [
+     "0a1ed123816c"
+    ]
+   },
+   {
+    "title": "Labour minister criticised over abuse case",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "A victim of child sexual abuse accused a UK Labour minister of ignoring her concerns after the offender was released from prison. The allegation was reported in a national newspaper.",
+    "why_it_matters": "The incident highlights party accountability and internal pressure mechanisms, relevant to AQA study of political parties and their handling of scandals. It also raises questions about ministerial responsibility.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Labour supporters stress that the minister has not been formally found guilty and urge due process."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opposition parties demand a transparent investigation and stronger safeguards for victims."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressive activists call for systemic reforms to protect vulnerable individuals from institutional neglect."
      }
     ],
     "key_term": {
      "term": "Ministerial responsibility",
-     "definition": "The duty of ministers to answer for their department's actions."
+     "definition": "The principle that ministers are accountable to Parliament and the public for their actions and those of their departments."
     },
-    "exam_use": "Useful for an essay on how the UK executive interacts with devolved bodies and pressure groups.",
+    "exam_use": "Use to discuss how party politics and accountability intersect in a case‑study essay on political scandals.",
     "sources": [
-     "5f176bcc660a"
-    ]
-   },
-   {
-    "title": "Welsh Conservatives win council by‑election",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "The Welsh Conservative candidate Bruce Sinclair won a four‑way contest for a county council seat vacated after a resignation. The win adds to the party’s local representation.",
-    "why_it_matters": "Demonstrates party competition at sub‑national level, relevant to the AQA study of political parties and elections. Reflects shifting voter alignments in Wales.",
-    "perspectives": [
-     {
-      "label": "From the right",
-      "text": "The victory is seen as evidence of growing Conservative appeal in Wales."
-     },
-     {
-      "label": "From the left",
-      "text": "Labour supporters warn it could signal a fragmentation of progressive votes."
-     }
-    ],
-    "key_term": {
-     "term": "Local elections",
-     "definition": "Elections that choose representatives for local authorities such as councils."
-    },
-    "exam_use": "Can illustrate party performance trends in an essay on UK party politics.",
-    "sources": [
-     "63ff71b4bfc0"
-    ]
-   },
-   {
-    "title": "Labour MP reinstated after Covid loan probe",
-    "section": "ukpol",
-    "topic": "parliament",
-    "what_happened": "Labour MP Perran Moon was reinstated to the party after being suspended during a probe into alleged misuse of Covid‑related loans. He described the period as \"a tough couple of months\".",
-    "why_it_matters": "Highlights parliamentary standards and party disciplinary procedures, key to the AQA focus on democracy and participation. Shows interaction between individual MPs and party structures.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "They claim the reinstatement shows due process was followed."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents suggest the probe exposed deeper issues of accountability."
-     }
-    ],
-    "key_term": {
-     "term": "Party whip",
-     "definition": "A party official who ensures members vote according to party lines."
-    },
-    "exam_use": "Relevant when discussing mechanisms of parliamentary accountability.",
-    "sources": [
-     "8ea36164e0ec"
+     "2445b38ece02"
     ]
    }
   ],
   "compare": {
-   "theme": "parties",
-   "uk": "Welsh Conservatives gained a council seat, showing how local elections can shift party strength in devolved regions.",
-   "us": "Republicans are divided over a stopgap funding bill, illustrating intra‑party conflict at the national level.",
-   "insight": "The contrast shows UK parties often compete for local control, while US parties may fracture over national policy, reflecting different electoral systems and party structures.",
+   "theme": "elections",
+   "uk": "Burnham’s 10‑year plan is being positioned as a manifesto ahead of a potential general election, showing how policy proposals are used to attract voters.",
+   "us": "Democratic leads in a 2028 generic ballot poll illustrate how early public opinion shapes candidate selection and campaign focus.",
+   "insight": "Both systems use policy framing and polling to gauge and influence voter behaviour, but the UK ties it directly to a party manifesto while the US relies on separate primary contests and generic polling.",
    "sources": [
-    "63ff71b4bfc0",
-    "f61e3d028bf2"
+    "c6129a2b6705",
+    "0a1ed123816c"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The Supreme Court case on third‑country deportations raises liberal concerns about individual liberty versus state authority, echoing John Stuart Mill's principle of protecting personal freedom from government overreach.",
+   "text": "The SCOTUS data‑privacy case reflects liberalism’s emphasis on individual rights and limited government intrusion, echoing thinkers like John Locke who argued for personal liberty and protection from state overreach.",
    "sources": [
-    "f2401bf7dc56"
+    "78c3cacd4674"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which the executive can shape public policy in the UK and the US, using recent examples.",
+   "question": "Assess the extent to which executive policy proposals can be used to secure electoral advantage in the UK and the US.",
    "section": "ukgov | us",
-   "tip": "Compare the UK Prime Minister’s response to mental‑health pressures with the US President’s role in the immigration case, focusing on constitutional limits and political accountability."
+   "tip": "Compare Burnham’s 10‑year plan with US generic ballot polling, analysing the role of policy framing and public opinion."
   }
  },
  "refs": {
-  "f2401bf7dc56": {
-   "id": "f2401bf7dc56",
-   "title": "Supreme Court weighs Trump's third-country deportations",
-   "link": "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
+  "c6129a2b6705": {
+   "id": "c6129a2b6705",
+   "title": "Andy Burnham wrestles with his 10-year manifesto",
+   "link": "https://www.politico.eu/article/andy-burnham-wrestles-with-10-year-manifesto-britain-secrecy-strategy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "source": "politicoeu",
+   "sourceName": "Politico Europe",
    "lean": "centre",
-   "date": "2026-12-09T23:35:11Z"
+   "date": "2026-12-11T03:00:00Z"
   },
-  "f61e3d028bf2": {
-   "id": "f61e3d028bf2",
-   "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
-   "link": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-12-09T18:20:36Z"
+  "c3d585b8e8ec": {
+   "id": "c3d585b8e8ec",
+   "title": "What’s the point of a 10-year plan?",
+   "link": "https://www.politico.eu/podcast/westminster-insider/whats-the-point-of-a-10-year-plan/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "source": "politicoeu",
+   "sourceName": "Politico Europe",
+   "lean": "centre",
+   "date": "2026-12-11T03:01:00Z"
   },
-  "5f176bcc660a": {
-   "id": "5f176bcc660a",
-   "title": "Plaid Cymru MP urges Prime Minister to do more to prevent suicide among men",
-   "link": "https://nation.cymru/news/plaid-cymru-mp-urges-prime-minister-to-do-more-to-prevent-suicide-among-men",
+  "262ae3868ea7": {
+   "id": "262ae3868ea7",
+   "title": "Cut to coalfields charity funding sees U-turn by Welsh government",
+   "link": "https://www.bbc.co.uk/news/articles/ck79240gvq33o?at_medium=RSS&at_campaign=rss",
+   "source": "bbcwales",
+   "sourceName": "BBC Wales",
+   "lean": "centre",
+   "date": "2026-12-10T12:11:33Z"
+  },
+  "78c3cacd4674": {
+   "id": "78c3cacd4674",
+   "title": "Justices hear third-country deportation case",
+   "link": "https://www.scotusblog.com/2026/12/justices-hear-third-country-deportation-case/",
+   "source": "scotusblog",
+   "sourceName": "SCOTUSblog",
+   "lean": "non-partisan",
+   "date": "2026-12-10T14:00:00Z"
+  },
+  "0a1ed123816c": {
+   "id": "0a1ed123816c",
+   "title": "Democrats lead by double digits in 2028 White House ballot test",
+   "link": "https://thehill.com/homenews/campaign/6269916-emerson-poll-2028-presidential/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-10T11:00:00Z"
+  },
+  "2445b38ece02": {
+   "id": "2445b38ece02",
+   "title": "Sex abuse victim accuses UK Labour Minister of ignoring her concerns as offender is allowed out of prison",
+   "link": "https://nation.cymru/news/sex-abuse-victim-accuses-uk-labour-minister-of-ignoring-her-concerns-as-offender-is-allowed-out-of-prison",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-09T18:08:26Z"
-  },
-  "63ff71b4bfc0": {
-   "id": "63ff71b4bfc0",
-   "title": "Welsh Conservatives win council seat in four-way by-election battle",
-   "link": "https://nation.cymru/news/welsh-conservatives-win-council-seat-in-four-way-by-election-battle",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-09T14:06:11Z"
-  },
-  "8ea36164e0ec": {
-   "id": "8ea36164e0ec",
-   "title": "Labour MP reinstated after Covid loan probe",
-   "link": "https://www.bbc.co.uk/news/articles/ck3rg25wd155o?at_medium=RSS&at_campaign=rss",
-   "source": "bbc",
-   "sourceName": "BBC News",
-   "lean": "centre",
-   "date": "2026-12-10T07:20:17Z"
+   "date": "2026-12-10T20:40:09Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
