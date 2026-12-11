@@ -1,234 +1,205 @@
 {
- "generated_at": "2026-12-11T04:29:10Z",
+ "generated_at": "2026-12-11T21:57:50Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "UK and US political developments shape upcoming elections and rights",
-  "overview": "Britain's prime minister prepares a 10‑year plan ahead of a possible election, while Wales reverses a funding cut for a coal‑field charity. In the US, the Supreme Court hears a deportation case and Democrats surge in a 2028 presidential poll.",
+  "headline": "Senate moves to avoid US shutdown as UK parties clash over data breach",
+  "overview": "The US Senate advanced a spending bill to prevent a shutdown, while in the UK Labour reports a data hack and Welsh parties vie for Senedd support. These events highlight pressures on executives, parties and democratic institutions.",
   "stories": [
    {
-    "title": "Burnham unveils 10‑year plan",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Prime Minister Andy Burnham will present a \"Plan for Britain\" that combines a long‑term vision, spending promises and a potential election manifesto. The plan is due next week and is framed as a response to economic and social challenges.",
-    "why_it_matters": "The story illustrates the role of the executive in setting policy direction and the link between government programmes and electoral strategy, a key AQA focus on the Prime Minister and Cabinet. It also touches on the relationship between the UK government and the EU post‑Brexit.",
+    "title": "US Senate advances spending legislation",
+    "section": "us",
+    "topic": "us-constitution",
+    "what_happened": "The Senate moved a spending bill, already passed by the House, closer to final approval to avert a government shutdown. A vote is scheduled for later on Friday.",
+    "why_it_matters": "The episode shows how the US constitutional separation of powers requires both chambers to agree on spending, illustrating executive‑legislative relations. It links to A-level study of the US Constitution and Congress.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Burnham’s supporters say the plan offers clear, forward‑looking policies that can boost growth and public services."
+      "text": "Proponents say the swift action prevents disruption of public services and protects the economy."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents warn it may be a political gimmick designed to win votes rather than deliver substantive change."
+      "text": "Opponents warn the rushed legislation may lack scrutiny and set a precedent for short‑term fixes."
+     }
+    ],
+    "key_term": {
+     "term": "government shutdown",
+     "definition": "A closure of non‑essential federal services when Congress fails to fund the government."
+    },
+    "exam_use": "Use as evidence of executive‑legislative negotiation in an essay on the US Constitution's checks and balances.",
+    "sources": [
+     "f267dc567549"
+    ]
+   },
+   {
+    "title": "Labour data breach disables party systems",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "The Labour Party reported a data breach that took its online systems offline over the weekend. The Information Commissioner’s Office confirmed the breach and a formal report was filed.",
+    "why_it_matters": "The incident highlights the vulnerability of political parties to cyber threats, relevant to the AQA topic of political parties and their organisation. It also raises questions about public trust and electoral integrity.",
+    "perspectives": [
+     {
+      "label": "From the left",
+      "text": "Labour supporters stress the need for stronger digital security to protect democratic participation."
      },
      {
       "label": "From the right",
-      "text": "Conservative commentators question the fiscal sustainability of the spending commitments."
+      "text": "Conservative critics argue the breach shows Labour’s mismanagement of resources."
      }
     ],
     "key_term": {
-     "term": "Mandate",
-     "definition": "The authority granted by voters to a government to implement its policies."
+     "term": "data breach",
+     "definition": "Unauthorised access to or disclosure of confidential information."
     },
-    "exam_use": "Use as evidence of how a prime minister can use policy proposals to seek a democratic mandate in an essay on executive power.",
+    "exam_use": "Cite as a case study of challenges facing modern political parties in an essay on party organisation and accountability.",
     "sources": [
-     "c6129a2b6705",
-     "c3d585b8e8ec"
+     "2ca8adeffd1c"
     ]
    },
    {
-    "title": "Welsh government restores charity funding",
+    "title": "Plaid Cymru leads Reform UK in Senedd poll",
     "section": "ukpol",
-    "topic": "devolution",
-    "what_happened": "The Welsh government reversed a decision to cut funding for a coal‑field charity after concerns it would harm cancer, regeneration and sport projects. The charity had warned of severe impacts on local services.",
-    "why_it_matters": "This shows devolution in action, with the Welsh Senedd influencing policy for regional needs, a core AQA topic on the distribution of power within the UK. It also highlights pressure‑group influence on government decisions.",
+    "topic": "elections",
+    "what_happened": "A Beaufort Research poll shows Plaid Cymru three points ahead of Reform UK in voting intention for the upcoming Senedd election. The poll reflects shifting support among Welsh parties.",
+    "why_it_matters": "The data illustrates electoral competition and voter behaviour, core to the AQA elections and referendums topic. It also shows the impact of devolution on party dynamics.",
     "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Local groups praise the reversal as a defence of community health and wellbeing."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Fiscal conservatives argue the funding is unsustainable and diverts money from other priorities."
-     },
      {
       "label": "From the left",
-      "text": "Progressive voices see the move as evidence of devolved governments prioritising social welfare."
+      "text": "Plaid supporters claim the lead reflects demand for stronger Welsh autonomy."
+     },
+     {
+      "label": "From the right",
+      "text": "Reform UK argues the poll underestimates their appeal among conservative voters."
      }
     ],
     "key_term": {
-     "term": "Devolution",
-     "definition": "The statutory transfer of powers from the central UK government to regional bodies."
+     "term": "Senedd",
+     "definition": "The Welsh Parliament, responsible for devolved legislation."
     },
-    "exam_use": "Cite as an example of devolved authority affecting public services in a comparative essay on UK governance.",
+    "exam_use": "Use to discuss how devolution influences party competition in a comparative essay on UK elections.",
     "sources": [
-     "262ae3868ea7"
+     "11f47f8f6e38"
     ]
    },
    {
-    "title": "SCOTUS hears third‑country deportation case",
+    "title": "Unions and progressive groups press for AI moratorium",
     "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The US Supreme Court heard arguments in a case concerning the deportation of individuals from a third country, alongside a separate data‑privacy dispute. The justices examined constitutional limits on executive immigration powers.",
-    "why_it_matters": "The case illustrates judicial review of executive action, a key AQA focus on the US courts' role in checking the President. It also touches on civil‑rights protections under the Constitution.",
+    "topic": "us-pressure",
+    "what_happened": "Labor unions and progressive organisations urged the incoming Congress to halt AI development until legislation is passed. They argue regulation is needed to protect jobs and safety.",
+    "why_it_matters": "The pressure illustrates how interest groups seek to shape policy, linking to the AQA topic of pressure groups and their influence on the US political system.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Civil‑rights advocates say the case could curb over‑broad deportation powers and protect vulnerable migrants."
+      "text": "Advocates say a moratorium prevents harmful AI impacts and ensures democratic oversight."
      },
      {
       "label": "Critics argue",
-      "text": "Immigration officials argue the decision may hinder enforcement of immigration law."
-     },
-     {
-      "label": "From the liberal perspective",
-      "text": "Liberals view the case as a test of individual liberties against state authority."
+      "text": "Tech industry groups warn it could stifle innovation and economic growth."
      }
     ],
     "key_term": {
-     "term": "Judicial review",
-     "definition": "The power of courts to assess the legality of actions by the executive or legislature."
+     "term": "pressure group",
+     "definition": "An organised group that seeks to influence public policy without seeking office."
     },
-    "exam_use": "Use to demonstrate how US courts can limit presidential authority in an essay on separation of powers.",
+    "exam_use": "Reference in an essay on the role of pressure groups in US policy‑making.",
     "sources": [
-     "78c3cacd4674"
+     "438463d3c442"
     ]
    },
    {
-    "title": "Democrats lead in 2028 presidential poll",
-    "section": "us",
-    "topic": "us-elections",
-    "what_happened": "A national poll shows Democratic candidates ahead of Republicans by double digits in a generic presidential ballot test for the 2028 election. The survey reflects early voter sentiment ahead of primary contests.",
-    "why_it_matters": "The story provides a snapshot of electoral dynamics and party competition, linking to AQA topics on US elections, party systems and public opinion. It also shows how polling influences campaign strategies.",
+    "title": "MPs report unrecovered COVID fraud funds",
+    "section": "ukgov",
+    "topic": "parliament",
+    "what_happened": "A parliamentary report found that over £9bn of the £10.9bn lost to COVID‑related fraud and error remains unrecovered. MPs criticised the lack of accountability.",
+    "why_it_matters": "The finding highlights parliamentary scrutiny of government finances, relevant to the AQA Constitution and Parliament topics. It raises issues of transparency and executive accountability.",
     "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Democrats claim the lead reflects public approval of their policies on the economy and rights."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Republicans caution that polls are volatile and early and warn against complacency."
-     },
-     {
-      "label": "From the centrist view",
-      "text": "Moderates suggest the gap indicates a potential shift in voter priorities toward centrist issues."
-     }
-    ],
-    "key_term": {
-     "term": "Generic ballot",
-     "definition": "A poll that asks respondents which party’s candidate they would vote for in a presidential election, without naming individuals."
-    },
-    "exam_use": "Reference as evidence of how public opinion can shape party strategies in an essay on US electoral politics.",
-    "sources": [
-     "0a1ed123816c"
-    ]
-   },
-   {
-    "title": "Labour minister criticised over abuse case",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "A victim of child sexual abuse accused a UK Labour minister of ignoring her concerns after the offender was released from prison. The allegation was reported in a national newspaper.",
-    "why_it_matters": "The incident highlights party accountability and internal pressure mechanisms, relevant to AQA study of political parties and their handling of scandals. It also raises questions about ministerial responsibility.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Labour supporters stress that the minister has not been formally found guilty and urge due process."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opposition parties demand a transparent investigation and stronger safeguards for victims."
-     },
      {
       "label": "From the left",
-      "text": "Progressive activists call for systemic reforms to protect vulnerable individuals from institutional neglect."
+      "text": "Labour MPs argue the failure shows systemic neglect of public money."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservative MPs suggest the figure reflects the scale of the pandemic crisis rather than mismanagement."
      }
     ],
     "key_term": {
-     "term": "Ministerial responsibility",
-     "definition": "The principle that ministers are accountable to Parliament and the public for their actions and those of their departments."
+     "term": "scrutiny",
+     "definition": "Examination and oversight of government actions by Parliament."
     },
-    "exam_use": "Use to discuss how party politics and accountability intersect in a case‑study essay on political scandals.",
+    "exam_use": "Use as evidence of parliamentary oversight in an essay on the role of Parliament in the UK constitution.",
     "sources": [
-     "2445b38ece02"
+     "213cbf1bdaf7"
     ]
    }
   ],
   "compare": {
    "theme": "elections",
-   "uk": "Burnham’s 10‑year plan is being positioned as a manifesto ahead of a potential general election, showing how policy proposals are used to attract voters.",
-   "us": "Democratic leads in a 2028 generic ballot poll illustrate how early public opinion shapes candidate selection and campaign focus.",
-   "insight": "Both systems use policy framing and polling to gauge and influence voter behaviour, but the UK ties it directly to a party manifesto while the US relies on separate primary contests and generic polling.",
+   "uk": "UK parties are polling ahead of the Senedd election, showing regional competition under devolution.",
+   "us": "US Congress faces a spending vote to avoid a shutdown, reflecting national electoral stakes and budgetary cycles.",
+   "insight": "The contrast shows how UK devolved elections focus on regional party dynamics, while US elections centre on federal budget authority and executive‑legislative negotiation.",
    "sources": [
-    "c6129a2b6705",
-    "0a1ed123816c"
+    "11f47f8f6e38",
+    "f267dc567549"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The SCOTUS data‑privacy case reflects liberalism’s emphasis on individual rights and limited government intrusion, echoing thinkers like John Locke who argued for personal liberty and protection from state overreach.",
+   "text": "The US AI moratorium demand reflects liberal concerns for individual rights and market regulation, echoing John Stuart Mill’s advocacy for limiting harm. Similarly, the UK data breach issue raises liberal arguments for protecting privacy and transparency.",
    "sources": [
-    "78c3cacd4674"
+    "438463d3c442",
+    "2ca8adeffd1c"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which executive policy proposals can be used to secure electoral advantage in the UK and the US.",
-   "section": "ukgov | us",
-   "tip": "Compare Burnham’s 10‑year plan with US generic ballot polling, analysing the role of policy framing and public opinion."
+   "question": "Assess the extent to which pressure groups can influence policy outcomes in the US and the UK.",
+   "section": "ideas",
+   "tip": "Compare the AI moratorium campaign in the US with the Labour data breach response in the UK, using specific examples and evaluating effectiveness."
   }
  },
  "refs": {
-  "c6129a2b6705": {
-   "id": "c6129a2b6705",
-   "title": "Andy Burnham wrestles with his 10-year manifesto",
-   "link": "https://www.politico.eu/article/andy-burnham-wrestles-with-10-year-manifesto-britain-secrecy-strategy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "source": "politicoeu",
-   "sourceName": "Politico Europe",
+  "f267dc567549": {
+   "id": "f267dc567549",
+   "title": "Senate moves closer to averting US government shutdown",
+   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+   "source": "bbcus",
+   "sourceName": "BBC News (US)",
    "lean": "centre",
-   "date": "2026-12-11T03:00:00Z"
+   "date": "2026-12-11T19:48:16Z"
   },
-  "c3d585b8e8ec": {
-   "id": "c3d585b8e8ec",
-   "title": "What’s the point of a 10-year plan?",
-   "link": "https://www.politico.eu/podcast/westminster-insider/whats-the-point-of-a-10-year-plan/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "source": "politicoeu",
-   "sourceName": "Politico Europe",
+  "2ca8adeffd1c": {
+   "id": "2ca8adeffd1c",
+   "title": "Labour Party systems offline over weekend after data hack",
+   "link": "https://www.bbc.co.uk/news/articles/c39w92ww4qr2o?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
    "lean": "centre",
-   "date": "2026-12-11T03:01:00Z"
+   "date": "2026-12-11T18:21:16Z"
   },
-  "262ae3868ea7": {
-   "id": "262ae3868ea7",
-   "title": "Cut to coalfields charity funding sees U-turn by Welsh government",
-   "link": "https://www.bbc.co.uk/news/articles/ck79240gvq33o?at_medium=RSS&at_campaign=rss",
-   "source": "bbcwales",
-   "sourceName": "BBC Wales",
-   "lean": "centre",
-   "date": "2026-12-10T12:11:33Z"
-  },
-  "78c3cacd4674": {
-   "id": "78c3cacd4674",
-   "title": "Justices hear third-country deportation case",
-   "link": "https://www.scotusblog.com/2026/12/justices-hear-third-country-deportation-case/",
-   "source": "scotusblog",
-   "sourceName": "SCOTUSblog",
-   "lean": "non-partisan",
-   "date": "2026-12-10T14:00:00Z"
-  },
-  "0a1ed123816c": {
-   "id": "0a1ed123816c",
-   "title": "Democrats lead by double digits in 2028 White House ballot test",
-   "link": "https://thehill.com/homenews/campaign/6269916-emerson-poll-2028-presidential/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-10T11:00:00Z"
-  },
-  "2445b38ece02": {
-   "id": "2445b38ece02",
-   "title": "Sex abuse victim accuses UK Labour Minister of ignoring her concerns as offender is allowed out of prison",
-   "link": "https://nation.cymru/news/sex-abuse-victim-accuses-uk-labour-minister-of-ignoring-her-concerns-as-offender-is-allowed-out-of-prison",
+  "11f47f8f6e38": {
+   "id": "11f47f8f6e38",
+   "title": "Plaid Cymru 3% ahead of Reform UK in new Senedd election poll",
+   "link": "https://nation.cymru/news/plaid-cymru-3-ahead-of-reform-uk-in-new-senedd-election-poll",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-10T20:40:09Z"
+   "date": "2026-12-11T19:48:26Z"
+  },
+  "438463d3c442": {
+   "id": "438463d3c442",
+   "title": "Unions, progressive groups press Democrats on AI moratorium",
+   "link": "https://thehill.com/policy/technology/6275603-progressive-groups-urge-ai-freeze/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-11T21:28:49Z"
+  },
+  "213cbf1bdaf7": {
+   "id": "213cbf1bdaf7",
+   "title": "More than £9bn of COVID fraud and errors still not recovered, MPs say",
+   "link": "https://news.sky.com/story/more-than-9bn-of-covid-fraud-and-errors-still-not-recovered-mps-say-13622571",
+   "source": "sky",
+   "sourceName": "Sky News",
+   "lean": "centre",
+   "date": "2026-12-11T03:27:00Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
