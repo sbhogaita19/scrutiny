@@ -1,141 +1,166 @@
 {
- "generated_at": "2026-12-11T21:57:50Z",
+ "generated_at": "2026-12-12T12:19:23Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Senate moves to avoid US shutdown as UK parties clash over data breach",
-  "overview": "The US Senate advanced a spending bill to prevent a shutdown, while in the UK Labour reports a data hack and Welsh parties vie for Senedd support. These events highlight pressures on executives, parties and democratic institutions.",
+  "headline": "Funding, courts, and devolution dominate today's political news",
+  "overview": "Parliamentary scrutiny reveals billions still missing from COVID fraud claims, while the US Senate averts a shutdown with a spending bill. In Wales, a charity secures funding for young creatives amid broader devolution debates.",
   "stories": [
    {
-    "title": "US Senate advances spending legislation",
+    "title": "US Senate passes funding bill to avoid shutdown",
     "section": "us",
     "topic": "us-constitution",
-    "what_happened": "The Senate moved a spending bill, already passed by the House, closer to final approval to avert a government shutdown. A vote is scheduled for later on Friday.",
-    "why_it_matters": "The episode shows how the US constitutional separation of powers requires both chambers to agree on spending, illustrating executive‑legislative relations. It links to A-level study of the US Constitution and Congress.",
+    "what_happened": "The Senate voted for a spending bill that had already passed the House, sending it to President Trump. The legislation aims to keep the federal government operating.",
+    "why_it_matters": "The episode illustrates the constitutional balance between Congress and the President over budgetary authority. It also shows how a shutdown can affect public services, a key point in A-level discussions of the US Constitution.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents say the swift action prevents disruption of public services and protects the economy."
+      "text": "The bill prevents a harmful shutdown and protects government workers."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents warn the rushed legislation may lack scrutiny and set a precedent for short‑term fixes."
+      "text": "Some say the bill lacks sufficient fiscal restraint and encourages overspending."
      }
     ],
     "key_term": {
      "term": "government shutdown",
-     "definition": "A closure of non‑essential federal services when Congress fails to fund the government."
+     "definition": "A temporary closure of federal services when Congress fails to fund them."
     },
-    "exam_use": "Use as evidence of executive‑legislative negotiation in an essay on the US Constitution's checks and balances.",
+    "exam_use": "Use as evidence of executive‑legislative tension in an essay on the US Constitution's checks and balances.",
     "sources": [
      "f267dc567549"
     ]
    },
    {
-    "title": "Labour data breach disables party systems",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "The Labour Party reported a data breach that took its online systems offline over the weekend. The Information Commissioner’s Office confirmed the breach and a formal report was filed.",
-    "why_it_matters": "The incident highlights the vulnerability of political parties to cyber threats, relevant to the AQA topic of political parties and their organisation. It also raises questions about public trust and electoral integrity.",
-    "perspectives": [
-     {
-      "label": "From the left",
-      "text": "Labour supporters stress the need for stronger digital security to protect democratic participation."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservative critics argue the breach shows Labour’s mismanagement of resources."
-     }
-    ],
-    "key_term": {
-     "term": "data breach",
-     "definition": "Unauthorised access to or disclosure of confidential information."
-    },
-    "exam_use": "Cite as a case study of challenges facing modern political parties in an essay on party organisation and accountability.",
-    "sources": [
-     "2ca8adeffd1c"
-    ]
-   },
-   {
-    "title": "Plaid Cymru leads Reform UK in Senedd poll",
-    "section": "ukpol",
-    "topic": "elections",
-    "what_happened": "A Beaufort Research poll shows Plaid Cymru three points ahead of Reform UK in voting intention for the upcoming Senedd election. The poll reflects shifting support among Welsh parties.",
-    "why_it_matters": "The data illustrates electoral competition and voter behaviour, core to the AQA elections and referendums topic. It also shows the impact of devolution on party dynamics.",
-    "perspectives": [
-     {
-      "label": "From the left",
-      "text": "Plaid supporters claim the lead reflects demand for stronger Welsh autonomy."
-     },
-     {
-      "label": "From the right",
-      "text": "Reform UK argues the poll underestimates their appeal among conservative voters."
-     }
-    ],
-    "key_term": {
-     "term": "Senedd",
-     "definition": "The Welsh Parliament, responsible for devolved legislation."
-    },
-    "exam_use": "Use to discuss how devolution influences party competition in a comparative essay on UK elections.",
-    "sources": [
-     "11f47f8f6e38"
-    ]
-   },
-   {
-    "title": "Unions and progressive groups press for AI moratorium",
+    "title": "Court rules Pentagon cannot punish senator over video",
     "section": "us",
-    "topic": "us-pressure",
-    "what_happened": "Labor unions and progressive organisations urged the incoming Congress to halt AI development until legislation is passed. They argue regulation is needed to protect jobs and safety.",
-    "why_it_matters": "The pressure illustrates how interest groups seek to shape policy, linking to the AQA topic of pressure groups and their influence on the US political system.",
+    "topic": "us-courts",
+    "what_happened": "A federal court decided the Pentagon may not sanction a senator for a video he posted. The ruling protects the senator’s freedom of expression.",
+    "why_it_matters": "The case highlights judicial review of executive actions, a core concept in the US courts unit. It also raises questions about the limits of military authority over elected officials.",
+    "perspectives": [
+     {
+      "label": "From the left",
+      "text": "The decision safeguards civil liberties against military overreach."
+     },
+     {
+      "label": "From the right",
+      "text": "Some argue it could undermine military discipline and chain of command."
+     }
+    ],
+    "key_term": {
+     "term": "judicial review",
+     "definition": "The power of courts to assess the legality of actions by the other branches."
+    },
+    "exam_use": "Cite when discussing the role of the judiciary in checking executive power.",
+    "sources": [
+     "c5ef0bb167c8"
+    ]
+   },
+   {
+    "title": "Welsh charity receives funding for young creatives",
+    "section": "ukpol",
+    "topic": "pressure",
+    "what_happened": "A Welsh charity was awarded over £28,000 to help young people access creative careers. The grant aims to remove barriers to participation.",
+    "why_it_matters": "The story shows how pressure groups and charities influence policy and public funding, linking to the AQA topic of pressure groups. It also touches on devolution, as funding decisions are made within Wales.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Advocates say a moratorium prevents harmful AI impacts and ensures democratic oversight."
+      "text": "Targeted funding can boost social mobility and cultural diversity."
      },
      {
       "label": "Critics argue",
-      "text": "Tech industry groups warn it could stifle innovation and economic growth."
+      "text": "Some claim limited funds may not address deeper structural inequalities."
      }
     ],
     "key_term": {
      "term": "pressure group",
      "definition": "An organised group that seeks to influence public policy without seeking office."
     },
-    "exam_use": "Reference in an essay on the role of pressure groups in US policy‑making.",
+    "exam_use": "Use as evidence of how devolved administrations work with civil society in an essay on devolution.",
     "sources": [
-     "438463d3c442"
+     "aa7358f179d6"
     ]
    },
    {
-    "title": "MPs report unrecovered COVID fraud funds",
+    "title": "MPs say most COVID fraud money still unrecovered",
     "section": "ukgov",
     "topic": "parliament",
-    "what_happened": "A parliamentary report found that over £9bn of the £10.9bn lost to COVID‑related fraud and error remains unrecovered. MPs criticised the lack of accountability.",
-    "why_it_matters": "The finding highlights parliamentary scrutiny of government finances, relevant to the AQA Constitution and Parliament topics. It raises issues of transparency and executive accountability.",
+    "what_happened": "A parliamentary report found that over £9 billion of the £10.9 billion lost to COVID‑related fraud and error has not been recovered. MPs criticised the lack of progress.",
+    "why_it_matters": "The issue demonstrates parliamentary scrutiny of the executive and the role of committees in holding the government to account, a key part of the UK Constitution unit.",
     "perspectives": [
      {
       "label": "From the left",
-      "text": "Labour MPs argue the failure shows systemic neglect of public money."
+      "text": "The failure to recover funds shows systemic neglect of public interest."
      },
      {
       "label": "From the right",
-      "text": "Conservative MPs suggest the figure reflects the scale of the pandemic crisis rather than mismanagement."
+      "text": "Officials argue recovery is complex and requires time and resources."
      }
     ],
     "key_term": {
-     "term": "scrutiny",
-     "definition": "Examination and oversight of government actions by Parliament."
+     "term": "parliamentary oversight",
+     "definition": "The process by which Parliament monitors and reviews government actions."
     },
-    "exam_use": "Use as evidence of parliamentary oversight in an essay on the role of Parliament in the UK constitution.",
+    "exam_use": "Reference in an essay on the checks and balances within the UK constitutional framework.",
     "sources": [
      "213cbf1bdaf7"
+    ]
+   },
+   {
+    "title": "Plaid Cymru leads Reform UK in Senedd poll",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "A Beaufort Research poll shows Plaid Cymru ahead of Reform UK by three points in the upcoming Senedd election. The data reflects shifting voter preferences.",
+    "why_it_matters": "The poll illustrates party competition and voter behaviour in devolved elections, linking to the AQA topics of parties and elections. It also highlights the impact of devolution on party strategies.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Plaid Cymru’s lead signals strong support for Welsh nationalist policies."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Polls can be volatile; Reform UK may still gain ground."
+     }
+    ],
+    "key_term": {
+     "term": "party system",
+     "definition": "The pattern of competition and interaction among political parties."
+    },
+    "exam_use": "Use to discuss how party popularity influences policy agendas in a devolved context.",
+    "sources": [
+     "11f47f8f6e38"
+    ]
+   },
+   {
+    "title": "Mike Johnson’s chaotic final days as speaker",
+    "section": "us",
+    "topic": "congress",
+    "what_happened": "During his last week, Speaker Mike Johnson faced procedural gridlock, concessions to obstructionist Republicans, and a historic vote to end his speakership. The turmoil highlighted deep partisan divisions.",
+    "why_it_matters": "The episode shows how congressional leadership can affect legislative productivity, relevant to the US Congress unit. It also raises questions about the effectiveness of institutional rules.",
+    "perspectives": [
+     {
+      "label": "From the right",
+      "text": "Supporters claim Johnson defended conservative principles against a hostile majority."
+     },
+     {
+      "label": "From the left",
+      "text": "Critics say his tactics stalled essential legislation and harmed governance."
+     }
+    ],
+    "key_term": {
+     "term": "speaker of the House",
+     "definition": "The presiding officer of the US House of Representatives, responsible for managing debate and procedure."
+    },
+    "exam_use": "Cite when analysing the role of congressional leadership in an essay on US legislative processes.",
+    "sources": [
+     "03b571cbc4ab"
     ]
    }
   ],
   "compare": {
    "theme": "elections",
-   "uk": "UK parties are polling ahead of the Senedd election, showing regional competition under devolution.",
-   "us": "US Congress faces a spending vote to avoid a shutdown, reflecting national electoral stakes and budgetary cycles.",
-   "insight": "The contrast shows how UK devolved elections focus on regional party dynamics, while US elections centre on federal budget authority and executive‑legislative negotiation.",
+   "uk": "The Plaid Cymru poll shows party competition within the devolved Senedd election, reflecting regional issues and voter alignment.",
+   "us": "The Senate funding vote occurred outside an election cycle, illustrating how Congress can act to prevent a shutdown without direct voter input.",
+   "insight": "The contrast highlights how UK devolved elections directly shape party strategies, whereas US congressional actions often occur between elections, emphasizing different democratic pressures.",
    "sources": [
     "11f47f8f6e38",
     "f267dc567549"
@@ -143,36 +168,54 @@
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The US AI moratorium demand reflects liberal concerns for individual rights and market regulation, echoing John Stuart Mill’s advocacy for limiting harm. Similarly, the UK data breach issue raises liberal arguments for protecting privacy and transparency.",
+   "text": "The US court’s protection of a senator’s speech aligns with liberalism’s emphasis on individual rights and freedom of expression, echoing John Stuart Mill’s arguments for free speech. Similarly, the Welsh charity’s funding reflects liberal ideas about enabling personal development through state-supported opportunities.",
    "sources": [
-    "438463d3c442",
-    "2ca8adeffd1c"
+    "c5ef0bb167c8",
+    "aa7358f179d6"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which pressure groups can influence policy outcomes in the US and the UK.",
-   "section": "ideas",
-   "tip": "Compare the AI moratorium campaign in the US with the Labour data breach response in the UK, using specific examples and evaluating effectiveness."
+   "question": "Assess the effectiveness of parliamentary oversight in the UK and congressional oversight in the US, using recent examples.",
+   "section": "ukgov | us",
+   "tip": "Compare the COVID‑fraud report with the US Senate funding bill, focusing on mechanisms of scrutiny and outcomes."
   }
  },
  "refs": {
   "f267dc567549": {
    "id": "f267dc567549",
-   "title": "Senate moves closer to averting US government shutdown",
+   "title": "Senate passes funding bill to avert US government shutdown",
    "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
    "source": "bbcus",
    "sourceName": "BBC News (US)",
    "lean": "centre",
-   "date": "2026-12-11T19:48:16Z"
+   "date": "2026-12-12T03:54:14Z"
   },
-  "2ca8adeffd1c": {
-   "id": "2ca8adeffd1c",
-   "title": "Labour Party systems offline over weekend after data hack",
-   "link": "https://www.bbc.co.uk/news/articles/c39w92ww4qr2o?at_medium=RSS&at_campaign=rss",
-   "source": "bbc",
-   "sourceName": "BBC News",
+  "c5ef0bb167c8": {
+   "id": "c5ef0bb167c8",
+   "title": "Kelly's big victory: Court rules Pentagon can't punish senator over video",
+   "link": "https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/",
+   "source": "thehill",
+   "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-11T18:21:16Z"
+   "date": "2026-12-11T23:36:52Z"
+  },
+  "aa7358f179d6": {
+   "id": "aa7358f179d6",
+   "title": "Welsh charity secures £28,200 to support next generation of creatives",
+   "link": "https://nation.cymru/news/welsh-charity-secures-ps28200-to-support-next-generation-of-creatives",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-12T12:00:28Z"
+  },
+  "213cbf1bdaf7": {
+   "id": "213cbf1bdaf7",
+   "title": "More than £9bn of COVID fraud and errors still not recovered, MPs say",
+   "link": "https://news.sky.com/story/more-than-9bn-of-covid-fraud-and-errors-still-not-recovered-mps-say-13622571",
+   "source": "sky",
+   "sourceName": "Sky News",
+   "lean": "centre",
+   "date": "2026-12-11T03:27:00Z"
   },
   "11f47f8f6e38": {
    "id": "11f47f8f6e38",
@@ -183,23 +226,14 @@
    "lean": "centre-left",
    "date": "2026-12-11T19:48:26Z"
   },
-  "438463d3c442": {
-   "id": "438463d3c442",
-   "title": "Unions, progressive groups press Democrats on AI moratorium",
-   "link": "https://thehill.com/policy/technology/6275603-progressive-groups-urge-ai-freeze/",
+  "03b571cbc4ab": {
+   "id": "03b571cbc4ab",
+   "title": "Mike Johnson's chaotic final days on shutdown sum up his Speakership",
+   "link": "https://thehill.com/homenews/house/6276076-mike-johnson-defies-expectations/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-11T21:28:49Z"
-  },
-  "213cbf1bdaf7": {
-   "id": "213cbf1bdaf7",
-   "title": "More than £9bn of COVID fraud and errors still not recovered, MPs say",
-   "link": "https://news.sky.com/story/more-than-9bn-of-covid-fraud-and-errors-still-not-recovered-mps-say-13622571",
-   "source": "sky",
-   "sourceName": "Sky News",
-   "lean": "centre",
-   "date": "2026-12-11T03:27:00Z"
+   "date": "2026-12-12T11:00:00Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
