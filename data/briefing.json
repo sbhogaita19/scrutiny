@@ -1,177 +1,200 @@
 {
- "generated_at": "2026-12-13T05:13:04Z",
+ "generated_at": "2026-12-13T19:56:57Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Governments act to avert shutdowns, devolution gains momentum",
-  "overview": "The US Senate passed a short‑term funding bill to keep the federal government open, while the UK prime minister outlined a new ten‑year plan. In Wales and Cornwall, calls for greater devolution are resurging.",
+  "headline": "US courts block Trump project as UK debates election funding",
+  "overview": "Today US courts issue a preliminary injunction against a Trump‑linked development, while UK parties clash over donation caps ahead of upcoming elections. Both events highlight tensions between government authority and political opposition.",
   "stories": [
    {
-    "title": "Prime Minister outlines ten‑year plan",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Prime Minister Burnham published an opinion piece detailing a ten‑year strategy aimed at tackling what he calls the ‘social vandalism’ of austerity. The piece precedes the formal release of the plan later in the week.",
-    "why_it_matters": "The plan illustrates executive agenda‑setting and the use of media to shape public policy, key concepts in the AQA UK Government specification. It also raises questions about the balance of power between the cabinet and Parliament.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Burnham’s supporters say the plan will restore public services and reduce inequality."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents claim it will increase public spending without clear funding and undermine fiscal discipline."
-     }
-    ],
-    "key_term": {
-     "term": "Executive agenda‑setting",
-     "definition": "The process by which the government decides which policies to prioritise."
-    },
-    "exam_use": "Use as evidence when evaluating the effectiveness of executive leadership in a policy‑implementation essay.",
-    "sources": [
-     "1342ddfb24ae"
-    ]
-   },
-   {
-    "title": "Cornish call for a parliament revived",
-    "section": "ukpol",
-    "topic": "devolution",
-    "what_happened": "Mebyon Kernow renewed its campaign for a Cornish parliament, 25 years after 50,000 people signed a petition supporting devolution. The party highlighted recent public‑opinion data showing growing regional identity.",
-    "why_it_matters": "The story links to the AQA topic of devolution, showing how regional movements seek legislative powers and how public support can influence policy change.",
-    "perspectives": [
-     {
-      "label": "From the left",
-      "text": "Advocates argue a Cornish parliament would enhance democratic participation and address local needs."
-     },
-     {
-      "label": "From the right",
-      "text": "Skeptics warn it could fragment the UK’s constitutional unity and increase administrative costs."
-     }
-    ],
-    "key_term": {
-     "term": "Devolution",
-     "definition": "The transfer of powers from a central government to regional or local bodies."
-    },
-    "exam_use": "Cite when discussing the advantages and disadvantages of devolution in a comparative essay.",
-    "sources": [
-     "0328005c2bb3"
-    ]
-   },
-   {
-    "title": "US Senate averts shutdown with short‑term funding bill",
-    "section": "us",
-    "topic": "congress",
-    "what_happened": "The Senate passed a short‑term funding measure on 12 December, and President Trump confirmed the government would remain funded, preventing a shutdown. The bill also set a new deadline for further spending negotiations.",
-    "why_it_matters": "This illustrates the US Congress’s power of the purse and the executive’s role in crisis management, both core to the AQA US Politics specification.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Republicans claim the bill shows responsible fiscal stewardship and avoids disruption."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Democrats argue the short‑term fix avoids addressing long‑term budgetary reforms."
-     }
-    ],
-    "key_term": {
-     "term": "Power of the purse",
-     "definition": "Congress’s authority to approve government spending."
-    },
-    "exam_use": "Use as evidence when analysing checks and balances between the US legislature and president.",
-    "sources": [
-     "f267dc567549"
-    ]
-   },
-   {
-    "title": "Supreme Court pauses Venezuelan deportation protections",
+    "title": "Judge blocks Trump golf‑course redevelopment",
     "section": "us",
     "topic": "us-courts",
-    "what_happened": "Justice Elena Kagan signed an order temporarily halting a lower‑court ruling that could have restored temporary protected status for Venezuelan migrants. The pause follows a Trump administration appeal.",
-    "why_it_matters": "The case demonstrates judicial review and the Court’s role in immigration policy, relevant to the US Courts topic in the AQA syllabus.",
+    "what_happened": "U.S. District Judge Ana Reyes issued a preliminary injunction halting the President's plan to rebuild a golf course in Washington, D.C. The order preserves the status quo until a full trial can be held.",
+    "why_it_matters": "The case illustrates judicial review, a key check on executive power in the US Constitution. It also shows how legal challenges can affect presidential policy agendas.",
     "perspectives": [
      {
-      "label": "From the left",
-      "text": "Civil‑rights groups say the pause undermines humanitarian protections."
+      "label": "Supporters argue",
+      "text": "The injunction protects the rule of law and prevents potential misuse of public land."
      },
      {
-      "label": "From the right",
-      "text": "The administration argues the appeal is necessary to enforce immigration law."
+      "label": "Critics argue",
+      "text": "The decision delays a project that could create jobs and boost the local economy."
      }
     ],
     "key_term": {
-     "term": "Judicial review",
-     "definition": "The power of courts to assess the legality of executive actions."
+     "term": "preliminary injunction",
+     "definition": "A court order that temporarily stops an action until the court can decide the case."
     },
-    "exam_use": "Reference when discussing the impact of the judiciary on executive policy decisions.",
+    "exam_use": "Use as evidence of judicial checks on the executive in an essay on separation of powers.",
     "sources": [
-     "2991e1c7b29d"
+     "bb0c2c73c23e"
     ]
    },
    {
-    "title": "Mississippi redraws districts to favour Republicans",
+    "title": "Republicans win final House runoffs in Louisiana",
     "section": "us",
     "topic": "us-elections",
-    "what_happened": "The state legislature approved new House and Senate maps that increase Republican‑leaning districts. Black Democratic lawmakers condemned the maps as a continuation of voter‑suppression tactics.",
-    "why_it_matters": "Redistricting is a key example of how electoral rules can shape party competition, a central theme in the AQA US Elections and Parties topic.",
+    "what_happened": "Republicans secured a net gain of one seat in Louisiana's House runoffs, the last contests of the 2026 midterms. The outcome was influenced by a Supreme Court ruling that weakened a key part of the Voting Rights Act.",
+    "why_it_matters": "The result shows how judicial decisions can reshape electoral competition, a core theme in US electoral politics. It also affects the balance of power in Congress.",
     "perspectives": [
      {
       "label": "From the right",
-      "text": "Republicans argue the maps reflect legitimate population changes."
+      "text": "The win reflects voter confidence in Republican policies and a fairer voting system."
      },
      {
       "label": "From the left",
-      "text": "Democrats contend the maps dilute Black voting power and breach the Voting Rights Act."
+      "text": "The loss highlights the impact of reduced voting‑rights protections on minority representation."
      }
     ],
     "key_term": {
-     "term": "Gerrymandering",
-     "definition": "Manipulating electoral boundaries to advantage a particular party."
+     "term": "Voting Rights Act",
+     "definition": "A 1965 US law aimed at preventing racial discrimination in voting."
     },
-    "exam_use": "Employ in an essay evaluating the fairness of electoral systems.",
+    "exam_use": "Cite when discussing how courts can influence election outcomes in a comparative essay.",
     "sources": [
-     "20f3792c8139"
+     "b02a3557bbf4"
+    ]
+   },
+   {
+    "title": "UK parties debate donation cap in elections bill",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "A coalition of NGOs, including Greenpeace UK, urged Mayor Andy Burnham to halt a proposed donations cap, arguing it would turn democracy into an 'arms race between billionaires'.",
+    "why_it_matters": "The debate touches on the principle of political equality and the role of money in UK elections, linking to the AQA topic of parties and democracy.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "A cap would limit undue influence of wealthy donors and promote fairness."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Restrictions could hamper free speech and the ability of parties to fund campaigns."
+     },
+     {
+      "label": "From the left",
+      "text": "The cap is essential to curb corporate power in politics."
+     }
+    ],
+    "key_term": {
+     "term": "donations cap",
+     "definition": "A legal limit on the amount individuals or organisations can give to political parties."
+    },
+    "exam_use": "Use as evidence when evaluating arguments for and against electoral finance reform.",
+    "sources": [
+     "821e2172e086"
+    ]
+   },
+   {
+    "title": "Welsh MPs call for stronger language checks in prisons",
+    "section": "ukgov",
+    "topic": "devolution",
+    "what_happened": "Welsh MPs urged prison inspectors to verify that Welsh‑speaking prisoners can access services in Welsh, including education and forms. The call follows concerns about language rights in the justice system.",
+    "why_it_matters": "The issue illustrates devolution, showing how Welsh institutions seek powers to protect cultural and linguistic rights within the UK framework.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Ensuring Welsh language access upholds minority rights and the devolution settlement."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Additional checks could strain prison resources and complicate administration."
+     }
+    ],
+    "key_term": {
+     "term": "devolution",
+     "definition": "The transfer of powers from the central UK government to regional bodies like the Welsh Senedd."
+    },
+    "exam_use": "Reference when discussing the balance of powers between Westminster and devolved administrations.",
+    "sources": [
+     "17af91c62d20"
+    ]
+   },
+   {
+    "title": "Senate passes funding bill to avoid shutdown",
+    "section": "us",
+    "topic": "congress",
+    "what_happened": "The US Senate approved a short‑term funding measure, preventing a government shutdown. President Trump confirmed the government would remain funded.",
+    "why_it_matters": "The episode demonstrates congressional power to control public spending and the executive's reliance on legislative approval for budgetary matters.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "The bill shows bipartisan cooperation to keep essential services running."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Frequent short‑term fixes indicate a failure of long‑term fiscal planning."
+     }
+    ],
+    "key_term": {
+     "term": "government shutdown",
+     "definition": "A closure of non‑essential federal services due to a lapse in appropriations."
+    },
+    "exam_use": "Use as a case study of legislative‑executive relations in a US government essay.",
+    "sources": [
+     "f267dc567549"
     ]
    }
   ],
   "compare": {
-   "theme": "elections",
-   "uk": "Welsh Labour’s poll performance shows how regional parties can gain seats under the Senedd’s mixed‑member proportional system.",
-   "us": "Mississippi’s new congressional maps illustrate how single‑member districts can be engineered to favour one party.",
-   "insight": "The contrast highlights how electoral system design (proportional vs. first‑past‑the‑post) influences party outcomes and the potential for gerrymandering.",
+   "theme": "courts",
+   "uk": "UK courts enforce devolution settlements and can review legislation, but rarely block executive projects directly.",
+   "us": "US federal courts can issue injunctions that halt presidential actions, as seen in the Trump golf‑course case.",
+   "insight": "The contrast shows a stronger role for US courts in checking executive power, while UK courts focus more on statutory interpretation.",
    "sources": [
-    "4164441fad9d",
-    "20f3792c8139"
+    "bb0c2c73c23e",
+    "17af91c62d20"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The Cornish devolution campaign reflects liberal ideas of self‑determination and limited central authority, echoing John Stuart Mill’s advocacy for local autonomy. Liberalism argues that granting regional powers can enhance individual liberty and democratic participation.",
+   "text": "Liberalism stresses individual rights and limited government; the US injunction protects property rights and due process, while the UK donation‑cap debate reflects liberal concerns about equality of political influence.",
    "sources": [
-    "0328005c2bb3"
+    "bb0c2c73c23e",
+    "821e2172e086"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which devolution can improve democratic accountability in the UK, using recent regional campaigns as examples.",
-   "section": "ukpol",
-   "tip": "Structure your answer by defining devolution, outlining its potential benefits, then analysing the Cornish and Welsh cases as evidence."
+   "question": "Assess the extent to which courts can limit executive action in the US and the UK.",
+   "section": "us | ukgov",
+   "tip": "Compare the US preliminary injunction with UK judicial review of devolution matters, using specific examples."
   }
  },
  "refs": {
-  "1342ddfb24ae": {
-   "id": "1342ddfb24ae",
-   "title": "Burnham says plan will address 'social vandalism' of austerity",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
-   "source": "bbc",
-   "sourceName": "BBC News",
+  "bb0c2c73c23e": {
+   "id": "bb0c2c73c23e",
+   "title": "Judge blocks Trump's golf course redo in latest setback for the president's D.C. revamp",
+   "link": "https://www.pbs.org/newshour/politics/judge-blocks-trumps-golf-course-redo-in-latest-setback-for-the-presidents-d-c-revamp",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
    "lean": "centre",
-   "date": "2026-12-13T03:07:27Z"
+   "date": "2026-12-13T16:17:16Z"
   },
-  "0328005c2bb3": {
-   "id": "0328005c2bb3",
-   "title": "Cornish parliament call renewed 25 years after 50,000 backed devolution",
-   "link": "https://nation.cymru/news/cornish-parliament-call-renewed-25-years-after-50000-backed-devolution",
+  "b02a3557bbf4": {
+   "id": "b02a3557bbf4",
+   "title": "Republicans win 2 Louisiana runoffs, the last U.S. House contests of the midterms",
+   "link": "https://www.pbs.org/newshour/politics/republicans-win-2-louisiana-runoffs-the-last-u-s-house-contests-of-the-midterms",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-13T16:07:58Z"
+  },
+  "821e2172e086": {
+   "id": "821e2172e086",
+   "title": "Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham",
+   "link": "https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-13T15:25:28Z"
+  },
+  "17af91c62d20": {
+   "id": "17af91c62d20",
+   "title": "MPs call for tougher checks on Welsh-language services in prisons",
+   "link": "https://nation.cymru/news/mps-call-for-tougher-checks-on-welsh-language-services-in-prisons",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-12T20:58:08Z"
+   "date": "2026-12-13T15:02:52Z"
   },
   "f267dc567549": {
    "id": "f267dc567549",
@@ -181,33 +204,6 @@
    "sourceName": "BBC News (US)",
    "lean": "centre",
    "date": "2026-12-12T18:35:31Z"
-  },
-  "2991e1c7b29d": {
-   "id": "2991e1c7b29d",
-   "title": "Supreme Court temporarily halts order that could restore deportation protections for Venezuelans",
-   "link": "https://www.pbs.org/newshour/politics/supreme-court-temporarily-halts-order-that-could-restore-deportation-protections-for-venezuelans",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
-   "lean": "centre",
-   "date": "2026-12-12T16:01:47Z"
-  },
-  "20f3792c8139": {
-   "id": "20f3792c8139",
-   "title": "Mississippi approves new state House and Senate maps to boost Republican seats",
-   "link": "https://www.pbs.org/newshour/politics/mississippi-approves-new-state-house-and-senate-maps-to-boost-republican-seats",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
-   "lean": "centre",
-   "date": "2026-12-12T16:30:44Z"
-  },
-  "4164441fad9d": {
-   "id": "4164441fad9d",
-   "title": "Are there signs of life from Welsh Labour?",
-   "link": "https://nation.cymru/feature/are-there-signs-of-life-from-welsh-labour",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-12T20:40:09Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
