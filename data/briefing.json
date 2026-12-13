@@ -1,186 +1,178 @@
 {
- "generated_at": "2026-12-12T12:19:23Z",
+ "generated_at": "2026-12-13T05:13:04Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Funding, courts, and devolution dominate today's political news",
-  "overview": "Parliamentary scrutiny reveals billions still missing from COVID fraud claims, while the US Senate averts a shutdown with a spending bill. In Wales, a charity secures funding for young creatives amid broader devolution debates.",
+  "headline": "Governments act to avert shutdowns, devolution gains momentum",
+  "overview": "The US Senate passed a short‑term funding bill to keep the federal government open, while the UK prime minister outlined a new ten‑year plan. In Wales and Cornwall, calls for greater devolution are resurging.",
   "stories": [
    {
-    "title": "US Senate passes funding bill to avoid shutdown",
-    "section": "us",
-    "topic": "us-constitution",
-    "what_happened": "The Senate voted for a spending bill that had already passed the House, sending it to President Trump. The legislation aims to keep the federal government operating.",
-    "why_it_matters": "The episode illustrates the constitutional balance between Congress and the President over budgetary authority. It also shows how a shutdown can affect public services, a key point in A-level discussions of the US Constitution.",
+    "title": "Prime Minister outlines ten‑year plan",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Prime Minister Burnham published an opinion piece detailing a ten‑year strategy aimed at tackling what he calls the ‘social vandalism’ of austerity. The piece precedes the formal release of the plan later in the week.",
+    "why_it_matters": "The plan illustrates executive agenda‑setting and the use of media to shape public policy, key concepts in the AQA UK Government specification. It also raises questions about the balance of power between the cabinet and Parliament.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The bill prevents a harmful shutdown and protects government workers."
+      "text": "Burnham’s supporters say the plan will restore public services and reduce inequality."
      },
      {
       "label": "Critics argue",
-      "text": "Some say the bill lacks sufficient fiscal restraint and encourages overspending."
+      "text": "Opponents claim it will increase public spending without clear funding and undermine fiscal discipline."
      }
     ],
     "key_term": {
-     "term": "government shutdown",
-     "definition": "A temporary closure of federal services when Congress fails to fund them."
+     "term": "Executive agenda‑setting",
+     "definition": "The process by which the government decides which policies to prioritise."
     },
-    "exam_use": "Use as evidence of executive‑legislative tension in an essay on the US Constitution's checks and balances.",
+    "exam_use": "Use as evidence when evaluating the effectiveness of executive leadership in a policy‑implementation essay.",
+    "sources": [
+     "1342ddfb24ae"
+    ]
+   },
+   {
+    "title": "Cornish call for a parliament revived",
+    "section": "ukpol",
+    "topic": "devolution",
+    "what_happened": "Mebyon Kernow renewed its campaign for a Cornish parliament, 25 years after 50,000 people signed a petition supporting devolution. The party highlighted recent public‑opinion data showing growing regional identity.",
+    "why_it_matters": "The story links to the AQA topic of devolution, showing how regional movements seek legislative powers and how public support can influence policy change.",
+    "perspectives": [
+     {
+      "label": "From the left",
+      "text": "Advocates argue a Cornish parliament would enhance democratic participation and address local needs."
+     },
+     {
+      "label": "From the right",
+      "text": "Skeptics warn it could fragment the UK’s constitutional unity and increase administrative costs."
+     }
+    ],
+    "key_term": {
+     "term": "Devolution",
+     "definition": "The transfer of powers from a central government to regional or local bodies."
+    },
+    "exam_use": "Cite when discussing the advantages and disadvantages of devolution in a comparative essay.",
+    "sources": [
+     "0328005c2bb3"
+    ]
+   },
+   {
+    "title": "US Senate averts shutdown with short‑term funding bill",
+    "section": "us",
+    "topic": "congress",
+    "what_happened": "The Senate passed a short‑term funding measure on 12 December, and President Trump confirmed the government would remain funded, preventing a shutdown. The bill also set a new deadline for further spending negotiations.",
+    "why_it_matters": "This illustrates the US Congress’s power of the purse and the executive’s role in crisis management, both core to the AQA US Politics specification.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Republicans claim the bill shows responsible fiscal stewardship and avoids disruption."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Democrats argue the short‑term fix avoids addressing long‑term budgetary reforms."
+     }
+    ],
+    "key_term": {
+     "term": "Power of the purse",
+     "definition": "Congress’s authority to approve government spending."
+    },
+    "exam_use": "Use as evidence when analysing checks and balances between the US legislature and president.",
     "sources": [
      "f267dc567549"
     ]
    },
    {
-    "title": "Court rules Pentagon cannot punish senator over video",
+    "title": "Supreme Court pauses Venezuelan deportation protections",
     "section": "us",
     "topic": "us-courts",
-    "what_happened": "A federal court decided the Pentagon may not sanction a senator for a video he posted. The ruling protects the senator’s freedom of expression.",
-    "why_it_matters": "The case highlights judicial review of executive actions, a core concept in the US courts unit. It also raises questions about the limits of military authority over elected officials.",
+    "what_happened": "Justice Elena Kagan signed an order temporarily halting a lower‑court ruling that could have restored temporary protected status for Venezuelan migrants. The pause follows a Trump administration appeal.",
+    "why_it_matters": "The case demonstrates judicial review and the Court’s role in immigration policy, relevant to the US Courts topic in the AQA syllabus.",
     "perspectives": [
      {
       "label": "From the left",
-      "text": "The decision safeguards civil liberties against military overreach."
+      "text": "Civil‑rights groups say the pause undermines humanitarian protections."
      },
      {
       "label": "From the right",
-      "text": "Some argue it could undermine military discipline and chain of command."
+      "text": "The administration argues the appeal is necessary to enforce immigration law."
      }
     ],
     "key_term": {
-     "term": "judicial review",
-     "definition": "The power of courts to assess the legality of actions by the other branches."
+     "term": "Judicial review",
+     "definition": "The power of courts to assess the legality of executive actions."
     },
-    "exam_use": "Cite when discussing the role of the judiciary in checking executive power.",
+    "exam_use": "Reference when discussing the impact of the judiciary on executive policy decisions.",
     "sources": [
-     "c5ef0bb167c8"
+     "2991e1c7b29d"
     ]
    },
    {
-    "title": "Welsh charity receives funding for young creatives",
-    "section": "ukpol",
-    "topic": "pressure",
-    "what_happened": "A Welsh charity was awarded over £28,000 to help young people access creative careers. The grant aims to remove barriers to participation.",
-    "why_it_matters": "The story shows how pressure groups and charities influence policy and public funding, linking to the AQA topic of pressure groups. It also touches on devolution, as funding decisions are made within Wales.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Targeted funding can boost social mobility and cultural diversity."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Some claim limited funds may not address deeper structural inequalities."
-     }
-    ],
-    "key_term": {
-     "term": "pressure group",
-     "definition": "An organised group that seeks to influence public policy without seeking office."
-    },
-    "exam_use": "Use as evidence of how devolved administrations work with civil society in an essay on devolution.",
-    "sources": [
-     "aa7358f179d6"
-    ]
-   },
-   {
-    "title": "MPs say most COVID fraud money still unrecovered",
-    "section": "ukgov",
-    "topic": "parliament",
-    "what_happened": "A parliamentary report found that over £9 billion of the £10.9 billion lost to COVID‑related fraud and error has not been recovered. MPs criticised the lack of progress.",
-    "why_it_matters": "The issue demonstrates parliamentary scrutiny of the executive and the role of committees in holding the government to account, a key part of the UK Constitution unit.",
-    "perspectives": [
-     {
-      "label": "From the left",
-      "text": "The failure to recover funds shows systemic neglect of public interest."
-     },
-     {
-      "label": "From the right",
-      "text": "Officials argue recovery is complex and requires time and resources."
-     }
-    ],
-    "key_term": {
-     "term": "parliamentary oversight",
-     "definition": "The process by which Parliament monitors and reviews government actions."
-    },
-    "exam_use": "Reference in an essay on the checks and balances within the UK constitutional framework.",
-    "sources": [
-     "213cbf1bdaf7"
-    ]
-   },
-   {
-    "title": "Plaid Cymru leads Reform UK in Senedd poll",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "A Beaufort Research poll shows Plaid Cymru ahead of Reform UK by three points in the upcoming Senedd election. The data reflects shifting voter preferences.",
-    "why_it_matters": "The poll illustrates party competition and voter behaviour in devolved elections, linking to the AQA topics of parties and elections. It also highlights the impact of devolution on party strategies.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Plaid Cymru’s lead signals strong support for Welsh nationalist policies."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Polls can be volatile; Reform UK may still gain ground."
-     }
-    ],
-    "key_term": {
-     "term": "party system",
-     "definition": "The pattern of competition and interaction among political parties."
-    },
-    "exam_use": "Use to discuss how party popularity influences policy agendas in a devolved context.",
-    "sources": [
-     "11f47f8f6e38"
-    ]
-   },
-   {
-    "title": "Mike Johnson’s chaotic final days as speaker",
+    "title": "Mississippi redraws districts to favour Republicans",
     "section": "us",
-    "topic": "congress",
-    "what_happened": "During his last week, Speaker Mike Johnson faced procedural gridlock, concessions to obstructionist Republicans, and a historic vote to end his speakership. The turmoil highlighted deep partisan divisions.",
-    "why_it_matters": "The episode shows how congressional leadership can affect legislative productivity, relevant to the US Congress unit. It also raises questions about the effectiveness of institutional rules.",
+    "topic": "us-elections",
+    "what_happened": "The state legislature approved new House and Senate maps that increase Republican‑leaning districts. Black Democratic lawmakers condemned the maps as a continuation of voter‑suppression tactics.",
+    "why_it_matters": "Redistricting is a key example of how electoral rules can shape party competition, a central theme in the AQA US Elections and Parties topic.",
     "perspectives": [
      {
       "label": "From the right",
-      "text": "Supporters claim Johnson defended conservative principles against a hostile majority."
+      "text": "Republicans argue the maps reflect legitimate population changes."
      },
      {
       "label": "From the left",
-      "text": "Critics say his tactics stalled essential legislation and harmed governance."
+      "text": "Democrats contend the maps dilute Black voting power and breach the Voting Rights Act."
      }
     ],
     "key_term": {
-     "term": "speaker of the House",
-     "definition": "The presiding officer of the US House of Representatives, responsible for managing debate and procedure."
+     "term": "Gerrymandering",
+     "definition": "Manipulating electoral boundaries to advantage a particular party."
     },
-    "exam_use": "Cite when analysing the role of congressional leadership in an essay on US legislative processes.",
+    "exam_use": "Employ in an essay evaluating the fairness of electoral systems.",
     "sources": [
-     "03b571cbc4ab"
+     "20f3792c8139"
     ]
    }
   ],
   "compare": {
    "theme": "elections",
-   "uk": "The Plaid Cymru poll shows party competition within the devolved Senedd election, reflecting regional issues and voter alignment.",
-   "us": "The Senate funding vote occurred outside an election cycle, illustrating how Congress can act to prevent a shutdown without direct voter input.",
-   "insight": "The contrast highlights how UK devolved elections directly shape party strategies, whereas US congressional actions often occur between elections, emphasizing different democratic pressures.",
+   "uk": "Welsh Labour’s poll performance shows how regional parties can gain seats under the Senedd’s mixed‑member proportional system.",
+   "us": "Mississippi’s new congressional maps illustrate how single‑member districts can be engineered to favour one party.",
+   "insight": "The contrast highlights how electoral system design (proportional vs. first‑past‑the‑post) influences party outcomes and the potential for gerrymandering.",
    "sources": [
-    "11f47f8f6e38",
-    "f267dc567549"
+    "4164441fad9d",
+    "20f3792c8139"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The US court’s protection of a senator’s speech aligns with liberalism’s emphasis on individual rights and freedom of expression, echoing John Stuart Mill’s arguments for free speech. Similarly, the Welsh charity’s funding reflects liberal ideas about enabling personal development through state-supported opportunities.",
+   "text": "The Cornish devolution campaign reflects liberal ideas of self‑determination and limited central authority, echoing John Stuart Mill’s advocacy for local autonomy. Liberalism argues that granting regional powers can enhance individual liberty and democratic participation.",
    "sources": [
-    "c5ef0bb167c8",
-    "aa7358f179d6"
+    "0328005c2bb3"
    ]
   },
   "exam_question": {
-   "question": "Assess the effectiveness of parliamentary oversight in the UK and congressional oversight in the US, using recent examples.",
-   "section": "ukgov | us",
-   "tip": "Compare the COVID‑fraud report with the US Senate funding bill, focusing on mechanisms of scrutiny and outcomes."
+   "question": "Assess the extent to which devolution can improve democratic accountability in the UK, using recent regional campaigns as examples.",
+   "section": "ukpol",
+   "tip": "Structure your answer by defining devolution, outlining its potential benefits, then analysing the Cornish and Welsh cases as evidence."
   }
  },
  "refs": {
+  "1342ddfb24ae": {
+   "id": "1342ddfb24ae",
+   "title": "Burnham says plan will address 'social vandalism' of austerity",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
+   "lean": "centre",
+   "date": "2026-12-13T03:07:27Z"
+  },
+  "0328005c2bb3": {
+   "id": "0328005c2bb3",
+   "title": "Cornish parliament call renewed 25 years after 50,000 backed devolution",
+   "link": "https://nation.cymru/news/cornish-parliament-call-renewed-25-years-after-50000-backed-devolution",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-12T20:58:08Z"
+  },
   "f267dc567549": {
    "id": "f267dc567549",
    "title": "Senate passes funding bill to avert US government shutdown",
@@ -188,52 +180,34 @@
    "source": "bbcus",
    "sourceName": "BBC News (US)",
    "lean": "centre",
-   "date": "2026-12-12T03:54:14Z"
+   "date": "2026-12-12T18:35:31Z"
   },
-  "c5ef0bb167c8": {
-   "id": "c5ef0bb167c8",
-   "title": "Kelly's big victory: Court rules Pentagon can't punish senator over video",
-   "link": "https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/",
-   "source": "thehill",
-   "sourceName": "The Hill",
+  "2991e1c7b29d": {
+   "id": "2991e1c7b29d",
+   "title": "Supreme Court temporarily halts order that could restore deportation protections for Venezuelans",
+   "link": "https://www.pbs.org/newshour/politics/supreme-court-temporarily-halts-order-that-could-restore-deportation-protections-for-venezuelans",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
    "lean": "centre",
-   "date": "2026-12-11T23:36:52Z"
+   "date": "2026-12-12T16:01:47Z"
   },
-  "aa7358f179d6": {
-   "id": "aa7358f179d6",
-   "title": "Welsh charity secures £28,200 to support next generation of creatives",
-   "link": "https://nation.cymru/news/welsh-charity-secures-ps28200-to-support-next-generation-of-creatives",
+  "20f3792c8139": {
+   "id": "20f3792c8139",
+   "title": "Mississippi approves new state House and Senate maps to boost Republican seats",
+   "link": "https://www.pbs.org/newshour/politics/mississippi-approves-new-state-house-and-senate-maps-to-boost-republican-seats",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-12T16:30:44Z"
+  },
+  "4164441fad9d": {
+   "id": "4164441fad9d",
+   "title": "Are there signs of life from Welsh Labour?",
+   "link": "https://nation.cymru/feature/are-there-signs-of-life-from-welsh-labour",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-12T12:00:28Z"
-  },
-  "213cbf1bdaf7": {
-   "id": "213cbf1bdaf7",
-   "title": "More than £9bn of COVID fraud and errors still not recovered, MPs say",
-   "link": "https://news.sky.com/story/more-than-9bn-of-covid-fraud-and-errors-still-not-recovered-mps-say-13622571",
-   "source": "sky",
-   "sourceName": "Sky News",
-   "lean": "centre",
-   "date": "2026-12-11T03:27:00Z"
-  },
-  "11f47f8f6e38": {
-   "id": "11f47f8f6e38",
-   "title": "Plaid Cymru 3% ahead of Reform UK in new Senedd election poll",
-   "link": "https://nation.cymru/news/plaid-cymru-3-ahead-of-reform-uk-in-new-senedd-election-poll",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-11T19:48:26Z"
-  },
-  "03b571cbc4ab": {
-   "id": "03b571cbc4ab",
-   "title": "Mike Johnson's chaotic final days on shutdown sum up his Speakership",
-   "link": "https://thehill.com/homenews/house/6276076-mike-johnson-defies-expectations/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-12T11:00:00Z"
+   "date": "2026-12-12T20:40:09Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
