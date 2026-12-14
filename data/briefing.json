@@ -1,165 +1,198 @@
 {
- "generated_at": "2026-12-13T19:56:57Z",
+ "generated_at": "2026-12-14T09:30:38Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "US courts block Trump project as UK debates election funding",
-  "overview": "Today US courts issue a preliminary injunction against a Trump‑linked development, while UK parties clash over donation caps ahead of upcoming elections. Both events highlight tensions between government authority and political opposition.",
+  "headline": "Burnham urges ceasefire, US courts block Trump, EU sanctions debated",
+  "overview": "Prime Minister Burnham signals a tough stance on Russia ahead of the G20. In the US, courts curb President Trump's development plans, while US midterms see a narrow Republican gain in Louisiana.",
   "stories": [
    {
-    "title": "Judge blocks Trump golf‑course redevelopment",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "U.S. District Judge Ana Reyes issued a preliminary injunction halting the President's plan to rebuild a golf course in Washington, D.C. The order preserves the status quo until a full trial can be held.",
-    "why_it_matters": "The case illustrates judicial review, a key check on executive power in the US Constitution. It also shows how legal challenges can affect presidential policy agendas.",
+    "title": "Burnham to demand ceasefire from Putin at G20",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Prime Minister Andy Burnham said he will call on President Vladimir Putin to agree to an immediate ceasefire if the Russian leader joins the G20 via video. The demand was made ahead of the summit in Miami.",
+    "why_it_matters": "The statement illustrates executive foreign‑policy power and the Prime Minister’s role in international negotiations, a key part of the A‑level UK Government syllabus. It also raises questions about the limits of executive authority in crisis situations.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The injunction protects the rule of law and prevents potential misuse of public land."
+      "text": "Burnham’s firm stance shows decisive leadership and protects UK interests."
      },
      {
       "label": "Critics argue",
-      "text": "The decision delays a project that could create jobs and boost the local economy."
+      "text": "Some warn the demand could inflame tensions and limit diplomatic flexibility."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservatives may view the call as unnecessary interference in foreign affairs."
      }
     ],
     "key_term": {
-     "term": "preliminary injunction",
-     "definition": "A court order that temporarily stops an action until the court can decide the case."
+     "term": "Executive power",
+     "definition": "The authority of the Prime Minister and Cabinet to make decisions for the state, especially in foreign policy."
     },
-    "exam_use": "Use as evidence of judicial checks on the executive in an essay on separation of powers.",
+    "exam_use": "Use as evidence when discussing the scope and limits of executive power in an essay on the UK constitution.",
+    "sources": [
+     "48fc7bf0d334"
+    ]
+   },
+   {
+    "title": "Parliament simulates post‑EU future",
+    "section": "ukpol",
+    "topic": "parliament",
+    "what_happened": "Members of the UK Parliament ran a wargame exploring how the EU might evolve by 2040, including possible sanctions and tourism bans on Russia. The exercise was part of a broader debate on the EU’s future direction.",
+    "why_it_matters": "The activity demonstrates how Parliament scrutinises and influences foreign policy, linking to the AQA topic of Parliament’s role and its relationship with the EU.",
+    "perspectives": [
+     {
+      "label": "Pro‑EU view",
+      "text": "The wargame shows the need for continued cooperation to manage security threats."
+     },
+     {
+      "label": "Skeptical view",
+      "text": "Brexit supporters argue it highlights the EU’s over‑reach and the benefits of UK independence."
+     },
+     {
+      "label": "From the left",
+      "text": "Labour members stress the importance of collective European action on climate and security."
+     }
+    ],
+    "key_term": {
+     "term": "Parliamentary scrutiny",
+     "definition": "The process by which MPs examine and challenge government decisions and policies."
+    },
+    "exam_use": "Cite when answering a question on how Parliament holds the executive to account on foreign affairs.",
+    "sources": [
+     "26dc99b3cfc3"
+    ]
+   },
+   {
+    "title": "Judge blocks Trump’s D.C. golf‑course redevelopment",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "U.S. District Judge Ana Reyes issued a preliminary injunction stopping President Donald Trump’s plan to rebuild a golf course in Washington, D.C. The ruling preserves the status quo pending a full trial.",
+    "why_it_matters": "The case illustrates judicial review of executive actions, a core concept in the US Constitution unit on the courts and separation of powers.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "The injunction protects public land and upholds rule of law."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Trump’s allies claim the decision is politically motivated."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressives view the ruling as a check on presidential overreach."
+     }
+    ],
+    "key_term": {
+     "term": "Judicial review",
+     "definition": "The power of courts to assess the legality of actions by the executive or legislature."
+    },
+    "exam_use": "Use as a case study when discussing the role of the US judiciary in checking presidential power.",
     "sources": [
      "bb0c2c73c23e"
     ]
    },
    {
-    "title": "Republicans win final House runoffs in Louisiana",
+    "title": "Republicans gain a House seat in Louisiana run‑offs",
     "section": "us",
     "topic": "us-elections",
-    "what_happened": "Republicans secured a net gain of one seat in Louisiana's House runoffs, the last contests of the 2026 midterms. The outcome was influenced by a Supreme Court ruling that weakened a key part of the Voting Rights Act.",
-    "why_it_matters": "The result shows how judicial decisions can reshape electoral competition, a core theme in US electoral politics. It also affects the balance of power in Congress.",
+    "what_happened": "Republicans won both runoff contests in Louisiana, giving them a net gain of one seat in the U.S. House. The outcome was influenced by a recent Supreme Court decision affecting the Voting Rights Act.",
+    "why_it_matters": "The result shows how judicial decisions can shape electoral outcomes, linking to the AQA topics of elections, voting rights and the courts.",
     "perspectives": [
      {
-      "label": "From the right",
-      "text": "The win reflects voter confidence in Republican policies and a fairer voting system."
+      "label": "Republican view",
+      "text": "The win demonstrates voter confidence in conservative policies."
      },
      {
-      "label": "From the left",
-      "text": "The loss highlights the impact of reduced voting‑rights protections on minority representation."
+      "label": "Democratic view",
+      "text": "Critics say the Supreme Court ruling undermines protections for minority voters."
+     },
+     {
+      "label": "From the centre",
+      "text": "Analysts note the narrow margin highlights the volatility of midterm elections."
      }
     ],
     "key_term": {
      "term": "Voting Rights Act",
-     "definition": "A 1965 US law aimed at preventing racial discrimination in voting."
+     "definition": "A 1965 US law designed to prevent racial discrimination in voting."
     },
-    "exam_use": "Cite when discussing how courts can influence election outcomes in a comparative essay.",
+    "exam_use": "Reference when evaluating the impact of judicial rulings on electoral politics in an essay on US elections.",
     "sources": [
      "b02a3557bbf4"
     ]
    },
    {
-    "title": "UK parties debate donation cap in elections bill",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "A coalition of NGOs, including Greenpeace UK, urged Mayor Andy Burnham to halt a proposed donations cap, arguing it would turn democracy into an 'arms race between billionaires'.",
-    "why_it_matters": "The debate touches on the principle of political equality and the role of money in UK elections, linking to the AQA topic of parties and democracy.",
+    "title": "North Sea drillers may fund carbon‑capture scheme",
+    "section": "ideas",
+    "topic": "ecologism",
+    "what_happened": "UK ministers are considering a policy that would require North Sea oil and gas companies to pay for carbon‑capture and storage to offset their emissions. The proposal aims to reduce the climate impact of fossil‑fuel extraction.",
+    "why_it_matters": "The plan reflects ecologism’s emphasis on environmental protection and state intervention, relevant to the political‑ideas syllabus on ideologies and policy proposals.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "A cap would limit undue influence of wealthy donors and promote fairness."
+      "label": "Environmentalists argue",
+      "text": "The scheme is a necessary step toward meeting net‑zero targets."
      },
      {
-      "label": "Critics argue",
-      "text": "Restrictions could hamper free speech and the ability of parties to fund campaigns."
+      "label": "Industry view",
+      "text": "Companies warn it could increase costs and reduce competitiveness."
      },
      {
-      "label": "From the left",
-      "text": "The cap is essential to curb corporate power in politics."
+      "label": "From the right",
+      "text": "Conservatives question the effectiveness of market‑distorting subsidies."
      }
     ],
     "key_term": {
-     "term": "donations cap",
-     "definition": "A legal limit on the amount individuals or organisations can give to political parties."
+     "term": "Carbon capture and storage (CCS)",
+     "definition": "Technology that traps CO₂ emissions from industrial processes and stores them underground."
     },
-    "exam_use": "Use as evidence when evaluating arguments for and against electoral finance reform.",
+    "exam_use": "Use as evidence when discussing how ecologism influences contemporary policy debates.",
     "sources": [
-     "821e2172e086"
-    ]
-   },
-   {
-    "title": "Welsh MPs call for stronger language checks in prisons",
-    "section": "ukgov",
-    "topic": "devolution",
-    "what_happened": "Welsh MPs urged prison inspectors to verify that Welsh‑speaking prisoners can access services in Welsh, including education and forms. The call follows concerns about language rights in the justice system.",
-    "why_it_matters": "The issue illustrates devolution, showing how Welsh institutions seek powers to protect cultural and linguistic rights within the UK framework.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Ensuring Welsh language access upholds minority rights and the devolution settlement."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Additional checks could strain prison resources and complicate administration."
-     }
-    ],
-    "key_term": {
-     "term": "devolution",
-     "definition": "The transfer of powers from the central UK government to regional bodies like the Welsh Senedd."
-    },
-    "exam_use": "Reference when discussing the balance of powers between Westminster and devolved administrations.",
-    "sources": [
-     "17af91c62d20"
-    ]
-   },
-   {
-    "title": "Senate passes funding bill to avoid shutdown",
-    "section": "us",
-    "topic": "congress",
-    "what_happened": "The US Senate approved a short‑term funding measure, preventing a government shutdown. President Trump confirmed the government would remain funded.",
-    "why_it_matters": "The episode demonstrates congressional power to control public spending and the executive's reliance on legislative approval for budgetary matters.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The bill shows bipartisan cooperation to keep essential services running."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Frequent short‑term fixes indicate a failure of long‑term fiscal planning."
-     }
-    ],
-    "key_term": {
-     "term": "government shutdown",
-     "definition": "A closure of non‑essential federal services due to a lapse in appropriations."
-    },
-    "exam_use": "Use as a case study of legislative‑executive relations in a US government essay.",
-    "sources": [
-     "f267dc567549"
+     "2a8078b1f2e3"
     ]
    }
   ],
   "compare": {
-   "theme": "courts",
-   "uk": "UK courts enforce devolution settlements and can review legislation, but rarely block executive projects directly.",
-   "us": "US federal courts can issue injunctions that halt presidential actions, as seen in the Trump golf‑course case.",
-   "insight": "The contrast shows a stronger role for US courts in checking executive power, while UK courts focus more on statutory interpretation.",
+   "theme": "legislatures",
+   "uk": "Parliament’s wargame on EU sanctions shows MPs actively shaping foreign‑policy decisions through debate and scenario planning.",
+   "us": "House Speaker Mike Johnson’s contemplation of leaving Congress highlights the personal influence a single member can seek within the US legislative system.",
+   "insight": "The contrast illustrates that the UK Parliament operates collectively on policy scenarios, whereas US legislators may emphasise individual ambition and leadership within a more fragmented chamber.",
    "sources": [
-    "bb0c2c73c23e",
-    "17af91c62d20"
+    "26dc99b3cfc3",
+    "3b3141f82c6f"
    ]
   },
   "ideas_lens": {
-   "ideology": "liberalism",
-   "text": "Liberalism stresses individual rights and limited government; the US injunction protects property rights and due process, while the UK donation‑cap debate reflects liberal concerns about equality of political influence.",
+   "ideology": "ecologism",
+   "text": "The North Sea carbon‑capture proposal embodies ecologism’s core belief that the state must intervene to protect the environment, echoing thinkers like Rachel Carson who argued for systemic change to curb ecological damage.",
    "sources": [
-    "bb0c2c73c23e",
-    "821e2172e086"
+    "2a8078b1f2e3"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which courts can limit executive action in the US and the UK.",
-   "section": "us | ukgov",
-   "tip": "Compare the US preliminary injunction with UK judicial review of devolution matters, using specific examples."
+   "question": "Assess the extent to which executive power is checked by other institutions in the UK and US, using recent examples.",
+   "section": "ukgov | us",
+   "tip": "Structure your answer by comparing the UK Prime Minister’s foreign‑policy demand with the US President’s project blocked by the courts, linking each to the relevant constitutional checks."
   }
  },
  "refs": {
+  "48fc7bf0d334": {
+   "id": "48fc7bf0d334",
+   "title": "Burnham will call out Putin if he joins G20 via video",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
+   "lean": "centre",
+   "date": "2026-12-14T09:15:49Z"
+  },
+  "26dc99b3cfc3": {
+   "id": "26dc99b3cfc3",
+   "title": "Parliament wargames the end of the EU",
+   "link": "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "source": "politicoeu",
+   "sourceName": "Politico Europe",
+   "lean": "centre",
+   "date": "2026-12-14T05:05:00Z"
+  },
   "bb0c2c73c23e": {
    "id": "bb0c2c73c23e",
    "title": "Judge blocks Trump's golf course redo in latest setback for the president's D.C. revamp",
@@ -178,32 +211,23 @@
    "lean": "centre",
    "date": "2026-12-13T16:07:58Z"
   },
-  "821e2172e086": {
-   "id": "821e2172e086",
-   "title": "Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham",
-   "link": "https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill",
+  "2a8078b1f2e3": {
+   "id": "2a8078b1f2e3",
+   "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
+   "link": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
    "source": "guardian",
    "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-12-13T15:25:28Z"
+   "date": "2026-12-14T07:00:28Z"
   },
-  "17af91c62d20": {
-   "id": "17af91c62d20",
-   "title": "MPs call for tougher checks on Welsh-language services in prisons",
-   "link": "https://nation.cymru/news/mps-call-for-tougher-checks-on-welsh-language-services-in-prisons",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-13T15:02:52Z"
-  },
-  "f267dc567549": {
-   "id": "f267dc567549",
-   "title": "Senate passes funding bill to avert US government shutdown",
-   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-   "source": "bbcus",
-   "sourceName": "BBC News (US)",
+  "3b3141f82c6f": {
+   "id": "3b3141f82c6f",
+   "title": "Johnson debating if he'd be a 'bigger influence on things' outside of Congress",
+   "link": "https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/",
+   "source": "thehill",
+   "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-12T18:35:31Z"
+   "date": "2026-12-14T02:26:54Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
