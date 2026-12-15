@@ -1,233 +1,214 @@
 {
- "generated_at": "2026-12-14T09:30:38Z",
+ "generated_at": "2026-12-15T08:39:43Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Burnham urges ceasefire, US courts block Trump, EU sanctions debated",
-  "overview": "Prime Minister Burnham signals a tough stance on Russia ahead of the G20. In the US, courts curb President Trump's development plans, while US midterms see a narrow Republican gain in Louisiana.",
+  "headline": "Court rulings, party disputes and climate debates dominate politics",
+  "overview": "Supreme Court decisions on school prayer and a US leak case highlight constitutional tensions. In the UK, the Prime Minister faces criticism over waste disposal and party leaders clash over policy. These stories illustrate key concepts across the A‑level syllabus.",
   "stories": [
    {
-    "title": "Burnham to demand ceasefire from Putin at G20",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Prime Minister Andy Burnham said he will call on President Vladimir Putin to agree to an immediate ceasefire if the Russian leader joins the G20 via video. The demand was made ahead of the summit in Miami.",
-    "why_it_matters": "The statement illustrates executive foreign‑policy power and the Prime Minister’s role in international negotiations, a key part of the A‑level UK Government syllabus. It also raises questions about the limits of executive authority in crisis situations.",
+    "title": "Supreme Court permits Ten Commandments displays",
+    "section": "us",
+    "topic": "us-constitution",
+    "what_happened": "The US Supreme Court ruled that laws in Texas and Louisiana requiring Ten Commandments in public schools do not breach the First Amendment. Plaintiffs argued the measures violated the Establishment Clause.",
+    "why_it_matters": "The case tests the balance between religious freedom and state neutrality, a core issue in US constitutional law. It links to A‑level study of the Constitution and judicial review.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Burnham’s firm stance shows decisive leadership and protects UK interests."
+      "text": "Proponents say the displays reflect historical heritage and do not force religion on students."
      },
      {
       "label": "Critics argue",
-      "text": "Some warn the demand could inflame tensions and limit diplomatic flexibility."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservatives may view the call as unnecessary interference in foreign affairs."
+      "text": "Opponents contend the displays endorse a particular faith, breaching the separation of church and state."
      }
     ],
     "key_term": {
-     "term": "Executive power",
-     "definition": "The authority of the Prime Minister and Cabinet to make decisions for the state, especially in foreign policy."
+     "term": "Establishment Clause",
+     "definition": "The part of the First Amendment that prohibits government actions establishing an official religion."
     },
-    "exam_use": "Use as evidence when discussing the scope and limits of executive power in an essay on the UK constitution.",
+    "exam_use": "Use as evidence in an essay on how courts interpret constitutional protections of religious liberty.",
     "sources": [
-     "48fc7bf0d334"
+     "4e675aa16a5f"
     ]
    },
    {
-    "title": "Parliament simulates post‑EU future",
-    "section": "ukpol",
-    "topic": "parliament",
-    "what_happened": "Members of the UK Parliament ran a wargame exploring how the EU might evolve by 2040, including possible sanctions and tourism bans on Russia. The exercise was part of a broader debate on the EU’s future direction.",
-    "why_it_matters": "The activity demonstrates how Parliament scrutinises and influences foreign policy, linking to the AQA topic of Parliament’s role and its relationship with the EU.",
-    "perspectives": [
-     {
-      "label": "Pro‑EU view",
-      "text": "The wargame shows the need for continued cooperation to manage security threats."
-     },
-     {
-      "label": "Skeptical view",
-      "text": "Brexit supporters argue it highlights the EU’s over‑reach and the benefits of UK independence."
-     },
-     {
-      "label": "From the left",
-      "text": "Labour members stress the importance of collective European action on climate and security."
-     }
-    ],
-    "key_term": {
-     "term": "Parliamentary scrutiny",
-     "definition": "The process by which MPs examine and challenge government decisions and policies."
-    },
-    "exam_use": "Cite when answering a question on how Parliament holds the executive to account on foreign affairs.",
-    "sources": [
-     "26dc99b3cfc3"
-    ]
-   },
-   {
-    "title": "Judge blocks Trump’s D.C. golf‑course redevelopment",
+    "title": "Judge dismisses classified leak case against former FBI director",
     "section": "us",
     "topic": "us-courts",
-    "what_happened": "U.S. District Judge Ana Reyes issued a preliminary injunction stopping President Donald Trump’s plan to rebuild a golf course in Washington, D.C. The ruling preserves the status quo pending a full trial.",
-    "why_it_matters": "The case illustrates judicial review of executive actions, a core concept in the US Constitution unit on the courts and separation of powers.",
+    "what_happened": "A federal judge threw out the criminal case against former FBI boss James Comey, marking the third DOJ suit against him. The President said the case would be refiled.",
+    "why_it_matters": "The decision illustrates judicial independence and the limits of executive power, relevant to the AQA unit on the US courts and separation of powers.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "The injunction protects public land and upholds rule of law."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Trump’s allies claim the decision is politically motivated."
+      "label": "From the right",
+      "text": "Conservatives argue the dismissal shows the courts protecting officials from politically motivated prosecutions."
      },
      {
       "label": "From the left",
-      "text": "Progressives view the ruling as a check on presidential overreach."
+      "text": "Liberals claim the case highlights the need for accountability of senior officials."
      }
     ],
     "key_term": {
      "term": "Judicial review",
-     "definition": "The power of courts to assess the legality of actions by the executive or legislature."
+     "definition": "The power of courts to assess the legality of actions by the executive and legislature."
     },
-    "exam_use": "Use as a case study when discussing the role of the US judiciary in checking presidential power.",
+    "exam_use": "Cite when discussing the role of the judiciary in checking executive overreach.",
     "sources": [
-     "bb0c2c73c23e"
+     "5d4cf79b8cce"
     ]
    },
    {
-    "title": "Republicans gain a House seat in Louisiana run‑offs",
-    "section": "us",
-    "topic": "us-elections",
-    "what_happened": "Republicans won both runoff contests in Louisiana, giving them a net gain of one seat in the U.S. House. The outcome was influenced by a recent Supreme Court decision affecting the Voting Rights Act.",
-    "why_it_matters": "The result shows how judicial decisions can shape electoral outcomes, linking to the AQA topics of elections, voting rights and the courts.",
+    "title": "Prime Minister criticised over waste sent to Welsh landfill",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "A Welsh councillor accused the Prime Minister of hypocrisy after a £5 million illegal dump from his constituency was sent to a landfill in Wales. The issue was raised amid broader devolution tensions.",
+    "why_it_matters": "The story touches on cabinet responsibility, devolution, and environmental policy—key topics in the UK Government specification.",
     "perspectives": [
      {
-      "label": "Republican view",
-      "text": "The win demonstrates voter confidence in conservative policies."
+      "label": "Supporters argue",
+      "text": "Government supporters say the dump was an isolated incident and not reflective of overall policy."
      },
      {
-      "label": "Democratic view",
-      "text": "Critics say the Supreme Court ruling undermines protections for minority voters."
+      "label": "Critics argue",
+      "text": "Opponents claim it demonstrates a lack of commitment to Welsh environmental standards."
      },
      {
-      "label": "From the centre",
-      "text": "Analysts note the narrow margin highlights the volatility of midterm elections."
+      "label": "From the left",
+      "text": "Left‑leaning commentators link the incident to broader climate inaction by the executive."
      }
     ],
     "key_term": {
-     "term": "Voting Rights Act",
-     "definition": "A 1965 US law designed to prevent racial discrimination in voting."
+     "term": "Devolution",
+     "definition": "The statutory transfer of powers from the central UK government to Scotland, Wales and Northern Ireland."
     },
-    "exam_use": "Reference when evaluating the impact of judicial rulings on electoral politics in an essay on US elections.",
+    "exam_use": "Use as a case study of how devolution can create political friction over policy implementation.",
     "sources": [
-     "b02a3557bbf4"
+     "b114078c85a8"
     ]
    },
    {
-    "title": "North Sea drillers may fund carbon‑capture scheme",
-    "section": "ideas",
-    "topic": "ecologism",
-    "what_happened": "UK ministers are considering a policy that would require North Sea oil and gas companies to pay for carbon‑capture and storage to offset their emissions. The proposal aims to reduce the climate impact of fossil‑fuel extraction.",
-    "why_it_matters": "The plan reflects ecologism’s emphasis on environmental protection and state intervention, relevant to the political‑ideas syllabus on ideologies and policy proposals.",
+    "title": "Equality watchdog clears Greens over Zionism motion",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "The Equality and Human Rights Commission decided not to take action against the Green Party after it passed a motion describing Zionism as racism. The commission said the party gave sufficient assurances about the policy’s impact.",
+    "why_it_matters": "The incident raises questions about party regulation, freedom of expression and the role of pressure groups, all covered in the UK Politics unit on parties and participation.",
     "perspectives": [
-     {
-      "label": "Environmentalists argue",
-      "text": "The scheme is a necessary step toward meeting net‑zero targets."
-     },
-     {
-      "label": "Industry view",
-      "text": "Companies warn it could increase costs and reduce competitiveness."
-     },
      {
       "label": "From the right",
-      "text": "Conservatives question the effectiveness of market‑distorting subsidies."
+      "text": "Conservative critics argue the motion normalises anti‑Jewish sentiment."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressive voices defend the motion as legitimate criticism of Israeli policy."
+     },
+     {
+      "label": "Pressure‑group view",
+      "text": "Human‑rights NGOs see the decision as a test of the EHRC’s enforcement powers."
      }
     ],
     "key_term": {
-     "term": "Carbon capture and storage (CCS)",
-     "definition": "Technology that traps CO₂ emissions from industrial processes and stores them underground."
+     "term": "Political party",
+     "definition": "An organised group seeking to gain political power by contesting elections."
     },
-    "exam_use": "Use as evidence when discussing how ecologism influences contemporary policy debates.",
+    "exam_use": "Reference when evaluating how parties are monitored and regulated in the UK.",
     "sources": [
-     "2a8078b1f2e3"
+     "26f856692a89"
+    ]
+   },
+   {
+    "title": "Petition to lift Reform MS speaking ban loses momentum",
+    "section": "ukpol",
+    "topic": "democracy",
+    "what_happened": "A public petition calling for the removal of a speaking ban on a Reform Party MS saw support decline after controversy over offensive remarks resurfaced. The petition now appears to have stalled.",
+    "why_it_matters": "The episode illustrates citizen participation, the use of petitions, and the limits of free speech within democratic processes, linking to the AQA focus on democracy and participation.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Advocates claim the ban infringes on democratic debate and representation."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Detractors say the ban protects public discourse from hateful language."
+     }
+    ],
+    "key_term": {
+     "term": "Petition",
+     "definition": "A formal request signed by citizens to influence political decision‑making."
+    },
+    "exam_use": "Use as evidence of how grassroots actions can affect parliamentary conduct.",
+    "sources": [
+     "8635a9073c94"
     ]
    }
   ],
   "compare": {
-   "theme": "legislatures",
-   "uk": "Parliament’s wargame on EU sanctions shows MPs actively shaping foreign‑policy decisions through debate and scenario planning.",
-   "us": "House Speaker Mike Johnson’s contemplation of leaving Congress highlights the personal influence a single member can seek within the US legislative system.",
-   "insight": "The contrast illustrates that the UK Parliament operates collectively on policy scenarios, whereas US legislators may emphasise individual ambition and leadership within a more fragmented chamber.",
+   "theme": "courts",
+   "uk": "UK courts enforce devolution settlements and can review government decisions, such as waste‑management disputes, under judicial review.",
+   "us": "US courts interpret constitutional rights, exemplified by the Supreme Court ruling on Ten Commandments displays and the dismissal of the Comey case.",
+   "insight": "The contrast shows UK courts often mediate between central and devolved authorities, while US courts focus on protecting individual constitutional freedoms.",
    "sources": [
-    "26dc99b3cfc3",
-    "3b3141f82c6f"
+    "b114078c85a8",
+    "4e675aa16a5f",
+    "5d4cf79b8cce"
    ]
   },
   "ideas_lens": {
-   "ideology": "ecologism",
-   "text": "The North Sea carbon‑capture proposal embodies ecologism’s core belief that the state must intervene to protect the environment, echoing thinkers like Rachel Carson who argued for systemic change to curb ecological damage.",
+   "ideology": "liberalism",
+   "text": "Liberalism’s emphasis on individual rights underpins the US Supreme Court’s protection of free speech and religion, while the UK’s liberal tradition informs debates over devolution and environmental responsibility.",
    "sources": [
-    "2a8078b1f2e3"
+    "4e675aa16a5f",
+    "b114078c85a8"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which executive power is checked by other institutions in the UK and US, using recent examples.",
-   "section": "ukgov | us",
-   "tip": "Structure your answer by comparing the UK Prime Minister’s foreign‑policy demand with the US President’s project blocked by the courts, linking each to the relevant constitutional checks."
+   "question": "Assess the extent to which courts in the UK and the US act as checks on executive power.",
+   "section": "ideas",
+   "tip": "Compare judicial review in the US Constitution with UK judicial review of devolution and environmental decisions."
   }
  },
  "refs": {
-  "48fc7bf0d334": {
-   "id": "48fc7bf0d334",
-   "title": "Burnham will call out Putin if he joins G20 via video",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-   "source": "bbc",
-   "sourceName": "BBC News",
-   "lean": "centre",
-   "date": "2026-12-14T09:15:49Z"
-  },
-  "26dc99b3cfc3": {
-   "id": "26dc99b3cfc3",
-   "title": "Parliament wargames the end of the EU",
-   "link": "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "source": "politicoeu",
-   "sourceName": "Politico Europe",
-   "lean": "centre",
-   "date": "2026-12-14T05:05:00Z"
-  },
-  "bb0c2c73c23e": {
-   "id": "bb0c2c73c23e",
-   "title": "Judge blocks Trump's golf course redo in latest setback for the president's D.C. revamp",
-   "link": "https://www.pbs.org/newshour/politics/judge-blocks-trumps-golf-course-redo-in-latest-setback-for-the-presidents-d-c-revamp",
+  "4e675aa16a5f": {
+   "id": "4e675aa16a5f",
+   "title": "Supreme Court allows laws in 2 states requiring Ten Commandments in public schools",
+   "link": "https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools",
    "source": "pbs",
    "sourceName": "PBS NewsHour",
    "lean": "centre",
-   "date": "2026-12-13T16:17:16Z"
+   "date": "2026-12-14T16:54:29Z"
   },
-  "b02a3557bbf4": {
-   "id": "b02a3557bbf4",
-   "title": "Republicans win 2 Louisiana runoffs, the last U.S. House contests of the midterms",
-   "link": "https://www.pbs.org/newshour/politics/republicans-win-2-louisiana-runoffs-the-last-u-s-house-contests-of-the-midterms",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
+  "5d4cf79b8cce": {
+   "id": "5d4cf79b8cce",
+   "title": "Judge throws out classified leak case against former FBI boss James Comey",
+   "link": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
+   "source": "bbcus",
+   "sourceName": "BBC News (US)",
    "lean": "centre",
-   "date": "2026-12-13T16:07:58Z"
+   "date": "2026-12-15T02:06:56Z"
   },
-  "2a8078b1f2e3": {
-   "id": "2a8078b1f2e3",
-   "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
-   "link": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
+  "b114078c85a8": {
+   "id": "b114078c85a8",
+   "title": "Why is waste from Prime Minister’s constituency going to Welsh landfill?",
+   "link": "https://nation.cymru/news/why-is-waste-from-prime-ministers-constituency-going-to-welsh-landfill",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-15T08:14:13Z"
+  },
+  "26f856692a89": {
+   "id": "26f856692a89",
+   "title": "Equality watchdog clears Greens over ‘Zionism is racism’ motion",
+   "link": "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy",
    "source": "guardian",
    "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-12-14T07:00:28Z"
+   "date": "2026-12-15T05:00:13Z"
   },
-  "3b3141f82c6f": {
-   "id": "3b3141f82c6f",
-   "title": "Johnson debating if he'd be a 'bigger influence on things' outside of Congress",
-   "link": "https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-14T02:26:54Z"
+  "8635a9073c94": {
+   "id": "8635a9073c94",
+   "title": "Support for petition to lift Reform MS's speaking ban appears to run out of steam",
+   "link": "https://nation.cymru/news/support-for-petition-to-lift-reform-mss-speaking-ban-appears-to-run-out-of-steam",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-14T20:28:07Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
