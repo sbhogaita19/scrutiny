@@ -1,207 +1,179 @@
 {
- "generated_at": "2026-12-16T15:58:17Z",
+ "generated_at": "2026-12-16T23:26:14Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Burnham pushes AI safety and BBC levy amid UK political shifts",
-  "overview": "Prime Minister Andy Burnham is promoting AI‑security talks at the G20 and proposing a household levy for the BBC. In Wales, Labour and Plaid Cymru seal a £200m budget deal, while US courts face high‑profile civil‑rights cases.",
+  "headline": "Burnham proposes BBC levy as US courts hear high‑profile cases",
+  "overview": "Prime Minister Andy Burnham backs a household levy to fund the BBC, while US Supreme Court takes up several constitutional disputes on gun rights and defamation. Both governments face pressure over accountability and public trust.",
   "stories": [
    {
-    "title": "Burnham proposes BBC household levy",
+    "title": "Burnham proposes household levy for BBC funding",
     "section": "ukgov",
     "topic": "pm-cabinet",
-    "what_happened": "Prime Minister Andy Burnham announced a household levy to fund the BBC, arguing a strong broadcaster is needed to counter misinformation. The proposal was made during a press conference on 16 December.",
-    "why_it_matters": "The plan tests the government's control over public broadcasting, linking to A‑level topics on the executive’s powers and media regulation. It also raises questions about fiscal policy and public consent.",
+    "what_happened": "Prime Minister Andy Burnham announced a new household levy to rescue the financially troubled BBC. He argued a strong BBC is essential to combat misinformation.",
+    "why_it_matters": "The proposal tests the balance of executive power and public service funding, a key issue in the A‑level Constitution unit. It also raises questions about fiscal policy and media independence.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "A well‑funded BBC can provide reliable information and protect democracy."
+      "text": "The levy secures independent news and counters fake information, protecting democratic discourse."
      },
      {
       "label": "Critics argue",
-      "text": "A levy may be seen as an unfair tax and could undermine the BBC’s independence."
+      "text": "It imposes a new tax on households and may threaten the BBC’s editorial freedom."
      },
      {
       "label": "From the right",
-      "text": "The levy could be viewed as government over‑reach into the private lives of citizens."
+      "text": "A levy expands state involvement in the media, contrary to free‑market principles."
      }
     ],
     "key_term": {
-     "term": "levy",
-     "definition": "A compulsory charge imposed by the state to raise revenue for a specific purpose."
+     "term": "public service broadcasting",
+     "definition": "Media funded by the public to provide impartial news and cultural content."
     },
-    "exam_use": "Use as evidence in an essay on executive authority versus media independence.",
+    "exam_use": "Use as evidence when discussing executive authority versus parliamentary control over public spending.",
     "sources": [
      "e08dac9e5f40"
     ]
    },
    {
-    "title": "Burnham warns of AI‑led cyber attacks",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Burnham said AI‑driven cyber attacks could target bank accounts and will use the UK’s G20 presidency to seek a global AI‑safety agreement. The statement was delivered at a security summit on 16 December.",
-    "why_it_matters": "Highlights the executive’s role in international cooperation and national security, a key A‑level theme on the powers of the Prime Minister and Cabinet. It also touches on emerging technology policy.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "International rules are essential to prevent dangerous AI misuse."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Global agreements may limit national flexibility and innovation."
-     },
-     {
-      "label": "From the left",
-      "text": "AI risks disproportionately affect vulnerable groups, so regulation is urgent."
-     }
-    ],
-    "key_term": {
-     "term": "cybersecurity",
-     "definition": "Measures taken to protect computer systems and data from digital attacks."
-    },
-    "exam_use": "Cite when discussing the executive’s capacity to shape foreign policy and security legislation.",
-    "sources": [
-     "2b615a1e8ede"
-    ]
-   },
-   {
-    "title": "Plaid Cymru and Labour seal £200m Welsh budget deal",
+    "title": "Former Labour MP convicted of sexual assault",
     "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "Welsh Labour and Plaid Cymru agreed on a £200 million package to pass the Welsh budget through the Senedd. The deal was announced on 16 December.",
-    "why_it_matters": "Illustrates coalition‑building and party negotiation in a devolved legislature, linking to the AQA topics on parties and devolution. It shows how policy can be achieved without a majority.",
+    "topic": "parliament",
+    "what_happened": "Former Labour MP Conor McGinn was found guilty of sexually assaulting a parliamentary staff member. The offence occurred at a London club in 2022.",
+    "why_it_matters": "The case highlights standards of conduct for elected officials, linking to the A‑level topic of parliamentary accountability and ethics.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The deal delivers funds to local services and shows effective cross‑party cooperation."
+      "text": "Strict sanctions preserve public trust in Parliament."
      },
      {
       "label": "Critics argue",
-      "text": "It may reward smaller parties with disproportionate influence over spending."
+      "text": "The incident shows systemic failures in safeguarding staff."
      },
      {
       "label": "From the left",
-      "text": "The agreement advances progressive social spending in Wales."
+      "text": "Calls for stronger internal party disciplinary mechanisms."
      }
     ],
     "key_term": {
-     "term": "devolution",
-     "definition": "The transfer of powers from central government to regional or local bodies."
+     "term": "parliamentary standards",
+     "definition": "Rules governing the behaviour of MPs and staff."
     },
-    "exam_use": "Use as evidence when analysing how party politics operates in devolved institutions.",
+    "exam_use": "Cite when evaluating how Parliament maintains legitimacy through internal regulation.",
     "sources": [
-     "2a5a50738eb5"
+     "98a75ca73b0f"
     ]
    },
    {
-    "title": "US Supreme Court rejects transgender athlete emergency request",
+    "title": "US Supreme Court to review E Jean Carroll judgement",
     "section": "us",
     "topic": "us-courts",
-    "what_happened": "The US Supreme Court denied a high‑school wrestler’s request to avoid competing against transgender girls, upholding Washington state’s policy. The decision was issued on 15 December.",
-    "why_it_matters": "Shows the Court’s role in interpreting civil‑rights law, relevant to the A‑level focus on the judiciary and individual rights. It also reflects ongoing cultural debates.",
+    "what_happened": "The US Supreme Court agreed to review the 2024 judgement ordering former President Donald Trump to pay $83 million to writer E Jean Carroll for defamation. The case concerns the limits of presidential immunity.",
+    "why_it_matters": "The review raises constitutional questions about the separation of powers, a core focus of the US Constitution unit.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The ruling protects transgender athletes’ rights to compete."
+      "text": "Holding leaders accountable upholds the rule of law."
      },
      {
       "label": "Critics argue",
-      "text": "It disregards the safety and fairness concerns of cisgender athletes."
+      "text": "The case may politicise the judiciary and undermine executive authority."
+     },
+     {
+      "label": "From the left",
+      "text": "Emphasises victims’ rights and gender equality."
+     }
+    ],
+    "key_term": {
+     "term": "presidential immunity",
+     "definition": "Legal protection shielding a president from certain lawsuits while in office."
+    },
+    "exam_use": "Use to illustrate judicial checks on executive power in a constitutional essay.",
+    "sources": [
+     "f1f82a8a2f79"
+    ]
+   },
+   {
+    "title": "Supreme Court rejects challenge to Alabama GOP map",
+    "section": "us",
+    "topic": "us-parties",
+    "what_happened": "The US Supreme Court overturned a lower‑court ruling that had found Alabama’s congressional map violated voting rights. The decision restores the Republican‑drawn map.",
+    "why_it_matters": "The case touches on the role of courts in electoral fairness, relevant to the A‑level topic of parties and elections.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "The decision respects state authority over districting."
+     },
+     {
+      "label": "Critics argue",
+      "text": "It undermines efforts to prevent partisan gerrymandering."
      },
      {
       "label": "From the right",
-      "text": "The decision exemplifies judicial overreach into state policy."
-     }
-    ],
-    "key_term": {
-     "term": "civil rights",
-     "definition": "Legal protections guaranteeing equal treatment and freedom from discrimination."
-    },
-    "exam_use": "Reference in an essay on the judiciary’s impact on civil‑rights issues in the US.",
-    "sources": [
-     "3b7bf872d88b"
-    ]
-   },
-   {
-    "title": "Supreme Court tosses Alabama GOP map ruling",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The US Supreme Court overturned a lower‑court decision that had blocked Alabama’s Republican‑drawn congressional map. The ruling came on 16 December.",
-    "why_it_matters": "Highlights judicial review of electoral boundaries, tying into A‑level themes on courts and elections. It also raises questions about partisan gerrymandering.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The decision respects state authority over district design."
-     },
-     {
-      "label": "Critics argue",
-      "text": "It may entrench partisan advantage and dilute voter equality."
-     },
-     {
-      "label": "From the left",
-      "text": "The ruling undermines efforts to ensure fair representation."
+      "text": "Affirms the principle of limited judicial intervention in politics."
      }
     ],
     "key_term": {
      "term": "gerrymandering",
-     "definition": "Manipulating electoral district boundaries to favour a particular party."
+     "definition": "Manipulating electoral boundaries to favour a particular party."
     },
-    "exam_use": "Use when discussing the courts’ role in safeguarding electoral fairness.",
+    "exam_use": "Reference when discussing judicial involvement in electoral disputes.",
     "sources": [
      "bc3767d9375b"
     ]
    },
    {
-    "title": "Speaker Mike Johnson’s farewell speech",
-    "section": "us",
-    "topic": "congress",
-    "what_happened": "House Speaker Mike Johnson delivered his final floor speech, reflecting on three years in office. The address was given on 16 December.",
-    "why_it_matters": "Provides insight into legislative leadership and the functioning of the US Congress, a core A‑level topic. It also signals potential shifts in House dynamics.",
+    "title": "Plaid Cymru secures £200m deal with Labour for Welsh budget",
+    "section": "ukpol",
+    "topic": "devolution",
+    "what_happened": "Plaid Cymru reached a £200 million agreement with Welsh Labour to pass the Welsh budget through the Senedd. Labour said the deal will put money in people’s pockets.",
+    "why_it_matters": "The pact illustrates coalition‑building at a devolved level, linking to the A‑level study of devolution and inter‑governmental relations.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Johnson’s tenure brought stability to a turbulent House."
+      "text": "The deal ensures stable funding for public services in Wales."
      },
      {
       "label": "Critics argue",
-      "text": "His leadership was marked by partisan gridlock."
+      "text": "It may compromise Plaid Cymru’s policy independence."
      },
      {
-      "label": "From the right",
-      "text": "His departure may open space for more conservative leadership."
+      "label": "From the left",
+      "text": "Shows progressive parties cooperating for social investment."
      }
     ],
     "key_term": {
-     "term": "Speaker of the House",
-     "definition": "The presiding officer of the US House of Representatives, responsible for managing debate and legislative agenda."
+     "term": "devolution",
+     "definition": "Transfer of powers from central government to regional bodies."
     },
-    "exam_use": "Cite when analysing the powers and influence of legislative leaders in the US system.",
+    "exam_use": "Use as a case study of how devolved administrations negotiate fiscal arrangements.",
     "sources": [
-     "6d0b6720692b"
+     "2a5a50738eb5"
     ]
    }
   ],
   "compare": {
    "theme": "courts",
-   "uk": "UK courts interpret statutes and can strike down secondary legislation, but Parliament remains sovereign, limiting judicial power.",
-   "us": "US Supreme Court can overturn state laws and congressional maps, showing a stronger check on legislative actions.",
-   "insight": "The contrast shows differing balances of power: the UK favours parliamentary supremacy, while the US emphasises judicial review.",
+   "uk": "UK courts rarely overturn parliamentary decisions, focusing on judicial review of executive actions, as seen in the BBC levy debate.",
+   "us": "US Supreme Court actively decides on high‑profile constitutional issues, such as presidential immunity and electoral maps.",
+   "insight": "The contrast shows a more restrained UK judiciary versus a US court system that shapes major policy outcomes.",
    "sources": [
-    "b3b8a35c7c6e",
+    "e08dac9e5f40",
+    "f1f82a8a2f79",
     "bc3767d9375b"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "Burnham’s AI‑safety push reflects liberalism’s emphasis on protecting individual rights from technological threats, echoing John Stuart Mill’s harm principle. The US court decisions on transgender athletes also invoke liberal ideas of personal liberty and equality.",
+   "text": "Burnham’s levy proposal reflects liberal ideas about protecting free speech through an independent public broadcaster, echoing John Stuart Mill’s argument for a marketplace of ideas. The US defamation case also engages liberal concerns for individual rights versus state power.",
    "sources": [
-    "2b615a1e8ede",
-    "3b7bf872d88b"
+    "e08dac9e5f40",
+    "f1f82a8a2f79"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which courts can limit executive or legislative actions in the UK and the US.",
+   "question": "Assess the extent to which courts can limit executive power in the UK and the US, using recent cases as evidence.",
    "section": "us",
-   "tip": "Compare the UK’s principle of parliamentary sovereignty with US judicial review, using recent court cases as examples."
+   "tip": "Compare the UK’s limited judicial review with the US Supreme Court’s active role in constitutional disputes."
   }
  },
  "refs": {
@@ -214,32 +186,23 @@
    "lean": "centre",
    "date": "2026-12-16T11:02:45Z"
   },
-  "2b615a1e8ede": {
-   "id": "2b615a1e8ede",
-   "title": "Burnham warns AI-led cyber attacks could target bank accounts",
-   "link": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
-   "source": "bbc",
-   "sourceName": "BBC News",
-   "lean": "centre",
-   "date": "2026-12-16T10:58:13Z"
+  "98a75ca73b0f": {
+   "id": "98a75ca73b0f",
+   "title": "Former Labour MP found guilty of sexually assaulting parliament staff member",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-16T19:24:07Z"
   },
-  "2a5a50738eb5": {
-   "id": "2a5a50738eb5",
-   "title": "Plaid Cymru agrees £200m deal with Labour to get Welsh budget through Senedd",
-   "link": "https://www.bbc.co.uk/news/articles/cwdr184zpe7no?at_medium=RSS&at_campaign=rss",
-   "source": "bbcwales",
-   "sourceName": "BBC Wales",
+  "f1f82a8a2f79": {
+   "id": "f1f82a8a2f79",
+   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "source": "bbcus",
+   "sourceName": "BBC News (US)",
    "lean": "centre",
-   "date": "2026-12-16T15:43:35Z"
-  },
-  "3b7bf872d88b": {
-   "id": "3b7bf872d88b",
-   "title": "Supreme Court refuses Washington wrestler's emergency request over state's transgender athletes policy",
-   "link": "https://thehill.com/regulation/court-battles/6283588-washington-transgender-athlete-ruling/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-15T23:57:12Z"
+   "date": "2026-12-16T21:50:42Z"
   },
   "bc3767d9375b": {
    "id": "bc3767d9375b",
@@ -250,23 +213,14 @@
    "lean": "centre",
    "date": "2026-12-16T15:39:01Z"
   },
-  "6d0b6720692b": {
-   "id": "6d0b6720692b",
-   "title": "Speaker Mike Johnson delivers farewell speech",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-12-16T09:04:12Z"
-  },
-  "b3b8a35c7c6e": {
-   "id": "b3b8a35c7c6e",
-   "title": "Attendance of the Prime Minister at Prime Minister’s Questions since 1979",
-   "link": "https://commonslibrary.parliament.uk/research-briefings/sn04401/",
-   "source": "commonslib",
-   "sourceName": "House of Commons Library",
-   "lean": "non-partisan",
-   "date": "2026-12-16T13:31:41Z"
+  "2a5a50738eb5": {
+   "id": "2a5a50738eb5",
+   "title": "Plaid Cymru agrees £200m deal with Labour to get Welsh budget through Senedd",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr184zpe7no?at_medium=RSS&at_campaign=rss",
+   "source": "bbcwales",
+   "sourceName": "BBC Wales",
+   "lean": "centre",
+   "date": "2026-12-16T15:43:35Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
