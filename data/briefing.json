@@ -1,225 +1,272 @@
 {
- "generated_at": "2026-12-16T04:18:54Z",
+ "generated_at": "2026-12-16T15:58:17Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Supreme Court, data centres and Green Party under scrutiny",
-  "overview": "Today's headlines show courts avoiding a religious dispute in the US, Wales rejecting a data‑centre pause, and the UK watchdog taking no action against a Green Party policy. Each story highlights how institutions balance law, policy and political pressure.",
+  "headline": "Burnham pushes AI safety and BBC levy amid UK political shifts",
+  "overview": "Prime Minister Andy Burnham is promoting AI‑security talks at the G20 and proposing a household levy for the BBC. In Wales, Labour and Plaid Cymru seal a £200m budget deal, while US courts face high‑profile civil‑rights cases.",
   "stories": [
    {
-    "title": "Supreme Court declines Ten Commandments case",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The US Supreme Court said it will not hear a case challenging a public school’s display of the Ten Commandments. The court will issue one or more opinions on 8 January.",
-    "why_it_matters": "The decision illustrates judicial restraint and the Court’s role in interpreting the Constitution’s Establishment Clause, a key A‑level topic. It also shows how the judiciary can shape public policy without legislating.",
+    "title": "Burnham proposes BBC household levy",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Prime Minister Andy Burnham announced a household levy to fund the BBC, arguing a strong broadcaster is needed to counter misinformation. The proposal was made during a press conference on 16 December.",
+    "why_it_matters": "The plan tests the government's control over public broadcasting, linking to A‑level topics on the executive’s powers and media regulation. It also raises questions about fiscal policy and public consent.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Advocates of judicial restraint say the Court is correctly avoiding a politically charged case that should be decided by elected bodies."
+      "text": "A well‑funded BBC can provide reliable information and protect democracy."
      },
      {
       "label": "Critics argue",
-      "text": "Civil‑rights groups contend the Court is shirking its duty to protect religious minorities from state endorsement."
+      "text": "A levy may be seen as an unfair tax and could undermine the BBC’s independence."
      },
      {
       "label": "From the right",
-      "text": "Conservatives view the refusal as a missed opportunity to reaffirm historic religious heritage in schools."
+      "text": "The levy could be viewed as government over‑reach into the private lives of citizens."
      }
     ],
     "key_term": {
-     "term": "judicial restraint",
-     "definition": "A principle that courts should limit their own power and defer to the decisions of elected branches."
+     "term": "levy",
+     "definition": "A compulsory charge imposed by the state to raise revenue for a specific purpose."
     },
-    "exam_use": "Use as evidence in an essay on the separation of powers, showing how the US judiciary can influence constitutional interpretation.",
+    "exam_use": "Use as evidence in an essay on executive authority versus media independence.",
     "sources": [
-     "b6293668a3c0"
+     "e08dac9e5f40"
     ]
    },
    {
-    "title": "Wales rejects data‑centre pause",
+    "title": "Burnham warns of AI‑led cyber attacks",
     "section": "ukgov",
     "topic": "pm-cabinet",
-    "what_happened": "Welsh Minister Adam Price said halting new data‑centre projects would risk losing investment. He therefore ruled out a pause on such developments.",
-    "why_it_matters": "The statement highlights executive decision‑making on economic growth versus environmental targets, linking to the A‑level study of the UK executive and devolution.",
+    "what_happened": "Burnham said AI‑driven cyber attacks could target bank accounts and will use the UK’s G20 presidency to seek a global AI‑safety agreement. The statement was delivered at a security summit on 16 December.",
+    "why_it_matters": "Highlights the executive’s role in international cooperation and national security, a key A‑level theme on the powers of the Prime Minister and Cabinet. It also touches on emerging technology policy.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Business groups claim the decision protects jobs and attracts high‑tech investment to Wales."
+      "text": "International rules are essential to prevent dangerous AI misuse."
      },
      {
       "label": "Critics argue",
-      "text": "Environmental NGOs warn the move undermines Wales’s net‑zero ambitions and climate commitments."
+      "text": "Global agreements may limit national flexibility and innovation."
      },
      {
       "label": "From the left",
-      "text": "Labour politicians argue the policy should be balanced with stronger green regulations."
+      "text": "AI risks disproportionately affect vulnerable groups, so regulation is urgent."
+     }
+    ],
+    "key_term": {
+     "term": "cybersecurity",
+     "definition": "Measures taken to protect computer systems and data from digital attacks."
+    },
+    "exam_use": "Cite when discussing the executive’s capacity to shape foreign policy and security legislation.",
+    "sources": [
+     "2b615a1e8ede"
+    ]
+   },
+   {
+    "title": "Plaid Cymru and Labour seal £200m Welsh budget deal",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "Welsh Labour and Plaid Cymru agreed on a £200 million package to pass the Welsh budget through the Senedd. The deal was announced on 16 December.",
+    "why_it_matters": "Illustrates coalition‑building and party negotiation in a devolved legislature, linking to the AQA topics on parties and devolution. It shows how policy can be achieved without a majority.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "The deal delivers funds to local services and shows effective cross‑party cooperation."
+     },
+     {
+      "label": "Critics argue",
+      "text": "It may reward smaller parties with disproportionate influence over spending."
+     },
+     {
+      "label": "From the left",
+      "text": "The agreement advances progressive social spending in Wales."
      }
     ],
     "key_term": {
      "term": "devolution",
-     "definition": "The transfer of powers from the central UK government to regional administrations such as the Welsh Government."
+     "definition": "The transfer of powers from central government to regional or local bodies."
     },
-    "exam_use": "Cite in an essay on the powers of the UK executive and how devolved governments shape policy.",
+    "exam_use": "Use as evidence when analysing how party politics operates in devolved institutions.",
     "sources": [
-     "40e1d0bdb772"
+     "2a5a50738eb5"
     ]
    },
    {
-    "title": "Equalities watchdog takes no action on Green Party policy",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "Britain’s equalities watchdog decided not to investigate the Green Party’s policy that describes Zionism as racism. The decision was reported by Nation.Cymru.",
-    "why_it_matters": "The case illustrates how pressure groups and parties interact with regulatory bodies, a key theme in the A‑level study of political parties and interest groups.",
+    "title": "US Supreme Court rejects transgender athlete emergency request",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "The US Supreme Court denied a high‑school wrestler’s request to avoid competing against transgender girls, upholding Washington state’s policy. The decision was issued on 15 December.",
+    "why_it_matters": "Shows the Court’s role in interpreting civil‑rights law, relevant to the A‑level focus on the judiciary and individual rights. It also reflects ongoing cultural debates.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The Green Party says the decision upholds free speech and legitimate criticism of political ideologies."
+      "text": "The ruling protects transgender athletes’ rights to compete."
      },
      {
       "label": "Critics argue",
-      "text": "Jewish advocacy groups claim the policy is discriminatory and should be challenged under equality law."
+      "text": "It disregards the safety and fairness concerns of cisgender athletes."
      },
      {
       "label": "From the right",
-      "text": "Conservative commentators view the watchdog’s inaction as a failure to protect minority rights."
+      "text": "The decision exemplifies judicial overreach into state policy."
      }
     ],
     "key_term": {
-     "term": "pressure group",
-     "definition": "An organised group that seeks to influence public policy without seeking electoral office."
+     "term": "civil rights",
+     "definition": "Legal protections guaranteeing equal treatment and freedom from discrimination."
     },
-    "exam_use": "Use as evidence when discussing the influence of minor parties and pressure groups on UK politics.",
+    "exam_use": "Reference in an essay on the judiciary’s impact on civil‑rights issues in the US.",
     "sources": [
-     "31ffb9117191"
+     "3b7bf872d88b"
     ]
    },
    {
-    "title": "US poll: 6‑in‑10 want Congress to probe Iran war decision",
+    "title": "Supreme Court tosses Alabama GOP map ruling",
     "section": "us",
-    "topic": "us-elections",
-    "what_happened": "A December poll found that more than 60 % of Americans want Congress to investigate the decision to launch a war in Iran. The poll was reported by The Hill.",
-    "why_it_matters": "The result shows public demand for legislative oversight of executive military action, linking to the A‑level focus on the US Congress and checks on the President.",
+    "topic": "us-courts",
+    "what_happened": "The US Supreme Court overturned a lower‑court decision that had blocked Alabama’s Republican‑drawn congressional map. The ruling came on 16 December.",
+    "why_it_matters": "Highlights judicial review of electoral boundaries, tying into A‑level themes on courts and elections. It also raises questions about partisan gerrymandering.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Progressive voters see the poll as evidence that Congress must hold the President accountable for foreign policy."
+      "text": "The decision respects state authority over district design."
      },
      {
       "label": "Critics argue",
-      "text": "Conservative respondents argue that such investigations could undermine swift executive action in national security."
-     },
-     {
-      "label": "From the centre",
-      "text": "Moderates suggest a balanced inquiry could improve transparency without hampering defence."
-     }
-    ],
-    "key_term": {
-     "term": "legislative oversight",
-     "definition": "The power of a legislature to monitor, review and influence the actions of the executive."
-    },
-    "exam_use": "Reference in an essay on the separation of powers in the US system.",
-    "sources": [
-     "cab0f50ddc6a"
-    ]
-   },
-   {
-    "title": "Net‑zero plan shows scale of challenge for Wales",
-    "section": "ideas",
-    "topic": "ecologism",
-    "what_happened": "Wales’s first minister said the nation cannot meet net‑zero emissions without urgent, coordinated action and additional funding. The statement was made on 15 December.",
-    "why_it_matters": "The comment connects ecological ideology with practical policy, illustrating how environmental ideas shape government agendas—a key A‑level idea.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Ecologists praise the candid acknowledgement of the difficulty of decarbonisation."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Business leaders warn that the funding demands could deter investment."
+      "text": "It may entrench partisan advantage and dilute voter equality."
      },
      {
       "label": "From the left",
-      "text": "Labour activists call for even more ambitious climate legislation."
+      "text": "The ruling undermines efforts to ensure fair representation."
      }
     ],
     "key_term": {
-     "term": "ecologism",
-     "definition": "A political ideology that prioritises environmental protection and sustainable development."
+     "term": "gerrymandering",
+     "definition": "Manipulating electoral district boundaries to favour a particular party."
     },
-    "exam_use": "Use as a contemporary example when discussing the influence of political ideas on policy making.",
+    "exam_use": "Use when discussing the courts’ role in safeguarding electoral fairness.",
     "sources": [
-     "0f3cd1985f9a"
+     "bc3767d9375b"
+    ]
+   },
+   {
+    "title": "Speaker Mike Johnson’s farewell speech",
+    "section": "us",
+    "topic": "congress",
+    "what_happened": "House Speaker Mike Johnson delivered his final floor speech, reflecting on three years in office. The address was given on 16 December.",
+    "why_it_matters": "Provides insight into legislative leadership and the functioning of the US Congress, a core A‑level topic. It also signals potential shifts in House dynamics.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Johnson’s tenure brought stability to a turbulent House."
+     },
+     {
+      "label": "Critics argue",
+      "text": "His leadership was marked by partisan gridlock."
+     },
+     {
+      "label": "From the right",
+      "text": "His departure may open space for more conservative leadership."
+     }
+    ],
+    "key_term": {
+     "term": "Speaker of the House",
+     "definition": "The presiding officer of the US House of Representatives, responsible for managing debate and legislative agenda."
+    },
+    "exam_use": "Cite when analysing the powers and influence of legislative leaders in the US system.",
+    "sources": [
+     "6d0b6720692b"
     ]
    }
   ],
   "compare": {
-   "theme": "executives",
-   "uk": "The Welsh minister’s decision on data‑centres shows a devolved executive balancing investment and climate goals.",
-   "us": "The US Supreme Court’s refusal to hear the Ten Commandments case demonstrates a federal judiciary limiting executive influence over religious policy.",
-   "insight": "Both illustrate how different branches can check or shape policy, highlighting the varied mechanisms of executive power in the UK and US.",
+   "theme": "courts",
+   "uk": "UK courts interpret statutes and can strike down secondary legislation, but Parliament remains sovereign, limiting judicial power.",
+   "us": "US Supreme Court can overturn state laws and congressional maps, showing a stronger check on legislative actions.",
+   "insight": "The contrast shows differing balances of power: the UK favours parliamentary supremacy, while the US emphasises judicial review.",
    "sources": [
-    "40e1d0bdb772",
-    "b6293668a3c0"
+    "b3b8a35c7c6e",
+    "bc3767d9375b"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The data‑centre decision reflects liberalism’s emphasis on economic freedom and limited government interference, while the Supreme Court’s restraint aligns with liberal ideas of protecting individual rights from state overreach.",
+   "text": "Burnham’s AI‑safety push reflects liberalism’s emphasis on protecting individual rights from technological threats, echoing John Stuart Mill’s harm principle. The US court decisions on transgender athletes also invoke liberal ideas of personal liberty and equality.",
    "sources": [
-    "40e1d0bdb772",
-    "b6293668a3c0"
+    "2b615a1e8ede",
+    "3b7bf872d88b"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which institutional checks and balances limit executive decision‑making in the UK and the US.",
-   "section": "ukgov | us",
-   "tip": "Compare the role of the Welsh minister and the US Supreme Court, using specific recent examples to illustrate how each system constrains executive power."
+   "question": "Assess the extent to which courts can limit executive or legislative actions in the UK and the US.",
+   "section": "us",
+   "tip": "Compare the UK’s principle of parliamentary sovereignty with US judicial review, using recent court cases as examples."
   }
  },
  "refs": {
-  "b6293668a3c0": {
-   "id": "b6293668a3c0",
-   "title": "Supreme Court won’t enter Ten Commandments battle",
-   "link": "https://www.scotusblog.com/2026/12/supreme-court-wont-enter-ten-commandments-battle/",
-   "source": "scotusblog",
-   "sourceName": "SCOTUSblog",
-   "lean": "non-partisan",
-   "date": "2026-12-15T14:00:00Z"
+  "e08dac9e5f40": {
+   "id": "e08dac9e5f40",
+   "title": "Burnham opts for household levy to rescue troubled BBC",
+   "link": "https://www.politico.eu/article/andy-burnham-household-levy-rescue-bbc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "source": "politicoeu",
+   "sourceName": "Politico Europe",
+   "lean": "centre",
+   "date": "2026-12-16T11:02:45Z"
   },
-  "40e1d0bdb772": {
-   "id": "40e1d0bdb772",
-   "title": "No pause on data centres in Wales, says minister Adam Price",
-   "link": "https://www.bbc.co.uk/news/articles/c65y1ngy2xgeo?at_medium=RSS&at_campaign=rss",
+  "2b615a1e8ede": {
+   "id": "2b615a1e8ede",
+   "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+   "link": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
+   "lean": "centre",
+   "date": "2026-12-16T10:58:13Z"
+  },
+  "2a5a50738eb5": {
+   "id": "2a5a50738eb5",
+   "title": "Plaid Cymru agrees £200m deal with Labour to get Welsh budget through Senedd",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr184zpe7no?at_medium=RSS&at_campaign=rss",
    "source": "bbcwales",
    "sourceName": "BBC Wales",
    "lean": "centre",
-   "date": "2026-12-15T18:25:09Z"
+   "date": "2026-12-16T15:43:35Z"
   },
-  "31ffb9117191": {
-   "id": "31ffb9117191",
-   "title": "Equalities watchdog to take no action over Greens’ ‘Zionism is racism’ policy",
-   "link": "https://nation.cymru/news/equalities-watchdog-to-take-no-action-over-greens-zionism-is-racism-policy",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-15T14:07:04Z"
-  },
-  "cab0f50ddc6a": {
-   "id": "cab0f50ddc6a",
-   "title": "6-in-10 want Congress to investigate decision to launch Iran war: Poll",
-   "link": "https://thehill.com/newsletters/defense-national-security/6283690-poll-iran-war-investigation-60-percent/",
+  "3b7bf872d88b": {
+   "id": "3b7bf872d88b",
+   "title": "Supreme Court refuses Washington wrestler's emergency request over state's transgender athletes policy",
+   "link": "https://thehill.com/regulation/court-battles/6283588-washington-transgender-athlete-ruling/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-16T00:49:26Z"
+   "date": "2026-12-15T23:57:12Z"
   },
-  "0f3cd1985f9a": {
-   "id": "0f3cd1985f9a",
-   "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-   "link": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
-   "source": "bbcwales",
-   "sourceName": "BBC Wales",
+  "bc3767d9375b": {
+   "id": "bc3767d9375b",
+   "title": "Supreme Court tosses ruling against Alabama GOP House map",
+   "link": "https://thehill.com/regulation/court-battles/6284599-scotus-vacates-alabama-maps/",
+   "source": "thehill",
+   "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-15T14:10:23Z"
+   "date": "2026-12-16T15:39:01Z"
+  },
+  "6d0b6720692b": {
+   "id": "6d0b6720692b",
+   "title": "Speaker Mike Johnson delivers farewell speech",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
+   "source": "npr",
+   "sourceName": "NPR",
+   "lean": "centre-left",
+   "date": "2026-12-16T09:04:12Z"
+  },
+  "b3b8a35c7c6e": {
+   "id": "b3b8a35c7c6e",
+   "title": "Attendance of the Prime Minister at Prime Minister’s Questions since 1979",
+   "link": "https://commonslibrary.parliament.uk/research-briefings/sn04401/",
+   "source": "commonslib",
+   "sourceName": "House of Commons Library",
+   "lean": "non-partisan",
+   "date": "2026-12-16T13:31:41Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
