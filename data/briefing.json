@@ -1,190 +1,266 @@
 {
- "generated_at": "2026-12-16T23:26:14Z",
+ "generated_at": "2026-12-17T11:40:48Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Burnham proposes BBC levy as US courts hear high‑profile cases",
-  "overview": "Prime Minister Andy Burnham backs a household levy to fund the BBC, while US Supreme Court takes up several constitutional disputes on gun rights and defamation. Both governments face pressure over accountability and public trust.",
+  "headline": "Burnham unveils 10‑year plan as US courts face high‑profile cases",
+  "overview": "Prime Minister Andy Burnham launches a decade‑long policy blueprint while US Supreme Court hears challenges on Trump and gun‑rights. Devolution and party dynamics also feature in Wales and Congress.",
   "stories": [
    {
-    "title": "Burnham proposes household levy for BBC funding",
+    "title": "Burnham's 10‑year plan outlined",
     "section": "ukgov",
     "topic": "pm-cabinet",
-    "what_happened": "Prime Minister Andy Burnham announced a new household levy to rescue the financially troubled BBC. He argued a strong BBC is essential to combat misinformation.",
-    "why_it_matters": "The proposal tests the balance of executive power and public service funding, a key issue in the A‑level Constitution unit. It also raises questions about fiscal policy and media independence.",
+    "what_happened": "Prime Minister Andy Burnham presented a 40,000‑word document setting out policies for the next decade, including free bus travel for 16‑17‑year‑olds and council‑housing investment. He said the plan will give Britain \"clear direction\" and will be promoted at the G20 presidency.",
+    "why_it_matters": "The plan illustrates executive agenda‑setting and the use of a prime ministerial blueprint to shape policy, a key element of the A‑level UK Government specification. It also raises questions about how the cabinet will implement these proposals.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The levy secures independent news and counters fake information, protecting democratic discourse."
+      "text": "Backers say the plan offers concrete solutions to youth transport and housing shortages, showing strong leadership."
      },
      {
       "label": "Critics argue",
-      "text": "It imposes a new tax on households and may threaten the BBC’s editorial freedom."
-     },
-     {
-      "label": "From the right",
-      "text": "A levy expands state involvement in the media, contrary to free‑market principles."
-     }
-    ],
-    "key_term": {
-     "term": "public service broadcasting",
-     "definition": "Media funded by the public to provide impartial news and cultural content."
-    },
-    "exam_use": "Use as evidence when discussing executive authority versus parliamentary control over public spending.",
-    "sources": [
-     "e08dac9e5f40"
-    ]
-   },
-   {
-    "title": "Former Labour MP convicted of sexual assault",
-    "section": "ukpol",
-    "topic": "parliament",
-    "what_happened": "Former Labour MP Conor McGinn was found guilty of sexually assaulting a parliamentary staff member. The offence occurred at a London club in 2022.",
-    "why_it_matters": "The case highlights standards of conduct for elected officials, linking to the A‑level topic of parliamentary accountability and ethics.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Strict sanctions preserve public trust in Parliament."
-     },
-     {
-      "label": "Critics argue",
-      "text": "The incident shows systemic failures in safeguarding staff."
+      "text": "Opponents warn it centralises power in the executive and may bypass parliamentary scrutiny."
      },
      {
       "label": "From the left",
-      "text": "Calls for stronger internal party disciplinary mechanisms."
+      "text": "Labour MPs worry about accountability for devolved powers under the plan."
      }
     ],
     "key_term": {
-     "term": "parliamentary standards",
-     "definition": "Rules governing the behaviour of MPs and staff."
+     "term": "Prime Ministerial agenda‑setting",
+     "definition": "The process by which the PM defines the government's policy priorities."
     },
-    "exam_use": "Cite when evaluating how Parliament maintains legitimacy through internal regulation.",
+    "exam_use": "Use as evidence of executive influence when answering questions on the role of the PM and Cabinet.",
+    "sources": [
+     "ff9b599f1e3a",
+     "ff0754af6de6"
+    ]
+   },
+   {
+    "title": "Wales excluded from Burnham's licence‑fee proposal",
+    "section": "ukgov",
+    "topic": "devolution",
+    "what_happened": "Welsh leader Rhun ap Iorwerth said Wales had not been consulted on Burnham's 10‑year plan or the proposed BBC licence‑fee changes. He questioned whether the proposals apply only to England.",
+    "why_it_matters": "The incident highlights tensions between the UK government and devolved administrations, a core topic in the AQA Constitution and Devolution sections.",
+    "perspectives": [
+     {
+      "label": "Welsh government view",
+      "text": "Claims the plan infringes on Welsh autonomy and stresses the need for consultation."
+     },
+     {
+      "label": "UK government view",
+      "text": "Argues the measures are UK‑wide but acknowledges the need for better communication with devolved bodies."
+     },
+     {
+      "label": "From the right",
+      "text": "Suggests uniform policies are necessary for national cohesion."
+     }
+    ],
+    "key_term": {
+     "term": "Devolution",
+     "definition": "The statutory transfer of powers from the central UK government to Scotland, Wales and Northern Ireland."
+    },
+    "exam_use": "Cite when discussing the balance of power between Westminster and devolved institutions.",
+    "sources": [
+     "c582ad617b55",
+     "b3df0a317166"
+    ]
+   },
+   {
+    "title": "US Supreme Court hears Trump defamation appeal",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "The US Supreme Court agreed to hear former President Donald Trump's appeal against the multi‑million‑dollar defamation verdict awarded to writer E. Jean Carroll. The case concerns whether a sitting president can be sued for personal conduct.",
+    "why_it_matters": "The case tests the limits of presidential immunity and the role of the US judiciary in checking executive power, linking to the A‑level US Constitution and Courts topics.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Trump supporters claim the appeal protects presidential dignity and prevents politically motivated lawsuits."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Critics say the appeal seeks to shield a president from accountability for personal actions."
+     },
+     {
+      "label": "From the left",
+      "text": "Emphasises the importance of holding leaders to the same legal standards as citizens."
+     }
+    ],
+    "key_term": {
+     "term": "Presidential immunity",
+     "definition": "Legal doctrine that limits the ability to sue a sitting president for actions taken in office."
+    },
+    "exam_use": "Use as a contemporary example when evaluating judicial review of executive actions.",
+    "sources": [
+     "e395c1bc78c7"
+    ]
+   },
+   {
+    "title": "Supreme Court to rule on large‑capacity magazine bans",
+    "section": "us",
+    "topic": "us-constitution",
+    "what_happened": "The US Supreme Court scheduled arguments on the constitutionality of bans on large‑capacity ammunition magazines, a major Second Amendment case. The decision will follow recent oral arguments on a major gun‑rights case.",
+    "why_it_matters": "The case illustrates constitutional interpretation of the right to bear arms, a key area of the US Constitution syllabus.",
+    "perspectives": [
+     {
+      "label": "Gun‑rights advocates argue",
+      "text": "They contend bans infringe on the fundamental right to self‑defence."
+     },
+     {
+      "label": "Gun‑control supporters argue",
+      "text": "They argue restrictions are necessary for public safety."
+     },
+     {
+      "label": "From the centre",
+      "text": "Highlights the Court's role in balancing individual rights with collective security."
+     }
+    ],
+    "key_term": {
+     "term": "Second Amendment",
+     "definition": "US constitutional provision guaranteeing the right to keep and bear arms."
+    },
+    "exam_use": "Reference when discussing constitutional limits on legislative action in a law‑making essay.",
+    "sources": [
+     "8df0a1b24b90"
+    ]
+   },
+   {
+    "title": "Labour MP convicted of sexual assault",
+    "section": "ukpol",
+    "topic": "parliament",
+    "what_happened": "Former Labour MP Conor McGinn was found guilty of sexually assaulting a parliamentary staff member at a London club in 2022. The conviction follows a trial at the Crown Court.",
+    "why_it_matters": "The case raises issues of parliamentary standards, accountability and the role of pressure groups in demanding ethical conduct, linking to the AQA topics on Parliament and Pressure groups.",
+    "perspectives": [
+     {
+      "label": "Labour party view",
+      "text": "Expresses regret and pledges tighter vetting of candidates."
+     },
+     {
+      "label": "Opposition view",
+      "text": "Calls for stronger sanctions and independent oversight of MPs."
+     },
+     {
+      "label": "From the left",
+      "text": "Emphasises the need for cultural change within political institutions."
+     }
+    ],
+    "key_term": {
+     "term": "Parliamentary standards",
+     "definition": "Rules governing the conduct and ethics of MPs and staff."
+    },
+    "exam_use": "Use as evidence when analysing how scandals affect public trust in political parties.",
     "sources": [
      "98a75ca73b0f"
     ]
    },
    {
-    "title": "US Supreme Court to review E Jean Carroll judgement",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The US Supreme Court agreed to review the 2024 judgement ordering former President Donald Trump to pay $83 million to writer E Jean Carroll for defamation. The case concerns the limits of presidential immunity.",
-    "why_it_matters": "The review raises constitutional questions about the separation of powers, a core focus of the US Constitution unit.",
+    "title": "Cardiff University staff plan industrial action",
+    "section": "ukpol",
+    "topic": "pressure",
+    "what_happened": "The union representing academics at Cardiff University announced plans for industrial action despite supportive remarks from the Vice‑Chancellor. The move follows disputes over pay and workload.",
+    "why_it_matters": "The dispute illustrates how trade unions operate as pressure groups to influence government and institutional policy, a core component of the UK Politics syllabus.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Holding leaders accountable upholds the rule of law."
+      "label": "Union perspective",
+      "text": "Argues that action is necessary to secure fair pay and working conditions."
      },
      {
-      "label": "Critics argue",
-      "text": "The case may politicise the judiciary and undermine executive authority."
-     },
-     {
-      "label": "From the left",
-      "text": "Emphasises victims’ rights and gender equality."
-     }
-    ],
-    "key_term": {
-     "term": "presidential immunity",
-     "definition": "Legal protection shielding a president from certain lawsuits while in office."
-    },
-    "exam_use": "Use to illustrate judicial checks on executive power in a constitutional essay.",
-    "sources": [
-     "f1f82a8a2f79"
-    ]
-   },
-   {
-    "title": "Supreme Court rejects challenge to Alabama GOP map",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "The US Supreme Court overturned a lower‑court ruling that had found Alabama’s congressional map violated voting rights. The decision restores the Republican‑drawn map.",
-    "why_it_matters": "The case touches on the role of courts in electoral fairness, relevant to the A‑level topic of parties and elections.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The decision respects state authority over districting."
-     },
-     {
-      "label": "Critics argue",
-      "text": "It undermines efforts to prevent partisan gerrymandering."
+      "label": "University management perspective",
+      "text": "Claims the institution is committed to dialogue and wants to avoid disruption."
      },
      {
       "label": "From the right",
-      "text": "Affirms the principle of limited judicial intervention in politics."
+      "text": "Warns that strikes can damage student outcomes and economic productivity."
      }
     ],
     "key_term": {
-     "term": "gerrymandering",
-     "definition": "Manipulating electoral boundaries to favour a particular party."
+     "term": "Industrial action",
+     "definition": "Collective work stoppage by employees to pressurise an employer for demands."
     },
-    "exam_use": "Reference when discussing judicial involvement in electoral disputes.",
+    "exam_use": "Cite when discussing the influence of pressure groups on public policy.",
     "sources": [
-     "bc3767d9375b"
-    ]
-   },
-   {
-    "title": "Plaid Cymru secures £200m deal with Labour for Welsh budget",
-    "section": "ukpol",
-    "topic": "devolution",
-    "what_happened": "Plaid Cymru reached a £200 million agreement with Welsh Labour to pass the Welsh budget through the Senedd. Labour said the deal will put money in people’s pockets.",
-    "why_it_matters": "The pact illustrates coalition‑building at a devolved level, linking to the A‑level study of devolution and inter‑governmental relations.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The deal ensures stable funding for public services in Wales."
-     },
-     {
-      "label": "Critics argue",
-      "text": "It may compromise Plaid Cymru’s policy independence."
-     },
-     {
-      "label": "From the left",
-      "text": "Shows progressive parties cooperating for social investment."
-     }
-    ],
-    "key_term": {
-     "term": "devolution",
-     "definition": "Transfer of powers from central government to regional bodies."
-    },
-    "exam_use": "Use as a case study of how devolved administrations negotiate fiscal arrangements.",
-    "sources": [
-     "2a5a50738eb5"
+     "ed85426febae"
     ]
    }
   ],
   "compare": {
    "theme": "courts",
-   "uk": "UK courts rarely overturn parliamentary decisions, focusing on judicial review of executive actions, as seen in the BBC levy debate.",
-   "us": "US Supreme Court actively decides on high‑profile constitutional issues, such as presidential immunity and electoral maps.",
-   "insight": "The contrast shows a more restrained UK judiciary versus a US court system that shapes major policy outcomes.",
+   "uk": "UK courts, through judicial review, can strike down primary legislation that breaches the constitution, as seen in devolution disputes and the Supreme Court’s role in checking executive power.",
+   "us": "US Supreme Court decides on constitutional issues such as presidential immunity and gun‑rights, shaping national policy without parliamentary involvement.",
+   "insight": "The contrast shows the UK’s uncodified constitution relies on courts to interpret statutes, while the US’s written constitution gives the Supreme Court a more direct role in policy‑making.",
    "sources": [
-    "e08dac9e5f40",
-    "f1f82a8a2f79",
-    "bc3767d9375b"
+    "c582ad617b55",
+    "8df0a1b24b90",
+    "e395c1bc78c7"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "Burnham’s levy proposal reflects liberal ideas about protecting free speech through an independent public broadcaster, echoing John Stuart Mill’s argument for a marketplace of ideas. The US defamation case also engages liberal concerns for individual rights versus state power.",
+   "text": "Burnham’s 10‑year plan promotes individual freedoms through free youth transport and housing, echoing liberal ideas of limited state interference and personal opportunity championed by John Stuart Mill. Critics argue the plan expands state provision, challenging pure liberalism.",
    "sources": [
-    "e08dac9e5f40",
-    "f1f82a8a2f79"
+    "ff9b599f1e3a",
+    "ff0754af6de6"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which courts can limit executive power in the UK and the US, using recent cases as evidence.",
-   "section": "us",
-   "tip": "Compare the UK’s limited judicial review with the US Supreme Court’s active role in constitutional disputes."
+   "question": "Assess the extent to which the UK Prime Minister can shape national policy through a personal agenda, compared with the ability of the US President to influence policy through executive actions and judicial challenges.",
+   "section": "ukgov",
+   "tip": "Structure your answer by defining executive power in each system, then compare specific recent examples such as Burnham’s plan and Trump’s Supreme Court appeal."
   }
  },
  "refs": {
-  "e08dac9e5f40": {
-   "id": "e08dac9e5f40",
-   "title": "Burnham opts for household levy to rescue troubled BBC",
-   "link": "https://www.politico.eu/article/andy-burnham-household-levy-rescue-bbc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "ff9b599f1e3a": {
+   "id": "ff9b599f1e3a",
+   "title": "Burnham says ‘we are backing you as a country’ to young people in speech launching 10-year plan – UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-17T11:22:57Z"
+  },
+  "ff0754af6de6": {
+   "id": "ff0754af6de6",
+   "title": "What you need to know about Burnham’s 10-year plan — so far",
+   "link": "https://www.politico.eu/article/what-you-need-know-about-uk-andy-burnhams-10-year-plan/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "source": "politicoeu",
    "sourceName": "Politico Europe",
    "lean": "centre",
-   "date": "2026-12-16T11:02:45Z"
+   "date": "2026-12-17T10:07:52Z"
+  },
+  "c582ad617b55": {
+   "id": "c582ad617b55",
+   "title": "Wales not consulted over Burnham's 10-year or BBC licence fee plans, ap Iorwerth says",
+   "link": "https://www.bbc.co.uk/news/articles/c6d9110jd9pzo?at_medium=RSS&at_campaign=rss",
+   "source": "bbcwales",
+   "sourceName": "BBC Wales",
+   "lean": "centre",
+   "date": "2026-12-17T11:09:58Z"
+  },
+  "b3df0a317166": {
+   "id": "b3df0a317166",
+   "title": "Andy Burnham pledges ‘clear direction’ for Britain with 10-year plan",
+   "link": "https://nation.cymru/news/andy-burnham-pledges-clear-direction-for-britain-with-10-year-plan",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-17T11:32:24Z"
+  },
+  "e395c1bc78c7": {
+   "id": "e395c1bc78c7",
+   "title": "Trump vetoes Epstein transparency bill, as lawmakers look to override",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+   "source": "npr",
+   "sourceName": "NPR",
+   "lean": "centre-left",
+   "date": "2026-12-17T05:26:09Z"
+  },
+  "8df0a1b24b90": {
+   "id": "8df0a1b24b90",
+   "title": "Supreme Court to decide constitutionality of large-capacity magazine bans",
+   "link": "https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/",
+   "source": "scotusblog",
+   "sourceName": "SCOTUSblog",
+   "lean": "non-partisan",
+   "date": "2026-12-16T17:17:44Z"
   },
   "98a75ca73b0f": {
    "id": "98a75ca73b0f",
@@ -195,32 +271,14 @@
    "lean": "centre-left",
    "date": "2026-12-16T19:24:07Z"
   },
-  "f1f82a8a2f79": {
-   "id": "f1f82a8a2f79",
-   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-   "source": "bbcus",
-   "sourceName": "BBC News (US)",
-   "lean": "centre",
-   "date": "2026-12-16T21:50:42Z"
-  },
-  "bc3767d9375b": {
-   "id": "bc3767d9375b",
-   "title": "Supreme Court tosses ruling against Alabama GOP House map",
-   "link": "https://thehill.com/regulation/court-battles/6284599-scotus-vacates-alabama-maps/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-16T15:39:01Z"
-  },
-  "2a5a50738eb5": {
-   "id": "2a5a50738eb5",
-   "title": "Plaid Cymru agrees £200m deal with Labour to get Welsh budget through Senedd",
-   "link": "https://www.bbc.co.uk/news/articles/cwdr184zpe7no?at_medium=RSS&at_campaign=rss",
-   "source": "bbcwales",
-   "sourceName": "BBC Wales",
-   "lean": "centre",
-   "date": "2026-12-16T15:43:35Z"
+  "ed85426febae": {
+   "id": "ed85426febae",
+   "title": "Cardiff University still planning industrial action despite warm words from Vice Chancellor",
+   "link": "https://nation.cymru/news/cardiff-university-still-planning-industrial-action-despite-warm-words-from-vice-chancellor",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-17T08:01:32Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
