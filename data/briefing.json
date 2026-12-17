@@ -1,275 +1,215 @@
 {
- "generated_at": "2026-12-17T11:40:48Z",
+ "generated_at": "2026-12-17T18:26:02Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Burnham unveils 10‑year plan as US courts face high‑profile cases",
-  "overview": "Prime Minister Andy Burnham launches a decade‑long policy blueprint while US Supreme Court hears challenges on Trump and gun‑rights. Devolution and party dynamics also feature in Wales and Congress.",
+  "headline": "UK plans Senate, US Congress overrides veto, courts weigh gun laws",
+  "overview": "The UK government proposes replacing the House of Lords with a Senate of nations and regions, while the US Senate moves to override a presidential veto on a transparency act. Meanwhile, the US Supreme Court prepares to hear a major Second Amendment case.",
   "stories": [
    {
-    "title": "Burnham's 10‑year plan outlined",
+    "title": "House of Lords to be replaced by Senate of nations and regions",
     "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Prime Minister Andy Burnham presented a 40,000‑word document setting out policies for the next decade, including free bus travel for 16‑17‑year‑olds and council‑housing investment. He said the plan will give Britain \"clear direction\" and will be promoted at the G20 presidency.",
-    "why_it_matters": "The plan illustrates executive agenda‑setting and the use of a prime ministerial blueprint to shape policy, a key element of the A‑level UK Government specification. It also raises questions about how the cabinet will implement these proposals.",
+    "topic": "parliament",
+    "what_happened": "The prime minister announced a 10‑year plan to scrap the House of Lords and create a new ‘Senate of the nations and regions’. The proposal would base membership on votes from England, Scotland, Wales and Northern Ireland.",
+    "why_it_matters": "The reform touches on the UK constitution and the balance of power between the elected Commons and the unelected second chamber. It also raises questions about devolution and representation of the four nations.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Backers say the plan offers concrete solutions to youth transport and housing shortages, showing strong leadership."
+      "text": "Proponents say a Senate would give the nations a formal voice and make the legislature more democratic."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents warn it centralises power in the executive and may bypass parliamentary scrutiny."
-     },
-     {
-      "label": "From the left",
-      "text": "Labour MPs worry about accountability for devolved powers under the plan."
-     }
-    ],
-    "key_term": {
-     "term": "Prime Ministerial agenda‑setting",
-     "definition": "The process by which the PM defines the government's policy priorities."
-    },
-    "exam_use": "Use as evidence of executive influence when answering questions on the role of the PM and Cabinet.",
-    "sources": [
-     "ff9b599f1e3a",
-     "ff0754af6de6"
-    ]
-   },
-   {
-    "title": "Wales excluded from Burnham's licence‑fee proposal",
-    "section": "ukgov",
-    "topic": "devolution",
-    "what_happened": "Welsh leader Rhun ap Iorwerth said Wales had not been consulted on Burnham's 10‑year plan or the proposed BBC licence‑fee changes. He questioned whether the proposals apply only to England.",
-    "why_it_matters": "The incident highlights tensions between the UK government and devolved administrations, a core topic in the AQA Constitution and Devolution sections.",
-    "perspectives": [
-     {
-      "label": "Welsh government view",
-      "text": "Claims the plan infringes on Welsh autonomy and stresses the need for consultation."
-     },
-     {
-      "label": "UK government view",
-      "text": "Argues the measures are UK‑wide but acknowledges the need for better communication with devolved bodies."
+      "text": "Opponents warn it could create another unelected body and increase bureaucracy."
      },
      {
       "label": "From the right",
-      "text": "Suggests uniform policies are necessary for national cohesion."
+      "text": "Conservatives stress the need for stability and caution against rapid constitutional change."
      }
     ],
     "key_term": {
-     "term": "Devolution",
-     "definition": "The statutory transfer of powers from the central UK government to Scotland, Wales and Northern Ireland."
+     "term": "bicameralism",
+     "definition": "A legislature with two separate chambers."
     },
-    "exam_use": "Cite when discussing the balance of power between Westminster and devolved institutions.",
+    "exam_use": "Use as evidence in an essay on constitutional reform, illustrating arguments for and against altering the UK’s bicameral system.",
     "sources": [
-     "c582ad617b55",
-     "b3df0a317166"
+     "9264371281c2"
     ]
    },
    {
-    "title": "US Supreme Court hears Trump defamation appeal",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The US Supreme Court agreed to hear former President Donald Trump's appeal against the multi‑million‑dollar defamation verdict awarded to writer E. Jean Carroll. The case concerns whether a sitting president can be sued for personal conduct.",
-    "why_it_matters": "The case tests the limits of presidential immunity and the role of the US judiciary in checking executive power, linking to the A‑level US Constitution and Courts topics.",
+    "title": "Welsh first minister criticises UK centralisation",
+    "section": "ukpol",
+    "topic": "devolution",
+    "what_happened": "Rhun ap Iorwerth said the prime minister’s 10‑year plan moves towards centralisation rather than devolution. He voiced concern that the Senate proposal would diminish Wales’s autonomy.",
+    "why_it_matters": "The comment highlights tensions between Westminster and devolved administrations, a key theme in the AQA study of devolution and intergovernmental relations.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Trump supporters claim the appeal protects presidential dignity and prevents politically motivated lawsuits."
+      "label": "Welsh government view",
+      "text": "Welsh leaders see the plan as a threat to the powers granted by the devolution settlement."
      },
      {
-      "label": "Critics argue",
-      "text": "Critics say the appeal seeks to shield a president from accountability for personal actions."
+      "label": "UK government view",
+      "text": "The prime minister argues the Senate will strengthen representation of all nations."
      },
      {
       "label": "From the left",
-      "text": "Emphasises the importance of holding leaders to the same legal standards as citizens."
+      "text": "Labour and Plaid Cymru argue the move undermines progressive devolution."
      }
     ],
     "key_term": {
-     "term": "Presidential immunity",
-     "definition": "Legal doctrine that limits the ability to sue a sitting president for actions taken in office."
+     "term": "devolution",
+     "definition": "The statutory granting of powers from the central government to regional bodies."
     },
-    "exam_use": "Use as a contemporary example when evaluating judicial review of executive actions.",
+    "exam_use": "Cite in a comparative essay on devolution, showing how Westminster reforms can affect regional autonomy.",
     "sources": [
-     "e395c1bc78c7"
+     "c582ad617b55"
     ]
    },
    {
-    "title": "Supreme Court to rule on large‑capacity magazine bans",
+    "title": "US Senate votes to override Trump veto",
     "section": "us",
-    "topic": "us-constitution",
-    "what_happened": "The US Supreme Court scheduled arguments on the constitutionality of bans on large‑capacity ammunition magazines, a major Second Amendment case. The decision will follow recent oral arguments on a major gun‑rights case.",
-    "why_it_matters": "The case illustrates constitutional interpretation of the right to bear arms, a key area of the US Constitution syllabus.",
+    "topic": "congress",
+    "what_happened": "The House voted overwhelmingly to override President Trump’s veto of the Epstein Files Transparency Act II. The Senate is set to vote on the override later Thursday.",
+    "why_it_matters": "The episode illustrates the checks and balances between the US executive and legislature, a core part of the US Constitution syllabus.",
     "perspectives": [
      {
-      "label": "Gun‑rights advocates argue",
-      "text": "They contend bans infringe on the fundamental right to self‑defence."
+      "label": "Supporters argue",
+      "text": "Progressives claim the override restores congressional oversight of government transparency."
      },
      {
-      "label": "Gun‑control supporters argue",
-      "text": "They argue restrictions are necessary for public safety."
+      "label": "Critics argue",
+      "text": "Conservatives contend the veto protected executive authority and that the override is partisan."
      },
      {
-      "label": "From the centre",
-      "text": "Highlights the Court's role in balancing individual rights with collective security."
+      "label": "From the left",
+      "text": "Democrats view the move as a victory for accountability."
      }
     ],
     "key_term": {
-     "term": "Second Amendment",
-     "definition": "US constitutional provision guaranteeing the right to keep and bear arms."
+     "term": "veto",
+     "definition": "The president’s constitutional power to reject legislation passed by Congress."
     },
-    "exam_use": "Reference when discussing constitutional limits on legislative action in a law‑making essay.",
+    "exam_use": "Use as a case study of legislative checks on executive power in a short‑answer question on separation of powers.",
+    "sources": [
+     "913dcc615d55"
+    ]
+   },
+   {
+    "title": "Supreme Court to hear large‑capacity magazine ban case",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "The US Supreme Court added a case on the constitutionality of bans on large‑capacity ammunition magazines to its docket, following oral arguments on a major gun‑rights dispute.",
+    "why_it_matters": "The case will test the scope of the Second Amendment and the role of the judiciary in interpreting constitutional rights, key topics for the US Constitution unit.",
+    "perspectives": [
+     {
+      "label": "Gun‑rights advocates argue",
+      "text": "They say bans infringe on the constitutional right to keep and bear arms."
+     },
+     {
+      "label": "Gun‑control supporters argue",
+      "text": "They argue restrictions are necessary for public safety and can be compatible with the Second Amendment."
+     },
+     {
+      "label": "From the centre",
+      "text": "Legal scholars note the decision could set a precedent for future firearms regulation."
+     }
+    ],
+    "key_term": {
+     "term": "judicial review",
+     "definition": "The power of courts to assess the legality of legislative and executive actions."
+    },
+    "exam_use": "Reference in an essay comparing judicial activism versus restraint in US constitutional law.",
     "sources": [
      "8df0a1b24b90"
     ]
    },
    {
-    "title": "Labour MP convicted of sexual assault",
-    "section": "ukpol",
-    "topic": "parliament",
-    "what_happened": "Former Labour MP Conor McGinn was found guilty of sexually assaulting a parliamentary staff member at a London club in 2022. The conviction follows a trial at the Crown Court.",
-    "why_it_matters": "The case raises issues of parliamentary standards, accountability and the role of pressure groups in demanding ethical conduct, linking to the AQA topics on Parliament and Pressure groups.",
-    "perspectives": [
-     {
-      "label": "Labour party view",
-      "text": "Expresses regret and pledges tighter vetting of candidates."
-     },
-     {
-      "label": "Opposition view",
-      "text": "Calls for stronger sanctions and independent oversight of MPs."
-     },
-     {
-      "label": "From the left",
-      "text": "Emphasises the need for cultural change within political institutions."
-     }
-    ],
-    "key_term": {
-     "term": "Parliamentary standards",
-     "definition": "Rules governing the conduct and ethics of MPs and staff."
-    },
-    "exam_use": "Use as evidence when analysing how scandals affect public trust in political parties.",
-    "sources": [
-     "98a75ca73b0f"
-    ]
-   },
-   {
-    "title": "Cardiff University staff plan industrial action",
+    "title": "Cardiff University academics plan industrial action",
     "section": "ukpol",
     "topic": "pressure",
-    "what_happened": "The union representing academics at Cardiff University announced plans for industrial action despite supportive remarks from the Vice‑Chancellor. The move follows disputes over pay and workload.",
-    "why_it_matters": "The dispute illustrates how trade unions operate as pressure groups to influence government and institutional policy, a core component of the UK Politics syllabus.",
+    "what_happened": "The union representing Cardiff University academics issued a defiant statement, planning industrial action despite supportive remarks from the vice‑chancellor.",
+    "why_it_matters": "The dispute exemplifies how pressure groups and trade unions influence public policy and workplace conditions, a key area of the AQA political parties and pressure groups topic.",
     "perspectives": [
      {
       "label": "Union perspective",
-      "text": "Argues that action is necessary to secure fair pay and working conditions."
+      "text": "The union says action is needed to secure fair pay and workload reductions."
      },
      {
       "label": "University management perspective",
-      "text": "Claims the institution is committed to dialogue and wants to avoid disruption."
+      "text": "The vice‑chancellor argues the university is already offering improvements and wants dialogue."
      },
      {
-      "label": "From the right",
-      "text": "Warns that strikes can damage student outcomes and economic productivity."
+      "label": "From the left",
+      "text": "Labour supporters view the strike as a legitimate fight for workers’ rights."
      }
     ],
     "key_term": {
-     "term": "Industrial action",
-     "definition": "Collective work stoppage by employees to pressurise an employer for demands."
+     "term": "industrial action",
+     "definition": "Collective work stoppage by employees to press for demands."
     },
-    "exam_use": "Cite when discussing the influence of pressure groups on public policy.",
+    "exam_use": "Use as evidence in a short answer on the impact of pressure groups on policy making.",
     "sources": [
      "ed85426febae"
     ]
    }
   ],
   "compare": {
-   "theme": "courts",
-   "uk": "UK courts, through judicial review, can strike down primary legislation that breaches the constitution, as seen in devolution disputes and the Supreme Court’s role in checking executive power.",
-   "us": "US Supreme Court decides on constitutional issues such as presidential immunity and gun‑rights, shaping national policy without parliamentary involvement.",
-   "insight": "The contrast shows the UK’s uncodified constitution relies on courts to interpret statutes, while the US’s written constitution gives the Supreme Court a more direct role in policy‑making.",
+   "theme": "executives",
+   "uk": "The UK prime minister proposes constitutional reform, exercising executive leadership over the legislature.",
+   "us": "The US president’s veto is being overridden by Congress, showing legislative power to check the executive.",
+   "insight": "The contrast shows differing balances: the UK concentrates reform power in the executive, while the US system allows the legislature to curtail executive decisions.",
    "sources": [
-    "c582ad617b55",
-    "8df0a1b24b90",
-    "e395c1bc78c7"
+    "9264371281c2",
+    "913dcc615d55"
    ]
   },
   "ideas_lens": {
-   "ideology": "liberalism",
-   "text": "Burnham’s 10‑year plan promotes individual freedoms through free youth transport and housing, echoing liberal ideas of limited state interference and personal opportunity championed by John Stuart Mill. Critics argue the plan expands state provision, challenging pure liberalism.",
+   "ideology": "conservatism",
+   "text": "Conservatives argue that preserving established institutions like the House of Lords ensures stability, echoing Edmund Burke’s emphasis on tradition and gradual change.",
    "sources": [
-    "ff9b599f1e3a",
-    "ff0754af6de6"
+    "9264371281c2"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which the UK Prime Minister can shape national policy through a personal agenda, compared with the ability of the US President to influence policy through executive actions and judicial challenges.",
-   "section": "ukgov",
-   "tip": "Structure your answer by defining executive power in each system, then compare specific recent examples such as Burnham’s plan and Trump’s Supreme Court appeal."
+   "question": "Assess the extent to which recent reforms proposed by the UK prime minister and actions by the US Congress illustrate the balance of power between the executive and legislature.",
+   "section": "ukgov | us",
+   "tip": "Structure your answer by comparing the UK’s top‑down reform approach with the US’s legislative override, using the two news events as case studies."
   }
  },
  "refs": {
-  "ff9b599f1e3a": {
-   "id": "ff9b599f1e3a",
-   "title": "Burnham says ‘we are backing you as a country’ to young people in speech launching 10-year plan – UK politics live",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-   "source": "guardian",
-   "sourceName": "The Guardian",
+  "9264371281c2": {
+   "id": "9264371281c2",
+   "title": "House of Lords to be scrapped and replaced with ‘Senate of nations and regions’ in PM’s 10-year-plan",
+   "link": "https://nation.cymru/news/house-of-lords-to-be-scrapped-under-andy-burnhams-10-year-plan",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-17T11:22:57Z"
-  },
-  "ff0754af6de6": {
-   "id": "ff0754af6de6",
-   "title": "What you need to know about Burnham’s 10-year plan — so far",
-   "link": "https://www.politico.eu/article/what-you-need-know-about-uk-andy-burnhams-10-year-plan/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "source": "politicoeu",
-   "sourceName": "Politico Europe",
-   "lean": "centre",
-   "date": "2026-12-17T10:07:52Z"
+   "date": "2026-12-17T12:24:09Z"
   },
   "c582ad617b55": {
    "id": "c582ad617b55",
-   "title": "Wales not consulted over Burnham's 10-year or BBC licence fee plans, ap Iorwerth says",
+   "title": "Burnham's 10-year plan is deeply underwhelming, Welsh first minister says",
    "link": "https://www.bbc.co.uk/news/articles/c6d9110jd9pzo?at_medium=RSS&at_campaign=rss",
    "source": "bbcwales",
    "sourceName": "BBC Wales",
    "lean": "centre",
-   "date": "2026-12-17T11:09:58Z"
+   "date": "2026-12-17T18:09:43Z"
   },
-  "b3df0a317166": {
-   "id": "b3df0a317166",
-   "title": "Andy Burnham pledges ‘clear direction’ for Britain with 10-year plan",
-   "link": "https://nation.cymru/news/andy-burnham-pledges-clear-direction-for-britain-with-10-year-plan",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-17T11:32:24Z"
-  },
-  "e395c1bc78c7": {
-   "id": "e395c1bc78c7",
-   "title": "Trump vetoes Epstein transparency bill, as lawmakers look to override",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-12-17T05:26:09Z"
+  "913dcc615d55": {
+   "id": "913dcc615d55",
+   "title": "Live updates: Senate set to vote on override of Trump veto; Lutnick clashes with Senate Republicans, Democrats",
+   "link": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-17T17:50:27Z"
   },
   "8df0a1b24b90": {
    "id": "8df0a1b24b90",
-   "title": "Supreme Court to decide constitutionality of large-capacity magazine bans",
+   "title": "Justices to decide constitutionality of large-capacity magazine bans",
    "link": "https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/",
    "source": "scotusblog",
    "sourceName": "SCOTUSblog",
    "lean": "non-partisan",
    "date": "2026-12-16T17:17:44Z"
-  },
-  "98a75ca73b0f": {
-   "id": "98a75ca73b0f",
-   "title": "Former Labour MP found guilty of sexually assaulting parliament staff member",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-12-16T19:24:07Z"
   },
   "ed85426febae": {
    "id": "ed85426febae",
