@@ -1,190 +1,211 @@
 {
- "generated_at": "2026-12-18T02:19:32Z",
+ "generated_at": "2026-12-18T11:18:28Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "UK reforms, US courts and budget deals dominate politics",
-  "overview": "Britain debates House of Lords reform and cyber security while Wales secures a budget pact. In the US, the Supreme Court reverses a voting‑rights ruling and Congress overrides a presidential veto on an Epstein‑related bill.",
+  "headline": "Parliament reform, Wales ban plastics, US veto override dominate headlines",
+  "overview": "Britain debates House of Lords reform while Wales bans plastic wet wipes. In the US Congress overrides a Trump veto, sparking debate over party loyalty.",
   "stories": [
    {
-    "title": "Burnham’s plan to replace the Lords",
+    "title": "Prime minister proposes to replace House of Lords",
     "section": "ukgov",
     "topic": "parliament",
-    "what_happened": "Prime Minister Andy Burnham announced a 10‑year plan to abolish the unelected House of Lords and replace it with an indirectly elected senate. The proposal triggered immediate criticism from peers and Buckingham Palace.",
-    "why_it_matters": "The story illustrates the constitutional principle of parliamentary sovereignty and the tension between reform and tradition, key for A‑level study of the UK constitution. It also shows the role of the executive in shaping the legislature.",
+    "what_happened": "The prime minister outlined a 10‑year plan to replace the unelected House of Lords with an indirectly elected senate of nations. The proposal has drawn criticism from the king and opposition parties.",
+    "why_it_matters": "The story illustrates the constitutional principle of parliamentary sovereignty and the tension between the executive and the legislature. It also raises questions about the role of the monarchy in constitutional reform.",
     "perspectives": [
      {
-      "label": "Government supporters argue",
-      "text": "The Lords is undemocratic and reform will make Parliament more accountable to voters."
+      "label": "Supporters argue",
+      "text": "Proponents say an elected senate would increase democratic legitimacy and improve regional representation."
      },
      {
-      "label": "Opposition critics argue",
-      "text": "Abolishing the Lords removes a vital revising chamber and threatens checks on the Commons."
+      "label": "Critics argue",
+      "text": "Opponents warn it could undermine the checks and balances provided by the current revising chamber."
      },
      {
-      "label": "From the monarchy",
-      "text": "Buckingham Palace warned that sudden change could destabilise the constitutional balance."
+      "label": "From the monarch",
+      "text": "The king has publicly called the plan a “huge mistake”, suggesting a constitutional clash."
      }
     ],
     "key_term": {
-     "term": "parliamentary sovereignty",
-     "definition": "the principle that Parliament can make or repeal any law and is not bound by any other body."
+     "term": "Parliamentary sovereignty",
+     "definition": "The principle that Parliament can make or repeal any law and is not bound by any other body."
     },
-    "exam_use": "Use as evidence in an essay on constitutional reform, showing arguments for and against changing the upper chamber.",
+    "exam_use": "Use as evidence in an essay on the limits of executive power in the UK constitution.",
     "sources": [
-     "d21164632714",
-     "7246535d20bd"
+     "7246535d20bd",
+     "da4686ccf1c8"
     ]
    },
    {
-    "title": "Plaid‑Cymru and Labour budget pact",
+    "title": "Wales bans single‑use plastic wet wipes",
     "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "A budget deal for 2027‑28 was struck between Plaid Cymru and the Labour Party, focusing on local government funding and education. Academics say the agreement will benefit Welsh public services.",
-    "why_it_matters": "The pact demonstrates coalition‑building and party negotiation, central to the AQA topic of political parties and devolution. It also highlights how policy is shaped at the sub‑national level.",
+    "topic": "devolution",
+    "what_happened": "Wales became the first UK nation to prohibit the sale of single‑use wet wipes containing plastic, with the ban taking effect today. The measure is part of a broader environmental agenda by the Welsh government.",
+    "why_it_matters": "The policy shows how devolved administrations can act independently on environmental issues, highlighting the principle of devolution and regional policy variation.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The deal secures needed investment for Welsh schools and councils."
+      "text": "Environmental groups praise the ban as a necessary step to reduce plastic pollution."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents claim the pact rewards Plaid Cymru despite its recent electoral loss."
+      "text": "Retailers claim the ban could increase costs for consumers and burden businesses."
      },
      {
-      "label": "From the left",
-      "text": "Labour supporters see the agreement as progressive redistribution of resources."
+      "label": "From the UK government",
+      "text": "London has welcomed the initiative but stresses the need for UK‑wide standards."
      }
     ],
     "key_term": {
-     "term": "devolution",
-     "definition": "the transfer of powers from the central UK government to regional bodies such as the Welsh Senedd."
+     "term": "Devolution",
+     "definition": "The statutory transfer of powers from the central UK Parliament to regional bodies such as the Welsh Senedd."
     },
-    "exam_use": "Cite in a question on the impact of party agreements on policy outcomes in devolved nations.",
+    "exam_use": "Cite as an example of devolved policy making in an essay on the advantages and challenges of devolution.",
     "sources": [
-     "e92ea7b66c9e"
+     "852b7adf1b64"
     ]
    },
    {
-    "title": "Supreme Court overturns Alabama voting map",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The US Supreme Court dismissed a lower‑court ruling that found Alabama’s congressional map intentionally diluted Black voting power. The decision restores the contested map.",
-    "why_it_matters": "The case touches on the Constitution’s Equal Protection Clause and the role of the judiciary in electoral fairness, both core to the A‑level US Constitution and courts syllabus.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The Court upheld states’ rights to draw districts without federal interference."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Civil‑rights groups say the ruling harms minority representation and violates the Fourteenth Amendment."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservatives view the decision as a defence of traditional redistricting authority."
-     }
-    ],
-    "key_term": {
-     "term": "Equal Protection Clause",
-     "definition": "the part of the 14th Amendment that prohibits states from denying any person equal protection of the laws."
-    },
-    "exam_use": "Use as a case study when evaluating judicial impact on voting rights in a US Constitution essay.",
-    "sources": [
-     "2ba23869b8a4"
-    ]
-   },
-   {
-    "title": "Survivors sue DOJ after Congress overrides Trump veto",
+    "title": "Congress overrides Trump’s veto on Epstein bill",
     "section": "us",
     "topic": "congress",
-    "what_happened": "Jeffrey Epstein survivors filed lawsuits against the US Department of Justice minutes after Congress overrode President Trump’s veto of the Epstein Files Transparency Act II. The bill now becomes law.",
-    "why_it_matters": "The episode shows the checks and balances between the executive and legislature, a key theme in the AQA US Politics specification, and illustrates how civil‑rights claims can be pursued through the courts.",
+    "what_happened": "Both chambers of the US Congress voted to override President Trump’s veto of a bill related to the Epstein case, achieving the required two‑thirds majority in each house. The override marks a rare defeat for a sitting president.",
+    "why_it_matters": "The event demonstrates the system of checks and balances between the executive and legislature, and illustrates party cohesion and dissent within the Republican Party.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The override demonstrates Congress’s ability to act when the President blocks victims’ rights."
+      "text": "Democrats view the override as a triumph of legislative authority over an over‑reaching president."
      },
      {
       "label": "Critics argue",
-      "text": "Some say the rapid legislative push undermines careful scrutiny of complex legislation."
-     },
-     {
-      "label": "From the left",
-      "text": "Progressive groups view the law as a step toward greater transparency and accountability."
-     }
-    ],
-    "key_term": {
-     "term": "veto override",
-     "definition": "the process by which Congress can enact a bill despite a presidential veto, requiring a two‑thirds majority in both houses."
-    },
-    "exam_use": "Reference when discussing the balance of power between the US President and Congress.",
-    "sources": [
-     "6ae59a1576c5"
-    ]
-   },
-   {
-    "title": "Labour MP calls for cyber‑security taskforce",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Former cabinet minister Darren Jones urged the government to create an emergency taskforce, run by major tech firms, to counter rising cyber threats. He highlighted recent attacks on critical infrastructure.",
-    "why_it_matters": "The proposal links executive decision‑making with national security policy, illustrating the Prime Minister’s role in coordinating inter‑departmental responses—a key point for the UK Government syllabus.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "A dedicated taskforce would pool expertise and protect the UK’s digital economy."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents warn it could give private companies undue influence over public security."
+      "text": "Republicans warn the move could set a precedent for undermining presidential veto power."
      },
      {
       "label": "From the right",
-      "text": "Conservative MPs stress the need for parliamentary oversight of any tech‑led initiative."
+      "text": "Conservative commentators see the vote as evidence of growing intra‑party conflict."
      }
     ],
     "key_term": {
-     "term": "executive authority",
-     "definition": "the powers exercised by the Prime Minister and Cabinet to implement policy and manage government departments."
+     "term": "Veto override",
+     "definition": "A constitutional procedure allowing Congress to pass a bill into law despite a presidential veto, requiring a two‑thirds majority in both houses."
     },
-    "exam_use": "Use as a contemporary example of executive action on security issues in a UK Government essay.",
+    "exam_use": "Use as evidence in an essay comparing US checks and balances with the UK’s parliamentary supremacy.",
     "sources": [
-     "c916f1d7fa7c"
+     "7ad1b42f191f",
+     "645b9fe0ef5f"
+    ]
+   },
+   {
+    "title": "Arkansas Supreme Court suspends chief justice",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "The Arkansas Supreme Court suspended Chief Justice Karen Baker amid a scandal involving manipulation of bar exam results. The suspension follows a lengthy investigation into the exam’s integrity.",
+    "why_it_matters": "The case highlights judicial accountability mechanisms in the US and raises questions about the independence of state courts from political pressure.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Legal reformers say the suspension shows the system can police itself."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Some politicians claim the action is politically motivated and could undermine judicial independence."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressive groups call for broader reforms to prevent future misconduct."
+     }
+    ],
+    "key_term": {
+     "term": "Judicial accountability",
+     "definition": "Procedures that ensure judges are answerable for misconduct, including suspension or removal."
+    },
+    "exam_use": "Reference in an essay on the role of courts in the US constitutional system.",
+    "sources": [
+     "3ac3aeb724e7"
+    ]
+   },
+   {
+    "title": "Republicans plan to win back Generation Z",
+    "section": "us",
+    "topic": "us-elections",
+    "what_happened": "Following a Democratic sweep of the 2026 mid‑term vote among 18‑29‑year‑olds, the Republican Party released a strategy to appeal to Generation Z, focusing on social media and climate policy. Polls show 59 % of young men voted Democratic in the recent election.",
+    "why_it_matters": "The strategy reflects how parties adapt to changing voter demographics and the importance of issue framing in electoral competition.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Party strategists claim the new approach will broaden the GOP’s appeal to younger voters."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Progressive observers doubt the sincerity of the GOP’s climate messaging."
+     },
+     {
+      "label": "From the centre",
+      "text": "Political analysts note the shift underscores the growing influence of youth on election outcomes."
+     }
+    ],
+    "key_term": {
+     "term": "Electoral strategy",
+     "definition": "A party’s planned actions to win votes, often tailored to specific demographic groups."
+    },
+    "exam_use": "Use as a case study in an essay on party competition and voter targeting in US politics.",
+    "sources": [
+     "d84a579218b3"
+    ]
+   },
+   {
+    "title": "Climate threat to Wales’ cultural heritage",
+    "section": "ideas",
+    "topic": "ecologism",
+    "what_happened": "The National Library of Wales warned that climate change poses serious risks to Wales’ cultural heritage, including increased flooding and temperature‑related damage to historic collections. The library plans to invest in protective measures.",
+    "why_it_matters": "The warning links ecological concerns with cultural preservation, illustrating ecologism’s emphasis on protecting both natural and cultural environments.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Ecologists argue the library’s response exemplifies the need for sustainable stewardship of heritage."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Some officials argue limited funding makes extensive protective work unrealistic."
+     },
+     {
+      "label": "From the left",
+      "text": "Social justice advocates stress that climate impacts on heritage disproportionately affect vulnerable communities."
+     }
+    ],
+    "key_term": {
+     "term": "Ecologism",
+     "definition": "A political ideology that prioritises environmental protection and sustainable interaction with nature."
+    },
+    "exam_use": "Cite in an essay on how ecological ideas influence contemporary policy decisions.",
+    "sources": [
+     "95aa755d4d77"
     ]
    }
   ],
   "compare": {
-   "theme": "elections",
-   "uk": "An AI‑generated video was wrongly linked to Spain’s election result, highlighting the risk of misinformation influencing voter perception.",
-   "us": "The Supreme Court’s decision on Alabama’s map shows judicial intervention can reshape electoral outcomes.",
-   "insight": "Both cases show that external factors—technology and courts—can affect the fairness and integrity of elections in different systems.",
+   "theme": "executives",
+   "uk": "The UK prime minister proposes constitutional reform, but ultimate authority rests with Parliament, reflecting a parliamentary executive model.",
+   "us": "In the US, the president’s veto can be overridden by Congress, showing a separation of powers where the executive is checked by the legislature.",
+   "insight": "The contrast shows the UK’s fused executive‑legislative relationship versus the US’s strict separation, affecting how constitutional change is achieved.",
    "sources": [
-    "0f30ada6ab6c",
-    "2ba23869b8a4"
+    "7246535d20bd",
+    "7ad1b42f191f"
    ]
   },
   "ideas_lens": {
-   "ideology": "liberalism",
-   "text": "The EU’s record €1.9 billion fine on TikTok for addictive design reflects liberalism’s emphasis on protecting individual autonomy from corporate manipulation, echoing John Stuart Mill’s harm principle.",
+   "ideology": "ecologism",
+   "text": "The Welsh library’s climate‑risk warning reflects ecologism’s core idea that environmental degradation threatens cultural as well as natural assets, echoing the writings of Murray Bookchin on ecological stewardship.",
    "sources": [
-    "0269b6915c97"
+    "95aa755d4d77"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which recent reforms and judicial decisions have altered the balance of power between branches of government in the UK and the US.",
-   "section": "ukgov | us",
-   "tip": "Structure your answer by comparing constitutional mechanisms (parliamentary sovereignty vs. separation of powers) and use the Lords reform and the Alabama map case as evidence."
+   "question": "Assess the extent to which the UK’s parliamentary system limits the prime minister’s ability to implement constitutional reform, using recent proposals to replace the House of Lords as evidence.",
+   "section": "ukgov",
+   "tip": "Structure your answer by first outlining parliamentary sovereignty, then analysing the political opposition and the role of the monarch, before concluding on the overall constraints."
   }
  },
  "refs": {
-  "d21164632714": {
-   "id": "d21164632714",
-   "title": "Burnham’s Lords plan draws warnings from peers and Buckingham Palace",
-   "link": "https://www.politico.eu/article/burnham-long-range-manifesto-britain-sparks-swift-fight-plan-abolish-house-lords/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "source": "politicoeu",
-   "sourceName": "Politico Europe",
-   "lean": "centre",
-   "date": "2026-12-17T18:24:10Z"
-  },
   "7246535d20bd": {
    "id": "7246535d20bd",
    "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
@@ -194,59 +215,68 @@
    "lean": "centre",
    "date": "2026-12-17T17:48:25Z"
   },
-  "e92ea7b66c9e": {
-   "id": "e92ea7b66c9e",
-   "title": "Local government and education benefit from Plaid Cymru-Labour Budget deal, say academics",
-   "link": "https://nation.cymru/news/local-government-and-education-benefit-from-plaid-cymru-labour-budget-deal-say-academics",
+  "da4686ccf1c8": {
+   "id": "da4686ccf1c8",
+   "title": "Burnham says he will ‘work closely’ with the king over Lords reform – UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-18T11:09:21Z"
+  },
+  "852b7adf1b64": {
+   "id": "852b7adf1b64",
+   "title": "Wales becomes first UK nation to ban wet wipes containing plastic",
+   "link": "https://nation.cymru/news/wales-becomes-first-uk-nation-to-ban-wet-wipes-containing-plastic",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-17T20:40:09Z"
+   "date": "2026-12-18T10:51:33Z"
   },
-  "2ba23869b8a4": {
-   "id": "2ba23869b8a4",
-   "title": "Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
-   "link": "https://www.pbs.org/newshour/politics/supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
-   "lean": "centre",
-   "date": "2026-12-17T20:06:56Z"
-  },
-  "6ae59a1576c5": {
-   "id": "6ae59a1576c5",
-   "title": "Epstein survivors sue Justice Department after Congress overrides Trump veto on files bill",
-   "link": "https://thehill.com/regulation/court-battles/6289373-epstein-survivors-sue-doj-trump-veto/",
+  "7ad1b42f191f": {
+   "id": "7ad1b42f191f",
+   "title": "The Memo: Trump's Epstein veto exposes the limits of his grip on Republicans",
+   "link": "https://thehill.com/homenews/analysis/6289619-trump-rejects-epstein-disclosure-law/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-17T22:03:09Z"
+   "date": "2026-12-18T11:00:00Z"
   },
-  "c916f1d7fa7c": {
-   "id": "c916f1d7fa7c",
-   "title": "Senior Labour MP Calls For Emergency Taskforce To Tackle Growing Cyber Threat",
-   "link": "https://www.politicshome.com/news/article/darren-jones-calls-emergency-taskforce-tackle-growing-cyber-threat",
-   "source": "politicshome",
-   "sourceName": "PoliticsHome",
+  "645b9fe0ef5f": {
+   "id": "645b9fe0ef5f",
+   "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+   "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+   "source": "bbcus",
+   "sourceName": "BBC News (US)",
    "lean": "centre",
-   "date": "2026-12-17T20:00:00Z"
+   "date": "2026-12-18T02:38:57Z"
   },
-  "0f30ada6ab6c": {
-   "id": "0f30ada6ab6c",
-   "title": "AI video of Madrid protest camp clearance wrongly linked to Spain’s election result",
-   "link": "https://fullfact.org/europe/video-madrid-camp-clearance-ai-not-post-election/",
-   "source": "fullfact",
-   "sourceName": "Full Fact",
-   "lean": "non-partisan",
-   "date": "2026-12-17T16:35:56Z"
+  "3ac3aeb724e7": {
+   "id": "3ac3aeb724e7",
+   "title": "Arkansas Supreme Court suspends chief justice amid bar exam scandal",
+   "link": "https://thehill.com/regulation/court-battles/6289552-arkansas-supreme-court-chief-justice-suspended-bar-exam-scandal/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-17T23:10:32Z"
   },
-  "0269b6915c97": {
-   "id": "0269b6915c97",
-   "title": "EU hits TikTok with record 1.9 billion euro fine for ‘addictive design features’",
-   "link": "https://nation.cymru/news/eu-hits-tiktok-with-record-19-billion-euro-fine-for-addictive-design-features",
+  "d84a579218b3": {
+   "id": "d84a579218b3",
+   "title": "How Republicans can win back Gen Z",
+   "link": "https://thehill.com/homenews/campaign/6288826-republicans-win-back-gen-z/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-18T11:00:00Z"
+  },
+  "95aa755d4d77": {
+   "id": "95aa755d4d77",
+   "title": "National Library highlights threats to Wales' cultural heritage posed by climate change",
+   "link": "https://nation.cymru/news/national-library-highlights-threats-to-wales-cultural-heritage-posed-by-climate-change",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-17T16:30:29Z"
+   "date": "2026-12-18T07:31:12Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
