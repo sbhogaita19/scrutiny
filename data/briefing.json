@@ -1,224 +1,252 @@
 {
- "generated_at": "2026-12-17T18:26:02Z",
+ "generated_at": "2026-12-18T02:19:32Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "UK plans Senate, US Congress overrides veto, courts weigh gun laws",
-  "overview": "The UK government proposes replacing the House of Lords with a Senate of nations and regions, while the US Senate moves to override a presidential veto on a transparency act. Meanwhile, the US Supreme Court prepares to hear a major Second Amendment case.",
+  "headline": "UK reforms, US courts and budget deals dominate politics",
+  "overview": "Britain debates House of Lords reform and cyber security while Wales secures a budget pact. In the US, the Supreme Court reverses a voting‑rights ruling and Congress overrides a presidential veto on an Epstein‑related bill.",
   "stories": [
    {
-    "title": "House of Lords to be replaced by Senate of nations and regions",
+    "title": "Burnham’s plan to replace the Lords",
     "section": "ukgov",
     "topic": "parliament",
-    "what_happened": "The prime minister announced a 10‑year plan to scrap the House of Lords and create a new ‘Senate of the nations and regions’. The proposal would base membership on votes from England, Scotland, Wales and Northern Ireland.",
-    "why_it_matters": "The reform touches on the UK constitution and the balance of power between the elected Commons and the unelected second chamber. It also raises questions about devolution and representation of the four nations.",
+    "what_happened": "Prime Minister Andy Burnham announced a 10‑year plan to abolish the unelected House of Lords and replace it with an indirectly elected senate. The proposal triggered immediate criticism from peers and Buckingham Palace.",
+    "why_it_matters": "The story illustrates the constitutional principle of parliamentary sovereignty and the tension between reform and tradition, key for A‑level study of the UK constitution. It also shows the role of the executive in shaping the legislature.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Proponents say a Senate would give the nations a formal voice and make the legislature more democratic."
+      "label": "Government supporters argue",
+      "text": "The Lords is undemocratic and reform will make Parliament more accountable to voters."
      },
      {
-      "label": "Critics argue",
-      "text": "Opponents warn it could create another unelected body and increase bureaucracy."
+      "label": "Opposition critics argue",
+      "text": "Abolishing the Lords removes a vital revising chamber and threatens checks on the Commons."
      },
      {
-      "label": "From the right",
-      "text": "Conservatives stress the need for stability and caution against rapid constitutional change."
+      "label": "From the monarchy",
+      "text": "Buckingham Palace warned that sudden change could destabilise the constitutional balance."
      }
     ],
     "key_term": {
-     "term": "bicameralism",
-     "definition": "A legislature with two separate chambers."
+     "term": "parliamentary sovereignty",
+     "definition": "the principle that Parliament can make or repeal any law and is not bound by any other body."
     },
-    "exam_use": "Use as evidence in an essay on constitutional reform, illustrating arguments for and against altering the UK’s bicameral system.",
+    "exam_use": "Use as evidence in an essay on constitutional reform, showing arguments for and against changing the upper chamber.",
     "sources": [
-     "9264371281c2"
+     "d21164632714",
+     "7246535d20bd"
     ]
    },
    {
-    "title": "Welsh first minister criticises UK centralisation",
+    "title": "Plaid‑Cymru and Labour budget pact",
     "section": "ukpol",
-    "topic": "devolution",
-    "what_happened": "Rhun ap Iorwerth said the prime minister’s 10‑year plan moves towards centralisation rather than devolution. He voiced concern that the Senate proposal would diminish Wales’s autonomy.",
-    "why_it_matters": "The comment highlights tensions between Westminster and devolved administrations, a key theme in the AQA study of devolution and intergovernmental relations.",
+    "topic": "parties",
+    "what_happened": "A budget deal for 2027‑28 was struck between Plaid Cymru and the Labour Party, focusing on local government funding and education. Academics say the agreement will benefit Welsh public services.",
+    "why_it_matters": "The pact demonstrates coalition‑building and party negotiation, central to the AQA topic of political parties and devolution. It also highlights how policy is shaped at the sub‑national level.",
     "perspectives": [
      {
-      "label": "Welsh government view",
-      "text": "Welsh leaders see the plan as a threat to the powers granted by the devolution settlement."
+      "label": "Supporters argue",
+      "text": "The deal secures needed investment for Welsh schools and councils."
      },
      {
-      "label": "UK government view",
-      "text": "The prime minister argues the Senate will strengthen representation of all nations."
+      "label": "Critics argue",
+      "text": "Opponents claim the pact rewards Plaid Cymru despite its recent electoral loss."
      },
      {
       "label": "From the left",
-      "text": "Labour and Plaid Cymru argue the move undermines progressive devolution."
+      "text": "Labour supporters see the agreement as progressive redistribution of resources."
      }
     ],
     "key_term": {
      "term": "devolution",
-     "definition": "The statutory granting of powers from the central government to regional bodies."
+     "definition": "the transfer of powers from the central UK government to regional bodies such as the Welsh Senedd."
     },
-    "exam_use": "Cite in a comparative essay on devolution, showing how Westminster reforms can affect regional autonomy.",
+    "exam_use": "Cite in a question on the impact of party agreements on policy outcomes in devolved nations.",
     "sources": [
-     "c582ad617b55"
+     "e92ea7b66c9e"
     ]
    },
    {
-    "title": "US Senate votes to override Trump veto",
+    "title": "Supreme Court overturns Alabama voting map",
     "section": "us",
-    "topic": "congress",
-    "what_happened": "The House voted overwhelmingly to override President Trump’s veto of the Epstein Files Transparency Act II. The Senate is set to vote on the override later Thursday.",
-    "why_it_matters": "The episode illustrates the checks and balances between the US executive and legislature, a core part of the US Constitution syllabus.",
+    "topic": "us-courts",
+    "what_happened": "The US Supreme Court dismissed a lower‑court ruling that found Alabama’s congressional map intentionally diluted Black voting power. The decision restores the contested map.",
+    "why_it_matters": "The case touches on the Constitution’s Equal Protection Clause and the role of the judiciary in electoral fairness, both core to the A‑level US Constitution and courts syllabus.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Progressives claim the override restores congressional oversight of government transparency."
+      "text": "The Court upheld states’ rights to draw districts without federal interference."
      },
      {
       "label": "Critics argue",
-      "text": "Conservatives contend the veto protected executive authority and that the override is partisan."
+      "text": "Civil‑rights groups say the ruling harms minority representation and violates the Fourteenth Amendment."
      },
      {
-      "label": "From the left",
-      "text": "Democrats view the move as a victory for accountability."
+      "label": "From the right",
+      "text": "Conservatives view the decision as a defence of traditional redistricting authority."
      }
     ],
     "key_term": {
-     "term": "veto",
-     "definition": "The president’s constitutional power to reject legislation passed by Congress."
+     "term": "Equal Protection Clause",
+     "definition": "the part of the 14th Amendment that prohibits states from denying any person equal protection of the laws."
     },
-    "exam_use": "Use as a case study of legislative checks on executive power in a short‑answer question on separation of powers.",
+    "exam_use": "Use as a case study when evaluating judicial impact on voting rights in a US Constitution essay.",
     "sources": [
-     "913dcc615d55"
+     "2ba23869b8a4"
     ]
    },
    {
-    "title": "Supreme Court to hear large‑capacity magazine ban case",
+    "title": "Survivors sue DOJ after Congress overrides Trump veto",
     "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The US Supreme Court added a case on the constitutionality of bans on large‑capacity ammunition magazines to its docket, following oral arguments on a major gun‑rights dispute.",
-    "why_it_matters": "The case will test the scope of the Second Amendment and the role of the judiciary in interpreting constitutional rights, key topics for the US Constitution unit.",
+    "topic": "congress",
+    "what_happened": "Jeffrey Epstein survivors filed lawsuits against the US Department of Justice minutes after Congress overrode President Trump’s veto of the Epstein Files Transparency Act II. The bill now becomes law.",
+    "why_it_matters": "The episode shows the checks and balances between the executive and legislature, a key theme in the AQA US Politics specification, and illustrates how civil‑rights claims can be pursued through the courts.",
     "perspectives": [
      {
-      "label": "Gun‑rights advocates argue",
-      "text": "They say bans infringe on the constitutional right to keep and bear arms."
+      "label": "Supporters argue",
+      "text": "The override demonstrates Congress’s ability to act when the President blocks victims’ rights."
      },
      {
-      "label": "Gun‑control supporters argue",
-      "text": "They argue restrictions are necessary for public safety and can be compatible with the Second Amendment."
-     },
-     {
-      "label": "From the centre",
-      "text": "Legal scholars note the decision could set a precedent for future firearms regulation."
-     }
-    ],
-    "key_term": {
-     "term": "judicial review",
-     "definition": "The power of courts to assess the legality of legislative and executive actions."
-    },
-    "exam_use": "Reference in an essay comparing judicial activism versus restraint in US constitutional law.",
-    "sources": [
-     "8df0a1b24b90"
-    ]
-   },
-   {
-    "title": "Cardiff University academics plan industrial action",
-    "section": "ukpol",
-    "topic": "pressure",
-    "what_happened": "The union representing Cardiff University academics issued a defiant statement, planning industrial action despite supportive remarks from the vice‑chancellor.",
-    "why_it_matters": "The dispute exemplifies how pressure groups and trade unions influence public policy and workplace conditions, a key area of the AQA political parties and pressure groups topic.",
-    "perspectives": [
-     {
-      "label": "Union perspective",
-      "text": "The union says action is needed to secure fair pay and workload reductions."
-     },
-     {
-      "label": "University management perspective",
-      "text": "The vice‑chancellor argues the university is already offering improvements and wants dialogue."
+      "label": "Critics argue",
+      "text": "Some say the rapid legislative push undermines careful scrutiny of complex legislation."
      },
      {
       "label": "From the left",
-      "text": "Labour supporters view the strike as a legitimate fight for workers’ rights."
+      "text": "Progressive groups view the law as a step toward greater transparency and accountability."
      }
     ],
     "key_term": {
-     "term": "industrial action",
-     "definition": "Collective work stoppage by employees to press for demands."
+     "term": "veto override",
+     "definition": "the process by which Congress can enact a bill despite a presidential veto, requiring a two‑thirds majority in both houses."
     },
-    "exam_use": "Use as evidence in a short answer on the impact of pressure groups on policy making.",
+    "exam_use": "Reference when discussing the balance of power between the US President and Congress.",
     "sources": [
-     "ed85426febae"
+     "6ae59a1576c5"
+    ]
+   },
+   {
+    "title": "Labour MP calls for cyber‑security taskforce",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Former cabinet minister Darren Jones urged the government to create an emergency taskforce, run by major tech firms, to counter rising cyber threats. He highlighted recent attacks on critical infrastructure.",
+    "why_it_matters": "The proposal links executive decision‑making with national security policy, illustrating the Prime Minister’s role in coordinating inter‑departmental responses—a key point for the UK Government syllabus.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "A dedicated taskforce would pool expertise and protect the UK’s digital economy."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opponents warn it could give private companies undue influence over public security."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservative MPs stress the need for parliamentary oversight of any tech‑led initiative."
+     }
+    ],
+    "key_term": {
+     "term": "executive authority",
+     "definition": "the powers exercised by the Prime Minister and Cabinet to implement policy and manage government departments."
+    },
+    "exam_use": "Use as a contemporary example of executive action on security issues in a UK Government essay.",
+    "sources": [
+     "c916f1d7fa7c"
     ]
    }
   ],
   "compare": {
-   "theme": "executives",
-   "uk": "The UK prime minister proposes constitutional reform, exercising executive leadership over the legislature.",
-   "us": "The US president’s veto is being overridden by Congress, showing legislative power to check the executive.",
-   "insight": "The contrast shows differing balances: the UK concentrates reform power in the executive, while the US system allows the legislature to curtail executive decisions.",
+   "theme": "elections",
+   "uk": "An AI‑generated video was wrongly linked to Spain’s election result, highlighting the risk of misinformation influencing voter perception.",
+   "us": "The Supreme Court’s decision on Alabama’s map shows judicial intervention can reshape electoral outcomes.",
+   "insight": "Both cases show that external factors—technology and courts—can affect the fairness and integrity of elections in different systems.",
    "sources": [
-    "9264371281c2",
-    "913dcc615d55"
+    "0f30ada6ab6c",
+    "2ba23869b8a4"
    ]
   },
   "ideas_lens": {
-   "ideology": "conservatism",
-   "text": "Conservatives argue that preserving established institutions like the House of Lords ensures stability, echoing Edmund Burke’s emphasis on tradition and gradual change.",
+   "ideology": "liberalism",
+   "text": "The EU’s record €1.9 billion fine on TikTok for addictive design reflects liberalism’s emphasis on protecting individual autonomy from corporate manipulation, echoing John Stuart Mill’s harm principle.",
    "sources": [
-    "9264371281c2"
+    "0269b6915c97"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which recent reforms proposed by the UK prime minister and actions by the US Congress illustrate the balance of power between the executive and legislature.",
+   "question": "Assess the extent to which recent reforms and judicial decisions have altered the balance of power between branches of government in the UK and the US.",
    "section": "ukgov | us",
-   "tip": "Structure your answer by comparing the UK’s top‑down reform approach with the US’s legislative override, using the two news events as case studies."
+   "tip": "Structure your answer by comparing constitutional mechanisms (parliamentary sovereignty vs. separation of powers) and use the Lords reform and the Alabama map case as evidence."
   }
  },
  "refs": {
-  "9264371281c2": {
-   "id": "9264371281c2",
-   "title": "House of Lords to be scrapped and replaced with ‘Senate of nations and regions’ in PM’s 10-year-plan",
-   "link": "https://nation.cymru/news/house-of-lords-to-be-scrapped-under-andy-burnhams-10-year-plan",
+  "d21164632714": {
+   "id": "d21164632714",
+   "title": "Burnham’s Lords plan draws warnings from peers and Buckingham Palace",
+   "link": "https://www.politico.eu/article/burnham-long-range-manifesto-britain-sparks-swift-fight-plan-abolish-house-lords/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "source": "politicoeu",
+   "sourceName": "Politico Europe",
+   "lean": "centre",
+   "date": "2026-12-17T18:24:10Z"
+  },
+  "7246535d20bd": {
+   "id": "7246535d20bd",
+   "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
+   "link": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
+   "lean": "centre",
+   "date": "2026-12-17T17:48:25Z"
+  },
+  "e92ea7b66c9e": {
+   "id": "e92ea7b66c9e",
+   "title": "Local government and education benefit from Plaid Cymru-Labour Budget deal, say academics",
+   "link": "https://nation.cymru/news/local-government-and-education-benefit-from-plaid-cymru-labour-budget-deal-say-academics",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-17T12:24:09Z"
+   "date": "2026-12-17T20:40:09Z"
   },
-  "c582ad617b55": {
-   "id": "c582ad617b55",
-   "title": "Burnham's 10-year plan is deeply underwhelming, Welsh first minister says",
-   "link": "https://www.bbc.co.uk/news/articles/c6d9110jd9pzo?at_medium=RSS&at_campaign=rss",
-   "source": "bbcwales",
-   "sourceName": "BBC Wales",
+  "2ba23869b8a4": {
+   "id": "2ba23869b8a4",
+   "title": "Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
+   "link": "https://www.pbs.org/newshour/politics/supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
    "lean": "centre",
-   "date": "2026-12-17T18:09:43Z"
+   "date": "2026-12-17T20:06:56Z"
   },
-  "913dcc615d55": {
-   "id": "913dcc615d55",
-   "title": "Live updates: Senate set to vote on override of Trump veto; Lutnick clashes with Senate Republicans, Democrats",
-   "link": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
+  "6ae59a1576c5": {
+   "id": "6ae59a1576c5",
+   "title": "Epstein survivors sue Justice Department after Congress overrides Trump veto on files bill",
+   "link": "https://thehill.com/regulation/court-battles/6289373-epstein-survivors-sue-doj-trump-veto/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-17T17:50:27Z"
+   "date": "2026-12-17T22:03:09Z"
   },
-  "8df0a1b24b90": {
-   "id": "8df0a1b24b90",
-   "title": "Justices to decide constitutionality of large-capacity magazine bans",
-   "link": "https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/",
-   "source": "scotusblog",
-   "sourceName": "SCOTUSblog",
+  "c916f1d7fa7c": {
+   "id": "c916f1d7fa7c",
+   "title": "Senior Labour MP Calls For Emergency Taskforce To Tackle Growing Cyber Threat",
+   "link": "https://www.politicshome.com/news/article/darren-jones-calls-emergency-taskforce-tackle-growing-cyber-threat",
+   "source": "politicshome",
+   "sourceName": "PoliticsHome",
+   "lean": "centre",
+   "date": "2026-12-17T20:00:00Z"
+  },
+  "0f30ada6ab6c": {
+   "id": "0f30ada6ab6c",
+   "title": "AI video of Madrid protest camp clearance wrongly linked to Spain’s election result",
+   "link": "https://fullfact.org/europe/video-madrid-camp-clearance-ai-not-post-election/",
+   "source": "fullfact",
+   "sourceName": "Full Fact",
    "lean": "non-partisan",
-   "date": "2026-12-16T17:17:44Z"
+   "date": "2026-12-17T16:35:56Z"
   },
-  "ed85426febae": {
-   "id": "ed85426febae",
-   "title": "Cardiff University still planning industrial action despite warm words from Vice Chancellor",
-   "link": "https://nation.cymru/news/cardiff-university-still-planning-industrial-action-despite-warm-words-from-vice-chancellor",
+  "0269b6915c97": {
+   "id": "0269b6915c97",
+   "title": "EU hits TikTok with record 1.9 billion euro fine for ‘addictive design features’",
+   "link": "https://nation.cymru/news/eu-hits-tiktok-with-record-19-billion-euro-fine-for-addictive-design-features",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-17T08:01:32Z"
+   "date": "2026-12-17T16:30:29Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
