@@ -1,180 +1,185 @@
 {
- "generated_at": "2026-12-18T18:07:07Z",
+ "generated_at": "2026-12-19T02:10:15Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Lords reform, Welsh bans, US veto override dominate headlines",
-  "overview": "Today's news covers the UK government’s push to reform the House of Lords, Wales’ first ban on plastic wet wipes, and Congress overriding a presidential veto. Across the Atlantic, the US Congress also passed a major farm bill.",
+  "headline": "Trump veto overridden as US Congress asserts its power",
+  "overview": "Congress voted to overturn a presidential veto, marking a rare bipartisan rebuke. In the UK, debates over Lords reform and local funding cuts dominate politics, while Wales implements its first plastic‑wet‑wipe ban.",
   "stories": [
    {
-    "title": "Burnham faces questions on Lords reform",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Prime Minister Andy Burnham outlined plans to abolish the House of Lords and was asked three key questions about the proposal. The debate has intensified after the monarch expressed concerns.",
-    "why_it_matters": "The story illustrates the constitutional role of the executive in proposing constitutional change and the limits of royal prerogative. It links to AQA topics on the Constitution and the PM‑Cabinet relationship.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Proponents say scrapping the Lords will make Parliament more democratic and accountable."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents warn that removing the revising chamber could weaken scrutiny of legislation."
-     },
-     {
-      "label": "From the monarch",
-      "text": "King Charles has signalled discomfort, reminding that the Crown historically checks major reforms."
-     }
-    ],
-    "key_term": {
-     "term": "constitutional reform",
-     "definition": "Changes to the fundamental rules that govern a state’s political system."
-    },
-    "exam_use": "Use as evidence in an essay on the balance of power between the executive and the legislature.",
-    "sources": [
-     "e3cfcb7122cd"
-    ]
-   },
-   {
-    "title": "Wales bans single‑use plastic wet wipes",
-    "section": "ukpol",
-    "topic": "devolution",
-    "what_happened": "Wales became the first UK nation to prohibit the sale of wet wipes containing plastic. The ban took effect today.",
-    "why_it_matters": "The measure shows how devolved administrations can set distinct environmental policies, relevant to the AQA unit on Devolution and pressure groups.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Environmental groups praise the ban as a vital step to reduce plastic pollution."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Retailers claim the ban will increase costs for consumers and businesses."
-     },
-     {
-      "label": "From the Welsh Government",
-      "text": "Welsh ministers say the policy protects rivers and marine life."
-     }
-    ],
-    "key_term": {
-     "term": "devolution",
-     "definition": "The statutory transfer of powers from the central UK government to regional bodies."
-    },
-    "exam_use": "Cite as an example of devolved policy‑making in a comparative essay on UK devolution.",
-    "sources": [
-     "852b7adf1b64"
-    ]
-   },
-   {
-    "title": "Congress overrides Trump’s veto on legislation",
+    "title": "Congress overrides Trump veto",
     "section": "us",
-    "topic": "president",
-    "what_happened": "Both chambers of the US Congress voted to override President Trump’s veto, passing the measure with large majorities. The action nullified the president’s attempt to block the bill.",
-    "why_it_matters": "The event demonstrates the constitutional check of legislative supremacy over the executive, a key point in the US Constitution syllabus.",
+    "topic": "us-constitution",
+    "what_happened": "Both chambers of Congress voted to override President Trump's veto by overwhelming margins, allowing the legislation to become law. This marks a clear demonstration of legislative supremacy over the executive.",
+    "why_it_matters": "The event illustrates the checks and balances built into the US Constitution, a key topic in A‑level US Politics. It shows how Congress can limit presidential power, relevant to studying the separation of powers.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Democrats view the override as a defence of congressional authority."
+      "text": "Lawmakers say the override protects democratic legislation from executive overreach."
      },
      {
       "label": "Critics argue",
-      "text": "Republicans see it as a sign of partisan hostility toward the president."
-     },
-     {
-      "label": "From the president",
-      "text": "Trump framed the veto as a necessary use of his constitutional powers."
+      "text": "Trump supporters claim the move reflects partisan hostility rather than constitutional principle."
      }
     ],
     "key_term": {
-     "term": "veto",
-     "definition": "The president’s constitutional right to reject a bill passed by Congress."
+     "term": "Veto override",
+     "definition": "A congressional vote, requiring a two‑thirds majority in both houses, that nullifies a president's veto."
     },
-    "exam_use": "Use to illustrate executive‑legislative relations in a US Constitution essay.",
+    "exam_use": "Use as evidence in an essay on the effectiveness of US checks and balances.",
     "sources": [
      "7ad1b42f191f"
     ]
    },
    {
-    "title": "Congress passes long‑delayed farm bill",
-    "section": "us",
-    "topic": "congress",
-    "what_happened": "The US Congress approved a farm bill that includes a two‑year delay to federal SNAP cuts and allows purchase of hot rotisserie chickens with benefits. The legislation passed after months of negotiation.",
-    "why_it_matters": "The bill highlights how Congress addresses social welfare and agricultural policy, linking to AQA topics on US Congress and interest‑group influence.",
+    "title": "Burnham faces questions on Lords reform",
+    "section": "ukgov",
+    "topic": "parliament",
+    "what_happened": "Prime Minister Andy Burnham outlined a plan to reform the House of Lords, prompting three specific questions about its constitutional implications. The proposal has sparked debate over the future role of the upper chamber.",
+    "why_it_matters": "Lords reform touches on the UK constitution and the balance of power between the Commons and Lords, a core A‑level UK Government topic. It raises issues of democratic legitimacy and accountability.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Advocates say the SNAP provisions protect low‑income families."
+      "label": "From the government",
+      "text": "Burnham argues reform will modernise the Lords and improve scrutiny of legislation."
      },
      {
-      "label": "Critics argue",
-      "text": "Fiscal conservatives warn the bill adds to the federal deficit."
+      "label": "From the opposition",
+      "text": "Critics claim changes could undermine the Lords' independence and expertise."
      },
      {
-      "label": "From interest groups",
-      "text": "Farm lobbies welcomed the subsidies, while anti‑poverty NGOs praised the SNAP changes."
+      "label": "From constitutional scholars",
+      "text": "Experts note the rarity of major reforms since the 1911 Parliament Act."
      }
     ],
     "key_term": {
-     "term": "interest group",
-     "definition": "An organised group that tries to influence public policy."
+     "term": "Bicameralism",
+     "definition": "A system of government with two legislative chambers, such as the Commons and Lords."
     },
-    "exam_use": "Reference in an essay on how Congress balances competing pressures from interest groups.",
+    "exam_use": "Cite in an essay comparing the UK’s uncodified constitution with other systems.",
     "sources": [
-     "8478c0e8ab4b"
+     "e3cfcb7122cd"
     ]
    },
    {
-    "title": "Badenoch urges Tory councils to withhold budgets",
+    "title": "Badenoch urges councils to withhold budgets",
     "section": "ukpol",
     "topic": "parties",
-    "what_happened": "Kemi Badenoch’s office advised Conservative‑run councils to refuse setting budgets as a protest against central funding cuts. The suggestion was reported as an internal party strategy.",
-    "why_it_matters": "The episode shows party discipline and the use of local government as a pressure tool, relevant to the AQA study of Political Parties and pressure groups.",
+    "what_happened": "Kemi Badenoch's office advised Conservative‑run councils to refuse setting budgets as a protest against central funding cuts. The suggestion was reported as an internal party directive.",
+    "why_it_matters": "The incident highlights intra‑party pressure tactics and the relationship between central government and local authorities, relevant to the A‑level study of political parties and democracy.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Party officials claim the tactic forces the government to reconsider funding reforms."
+      "label": "From the government",
+      "text": "The move is presented as a strategic response to funding reforms."
      },
      {
-      "label": "Critics argue",
-      "text": "Opposition parties and local officials say it threatens public services and democratic accountability."
+      "label": "From local officials",
+      "text": "Councils warn the tactic could disrupt public services and democratic accountability."
      },
      {
-      "label": "From local councils",
-      "text": "Many councils warn the move could breach legal budgeting duties."
+      "label": "From opposition parties",
+      "text": "Opponents see it as an abuse of power and a threat to local autonomy."
      }
     ],
     "key_term": {
-     "term": "party discipline",
-     "definition": "The extent to which party members follow the leadership’s instructions."
+     "term": "Fiscal devolution",
+     "definition": "The transfer of taxation and spending powers from central to local government."
     },
-    "exam_use": "Use as evidence of intra‑party pressure tactics in a political parties essay.",
+    "exam_use": "Use as evidence when discussing party discipline and local government relations.",
     "sources": [
      "1b6f14cc44ee"
+    ]
+   },
+   {
+    "title": "Wales bans plastic wet wipes",
+    "section": "ukgov",
+    "topic": "devolution",
+    "what_happened": "Wales became the first UK nation to prohibit the sale of single‑use wet wipes containing plastic, with the ban taking effect today. The measure aims to reduce plastic pollution.",
+    "why_it_matters": "The policy demonstrates devolved powers in environmental regulation, linking to the A‑level topic of devolution and the role of nation‑specific legislation within the UK.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Environmental groups praise the ban as a necessary step to protect waterways."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Industry bodies warn the ban could increase costs for consumers and businesses."
+     },
+     {
+      "label": "From Welsh officials",
+      "text": "The Welsh government frames it as part of a broader green agenda."
+     }
+    ],
+    "key_term": {
+     "term": "Devolution",
+     "definition": "The statutory granting of powers from the central UK government to regional administrations."
+    },
+    "exam_use": "Reference in an essay on the impact of devolution on policy variation across the UK.",
+    "sources": [
+     "852b7adf1b64"
+    ]
+   },
+   {
+    "title": "US population growth slows amid immigration crackdown",
+    "section": "us",
+    "topic": "civil-rights",
+    "what_happened": "The United States recorded its slowest annual population growth rate, attributed partly to President Trump's stricter immigration policies. For the first time in decades, more people left the country than arrived.",
+    "why_it_matters": "Population trends affect electoral politics and civil‑rights debates, linking to A‑level topics on US elections and demographic change.",
+    "perspectives": [
+     {
+      "label": "From the administration",
+      "text": "The crackdown is presented as protecting national security and jobs."
+     },
+     {
+      "label": "From civil‑rights groups",
+      "text": "Advocates argue the policy undermines human rights and harms the economy."
+     },
+     {
+      "label": "From economists",
+      "text": "Analysts warn the slowdown could strain the labour market and social services."
+     }
+    ],
+    "key_term": {
+     "term": "Immigration policy",
+     "definition": "Government measures that control who may enter, reside, or become a citizen of a country."
+    },
+    "exam_use": "Use as evidence when discussing the political impact of demographic changes in the US.",
+    "sources": [
+     "f21b1037aa76"
     ]
    }
   ],
   "compare": {
    "theme": "executives",
-   "uk": "The UK Prime Minister proposes constitutional reform, showing the executive’s agenda‑setting power within a parliamentary system.",
-   "us": "Congress overrode the US President’s veto, demonstrating legislative supremacy over the executive in a presidential system.",
-   "insight": "The contrast highlights how the UK executive relies on parliamentary support, whereas the US executive can be checked directly by a separate legislature.",
+   "uk": "The UK Prime Minister can propose Lords reform but must work within parliamentary constraints and a uncodified constitution.",
+   "us": "The US President's veto can be overridden by Congress, demonstrating a stronger legislative check on executive power.",
+   "insight": "The contrast shows the UK’s executive is more dependent on parliamentary approval, whereas the US system provides a clear constitutional mechanism for legislative supremacy.",
    "sources": [
     "e3cfcb7122cd",
     "7ad1b42f191f"
    ]
   },
   "ideas_lens": {
-   "ideology": "liberalism",
-   "text": "The Welsh wet‑wipe ban reflects liberalism’s emphasis on protecting individual rights to a clean environment, echoing John Stuart Mill’s argument for preventing harm to others.",
+   "ideology": "ecologism",
+   "text": "Wales' plastic‑wet‑wipe ban reflects ecologism’s emphasis on protecting the environment and promoting sustainable practices, echoing ideas from thinkers like Aldo Leopold on the land ethic.",
    "sources": [
     "852b7adf1b64"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which executive power is checked by other institutions in the UK and US, using examples from recent news.",
+   "question": "Assess the extent to which recent legislative actions in the US and the UK demonstrate the effectiveness of checks and balances on executive power.",
    "section": "ukgov | us",
-   "tip": "Structure your answer by comparing the UK Prime Minister’s reform proposals with the US President’s veto and the congressional override."
+   "tip": "Compare the US veto override with the UK’s parliamentary scrutiny of Lords reform, using specific examples."
   }
  },
  "refs": {
+  "7ad1b42f191f": {
+   "id": "7ad1b42f191f",
+   "title": "The Memo: Trump's Epstein veto exposes the limits of his grip on Republicans",
+   "link": "https://thehill.com/homenews/analysis/6289619-trump-rejects-epstein-disclosure-law/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-18T11:00:00Z"
+  },
   "e3cfcb7122cd": {
    "id": "e3cfcb7122cd",
    "title": "Three questions Andy Burnham must answer on Lords reform",
@@ -183,6 +188,15 @@
    "sourceName": "Institute for Government",
    "lean": "non-partisan",
    "date": "2026-12-18T12:59:09Z"
+  },
+  "1b6f14cc44ee": {
+   "id": "1b6f14cc44ee",
+   "title": "Badenoch's Office Told Tory Councils To Protest Funding Cuts By Refusing To Set Budgets",
+   "link": "https://www.politicshome.com/news/article/badenoch-office-told-tory-councils-protest-cuts-refusing-set-budgets",
+   "source": "politicshome",
+   "sourceName": "PoliticsHome",
+   "lean": "centre",
+   "date": "2026-12-18T12:40:00Z"
   },
   "852b7adf1b64": {
    "id": "852b7adf1b64",
@@ -193,32 +207,14 @@
    "lean": "centre-left",
    "date": "2026-12-18T10:51:33Z"
   },
-  "7ad1b42f191f": {
-   "id": "7ad1b42f191f",
-   "title": "The Memo: Trump's Epstein veto exposes the limits of his grip on Republicans",
-   "link": "https://thehill.com/homenews/analysis/6289619-trump-rejects-epstein-disclosure-law/",
-   "source": "thehill",
-   "sourceName": "The Hill",
+  "f21b1037aa76": {
+   "id": "f21b1037aa76",
+   "title": "The U.S. population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
+   "link": "https://www.pbs.org/newshour/politics/the-u-s-population-grew-at-the-slowest-rate-ever-recorded-amid-trumps-immigration-crackdown",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
    "lean": "centre",
-   "date": "2026-12-18T11:00:00Z"
-  },
-  "8478c0e8ab4b": {
-   "id": "8478c0e8ab4b",
-   "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-12-18T15:53:15Z"
-  },
-  "1b6f14cc44ee": {
-   "id": "1b6f14cc44ee",
-   "title": "Badenoch's Office Told Tory Councils To Protest Funding Cuts By Refusing To Set Budgets",
-   "link": "https://www.politicshome.com/news/article/badenoch-office-told-tory-councils-protest-cuts-refusing-set-budgets",
-   "source": "politicshome",
-   "sourceName": "PoliticsHome",
-   "lean": "centre",
-   "date": "2026-12-18T12:40:00Z"
+   "date": "2026-12-18T18:06:07Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
