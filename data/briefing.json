@@ -1,159 +1,244 @@
 {
- "generated_at": "2026-12-20T10:49:51Z",
+ "generated_at": "2026-12-20T16:09:29Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Parliamentary reform, Welsh party rifts and US Senate actions dominate",
-  "overview": "Britain debates House of Lords reform and internal Labour disagreements in Wales, while the US Senate moves on health care and mid‑term politics. These developments illustrate constitutional, party and policy dynamics in both systems.",
+  "headline": "UK and US political headlines focus on AI, devolution and legislative reforms",
+  "overview": "Today's news highlights the UK government’s attempt to manage AI risks while navigating a devolution dispute in Wales. In the US, Congress moves on college‑sports regulation and health‑care reform as the political landscape shifts ahead of the 2028 election.",
   "stories": [
    {
-    "title": "Welsh Labour split over devolution",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "Welsh Labour deputy leader Carolyn Harris said the party does not support further devolution to Wales, contradicting leader policies. The comment exposed internal disagreement on the party’s stance.",
-    "why_it_matters": "The case illustrates party cohesion and the role of internal pressure groups, linking to AQA topics on political parties and devolution.",
+    "title": "Prime Minister seeks source of briefing on king after Lords clash",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Downing Street is trying to identify who authored a briefing that criticised the monarch after a dispute in the House of Lords. Government sources said the briefing could damage the image of an ‘unelected monarch’.",
+    "why_it_matters": "The incident illustrates the tension between the executive and the constitutional monarchy, a key area of the AQA Constitution topic. It also raises questions about ministerial accountability and the role of the civil service.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Some Labour members believe maintaining the status quo avoids over‑centralising power."
+      "text": "The briefing was necessary to protect democratic norms by highlighting the monarch’s political interventions."
      },
      {
       "label": "Critics argue",
-      "text": "Devolution advocates claim the stance betrays Welsh voters seeking more autonomy."
-     },
-     {
-      "label": "From the left",
-      "text": "Progressive factions view the comment as a retreat from democratic empowerment."
-     }
-    ],
-    "key_term": {
-     "term": "Devolution",
-     "definition": "The statutory transfer of powers from the central UK government to regional administrations."
-    },
-    "exam_use": "Cite when discussing how party politics can shape devolution policy in a comparative essay on UK political parties.",
-    "sources": [
-     "79178be69d25"
-    ]
-   },
-   {
-    "title": "US Senate passes bipartisan health care bill",
-    "section": "us",
-    "topic": "congress",
-    "what_happened": "The Senate approved a health‑care package that increases price transparency, protects physician pay and reforms pharmaceutical practices. The vote occurred early on Sunday with bipartisan support.",
-    "why_it_matters": "The legislation demonstrates congressional law‑making and the role of bipartisan cooperation, relevant to AQA sections on the US Congress and policy making.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Proponents say the bill curbs excessive drug prices and improves patient choice."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents claim it does not go far enough to address systemic health‑care costs."
+      "text": "Leaking such a briefing undermines the neutrality of the Crown and could destabilise public confidence."
      },
      {
       "label": "From the right",
-      "text": "Conservatives praise the market‑based transparency measures."
+      "text": "The episode shows the dangers of unelected officials influencing public opinion about the monarchy."
      }
     ],
     "key_term": {
-     "term": "Bipartisanship",
-     "definition": "Cooperation between two major political parties to achieve legislative goals."
+     "term": "constitutional monarchy",
+     "definition": "A system where a hereditary monarch acts as head of state within the limits set by a constitution."
     },
-    "exam_use": "Reference when analysing how US legislative bodies can overcome partisanship to pass policy.",
+    "exam_use": "Use as evidence of executive‑monarchy relations when discussing the limits of royal power in an essay on the UK constitution.",
+    "sources": [
+     "d95d09007eb2"
+    ]
+   },
+   {
+    "title": "Welsh Labour deputy attacks former ministers in devolution row",
+    "section": "ukpol",
+    "topic": "devolution",
+    "what_happened": "Welsh Labour’s deputy leader accused former First Minister Mark Drakeford and other senior figures of being ‘tone‑deaf’ over a dispute about AI regulation. The criticism forms part of a wider debate on Welsh devolution powers.",
+    "why_it_matters": "The story touches on the distribution of powers between Westminster and the devolved administrations, a core part of the AQA Devolution topic. It also shows intra‑party conflict within a devolved government.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "The deputy’s stance highlights the need for Wales to have clearer authority over emerging technologies."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Accusing former leaders may damage party unity and distract from policy development."
+     },
+     {
+      "label": "From the left",
+      "text": "The critique reflects a progressive push for stronger regional control over AI ethics."
+     }
+    ],
+    "key_term": {
+     "term": "devolution",
+     "definition": "The statutory transfer of powers from the central government to regional bodies."
+    },
+    "exam_use": "Cite as a contemporary example of devolution tensions when evaluating the effectiveness of the UK’s multi‑level governance.",
+    "sources": [
+     "29bb4f837e76"
+    ]
+   },
+   {
+    "title": "Congress passes Protect College Sports Act",
+    "section": "us",
+    "topic": "congress",
+    "what_happened": "The House approved the Protect College Sports Act, a bipartisan bill responding to a 2025 legal settlement that changed college‑athlete compensation. The legislation now heads to the President for signature.",
+    "why_it_matters": "The act demonstrates Congress’s role in shaping policy through legislation, linking to the AQA topic on the US Constitution’s law‑making process. It also reflects bipartisan cooperation, relevant to the study of US party dynamics.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "The bill safeguards student‑athletes’ rights and ensures fair compensation."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opponents say it could commercialise college sport and undermine amateurism."
+     },
+     {
+      "label": "From the right",
+      "text": "The legislation is praised as a market‑based solution that respects states’ rights."
+     }
+    ],
+    "key_term": {
+     "term": "bicameralism",
+     "definition": "A legislative system with two separate chambers, such as the US House and Senate."
+    },
+    "exam_use": "Use to illustrate how Congress can enact policy despite partisan divides in an essay on US legislative behaviour.",
+    "sources": [
+     "918647688220"
+    ]
+   },
+   {
+    "title": "Kamala Harris weighs 2028 presidential comeback",
+    "section": "us",
+    "topic": "president",
+    "what_happened": "Former Vice President Kamala Harris publicly considered running for president in 2028, acknowledging challenges after her 2024 defeat. She highlighted the need to rebuild party support.",
+    "why_it_matters": "The story relates to the AQA focus on the presidency, electoral cycles and party leadership contests. It also shows how personal ambition interacts with party strategy.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Harris’s experience could revitalize the Democratic Party and broaden its appeal."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Her previous loss may signal limited electability in a national race."
+     },
+     {
+      "label": "From the left",
+      "text": "Her progressive platform could push the party further left on climate and social justice."
+     }
+    ],
+    "key_term": {
+     "term": "primary election",
+     "definition": "A preliminary election in which parties select their candidates for the general election."
+    },
+    "exam_use": "Reference when discussing the role of personal ambition and party dynamics in presidential elections.",
+    "sources": [
+     "e17fc6aa2269"
+    ]
+   },
+   {
+    "title": "Senate passes bipartisan health‑care transparency bill",
+    "section": "us",
+    "topic": "congress",
+    "what_happened": "The US Senate approved a health‑care package that improves price transparency, protects physician pay and reforms pharmacy middlemen practices. The vote occurred on a Saturday night session.",
+    "why_it_matters": "This illustrates congressional law‑making and the use of bipartisan coalitions, linking to the AQA study of US Congress functions and the policy‑making process.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "The bill will lower costs for patients and increase accountability in the health sector."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Industry groups warn it could increase administrative burdens and reduce innovation."
+     },
+     {
+      "label": "From the centre",
+      "text": "The legislation shows how compromise can produce policy gains even in a polarized environment."
+     }
+    ],
+    "key_term": {
+     "term": "bipartisanship",
+     "definition": "Cooperation between members of different political parties to achieve a common legislative goal."
+    },
+    "exam_use": "Use as a case study of bipartisan legislation when evaluating the effectiveness of the US Senate.",
     "sources": [
      "c5b4b1ca7305"
     ]
    },
    {
-    "title": "Vice President Vance faces hecklers at Turning Point USA",
-    "section": "us",
-    "topic": "us-elections",
-    "what_happened": "Vice President Mike Vance was interrupted by hecklers while speaking at a Turning Point USA event about the upcoming mid‑term elections and the Republican Party’s future. He continued his remarks despite the disruption.",
-    "why_it_matters": "The incident reflects the heightened political tension surrounding US mid‑terms, linking to AQA content on elections and voter behaviour.",
+    "title": "Prime Minister urges AI risk mitigation to unlock potential",
+    "section": "ideas",
+    "topic": "liberalism",
+    "what_happened": "The Prime Minister said Britain must “close down the risks” of artificial intelligence while allowing its benefits to flourish, linking AI policy to economic growth. The comment was made amid broader AI regulatory discussions.",
+    "why_it_matters": "The statement reflects liberal ideas of individual freedom balanced with state intervention to protect citizens, relevant to the AQA Liberalism topic. It also connects to contemporary debates on technology governance.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Republicans view Vance’s response as a sign of resilience under pressure."
+      "text": "Regulating AI safeguards civil liberties while promoting innovation, a liberal principle."
      },
      {
       "label": "Critics argue",
-      "text": "Progressives see the heckling as a legitimate protest against the administration."
+      "text": "Too much regulation could stifle entrepreneurship and free‑market dynamics."
      },
      {
-      "label": "From the left",
-      "text": "Left‑leaning commentators argue the event shows growing political polarization."
+      "label": "From the right",
+      "text": "Emphasising risk‑management aligns with a cautious approach to state power."
      }
     ],
     "key_term": {
-     "term": "Mid‑term elections",
-     "definition": "US elections held halfway through a president’s four‑year term, determining control of Congress."
+     "term": "liberalism",
+     "definition": "A political ideology that values individual liberty, limited government, and free markets."
     },
-    "exam_use": "Use to illustrate voter sentiment and campaign dynamics in an essay on US electoral politics.",
+    "exam_use": "Cite when discussing how liberal ideas shape contemporary policy on emerging technologies.",
     "sources": [
-     "c29bc0b881b1"
-    ]
-   },
-   {
-    "title": "Calls to scrap the House of Lords intensify",
-    "section": "ukgov",
-    "topic": "parliament",
-    "what_happened": "Opinion piece argues for abolishing the House of Lords without replacing it with a second chamber, criticizing the current first‑past‑the‑post system and party‑appointed peers. The author suggests a more democratic alternative.",
-    "why_it_matters": "The argument engages with AQA themes on parliamentary reform, the legitimacy of bicameralism and electoral systems.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Reform advocates claim removal would increase democratic accountability."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Traditionalists warn that losing a revising chamber could reduce legislative scrutiny."
-     },
-     {
-      "label": "From the left",
-      "text": "Left‑wing voices see the Lords as an undemocratic relic needing abolition."
-     }
-    ],
-    "key_term": {
-     "term": "Bicameralism",
-     "definition": "A legislature divided into two separate chambers, typically an upper and a lower house."
-    },
-    "exam_use": "Employ as evidence when debating the merits of a bicameral versus unicameral parliament in a UK politics essay.",
-    "sources": [
-     "1fe88d2a041a"
+     "4e3f6ef2c00a"
     ]
    }
   ],
   "compare": {
    "theme": "executives",
-   "uk": "The UK Prime Minister leads the executive but must work with the monarch and Parliament, as shown by the King’s comment on Lords reform.",
-   "us": "The US President heads the executive, with the Senate able to check power through legislation and confirmations, illustrated by the health‑care bill and Vance’s campaign role.",
-   "insight": "The contrast shows the UK’s blended constitutional monarchy limits executive autonomy, whereas the US’s separation of powers creates distinct checks by the legislature.",
+   "uk": "The UK Prime Minister is using public statements to shape AI policy, reflecting executive influence over emerging technology regulation.",
+   "us": "US Presidents rely on Congress to pass legislation like the Protect College Sports Act, showing a more constrained executive role.",
+   "insight": "The contrast shows the UK’s stronger presidential‑style executive authority in policy direction versus the US system of checks and balances that limits executive action.",
    "sources": [
-    "c5b4b1ca7305",
-    "c29bc0b881b1"
+    "d95d09007eb2",
+    "918647688220"
    ]
   },
   "ideas_lens": {
-   "ideology": "conservatism",
-   "text": "Conservative thinkers argue for preserving traditional institutions; the King’s intervention in Lords reform and Vance’s defence of Republican values both echo Burkean ideas of gradual change and respect for established order.",
+   "ideology": "liberalism",
+   "text": "The Prime Minister’s call to manage AI risks while fostering innovation mirrors liberalism’s emphasis on protecting individual freedoms through limited, targeted state intervention, echoing thinkers such as John Stuart Mill who advocated for balancing liberty with societal safety.",
    "sources": [
-    "c29bc0b881b1"
+    "4e3f6ef2c00a"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which constitutional arrangements limit the executive’s ability to enact reforms in the UK and the US.",
+   "question": "Assess the extent to which the executive can shape policy on emerging technologies in the UK and the US.",
    "section": "ukgov | us",
-   "tip": "Compare the UK monarch’s informal influence with the US Senate’s formal powers of oversight and confirmation."
+   "tip": "Compare the Prime Minister’s public AI strategy with the US President’s reliance on congressional legislation, using recent statements and bills as evidence."
   }
  },
  "refs": {
-  "79178be69d25": {
-   "id": "79178be69d25",
-   "title": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy",
-   "link": "https://www.bbc.co.uk/news/articles/cj20q0ldy3wro?at_medium=RSS&at_campaign=rss",
-   "source": "bbcwales",
-   "sourceName": "BBC Wales",
+  "d95d09007eb2": {
+   "id": "d95d09007eb2",
+   "title": "No 10 tries to find source of briefing against king in House of Lords row",
+   "link": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-20T11:07:07Z"
+  },
+  "29bb4f837e76": {
+   "id": "29bb4f837e76",
+   "title": "Welsh Labour deputy leader brands former ministers ‘tone deaf’ in extraordinary devolution row",
+   "link": "https://nation.cymru/news/welsh-labour-deputy-leader-brands-former-ministers-tone-deaf-in-extraordinary-devolution-row",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-20T11:00:39Z"
+  },
+  "918647688220": {
+   "id": "918647688220",
+   "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+   "link": "https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
    "lean": "centre",
-   "date": "2026-12-20T08:49:42Z"
+   "date": "2026-12-20T15:54:12Z"
+  },
+  "e17fc6aa2269": {
+   "id": "e17fc6aa2269",
+   "title": "Harris faces uphill battle as she weighs 2028 comeback",
+   "link": "https://thehill.com/homenews/campaign/6292091-harris-2028-comeback-polling-doubts/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-20T11:00:00Z"
   },
   "c5b4b1ca7305": {
    "id": "c5b4b1ca7305",
@@ -164,23 +249,14 @@
    "lean": "centre",
    "date": "2026-12-20T08:19:38Z"
   },
-  "c29bc0b881b1": {
-   "id": "c29bc0b881b1",
-   "title": "Vance confronts hecklers at Turning Point USA conference",
-   "link": "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-19T21:25:37Z"
-  },
-  "1fe88d2a041a": {
-   "id": "1fe88d2a041a",
-   "title": "Scrap the House of Lords – but don’t replace it with a Senate stuffed with party has-beens and no-hopers",
-   "link": "https://nation.cymru/opinion/scrap-the-house-of-lords-but-dont-replace-it-with-a-senate-stuffed-with-party-has-beens-and-no-hopers",
+  "4e3f6ef2c00a": {
+   "id": "4e3f6ef2c00a",
+   "title": "Andy Burnham keen to ‘close down’ AI risks in order to unlock its full potential",
+   "link": "https://nation.cymru/news/andy-burnham-keen-to-close-down-ai-risks-in-order-to-unlock-its-full-potential",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-19T20:15:09Z"
+   "date": "2026-12-20T13:00:31Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
