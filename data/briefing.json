@@ -1,263 +1,168 @@
 {
- "generated_at": "2026-12-19T23:52:02Z",
+ "generated_at": "2026-12-20T10:49:51Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Parliament reform, EU trade, US vetoes and constitutional clashes dominate",
-  "overview": "Britain debates House of Lords reform and Welsh input into EU talks while the US Congress overrode a Trump veto and faces a new constitutional dispute. Pressure groups and election rhetoric add further tension.",
+  "headline": "Parliamentary reform, Welsh party rifts and US Senate actions dominate",
+  "overview": "Britain debates House of Lords reform and internal Labour disagreements in Wales, while the US Senate moves on health care and mid‑term politics. These developments illustrate constitutional, party and policy dynamics in both systems.",
   "stories": [
    {
-    "title": "House of Lords reform proposal",
-    "section": "ukgov",
-    "topic": "parliament",
-    "what_happened": "Nation.Cymru published an opinion piece calling for the abolition of the House of Lords without replacing it with a partisan Senate. The article linked the reform to broader dissatisfaction with first‑past‑the‑post elections.",
-    "why_it_matters": "The piece touches on the AQA requirement to assess the structure and function of the UK constitution and the role of the upper chamber. It illustrates debates over democratic legitimacy and checks‑and‑balances.",
+    "title": "Welsh Labour split over devolution",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "Welsh Labour deputy leader Carolyn Harris said the party does not support further devolution to Wales, contradicting leader policies. The comment exposed internal disagreement on the party’s stance.",
+    "why_it_matters": "The case illustrates party cohesion and the role of internal pressure groups, linking to AQA topics on political parties and devolution.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "A reformed upper house could increase accountability and reflect modern democratic values."
+      "text": "Some Labour members believe maintaining the status quo avoids over‑centralising power."
      },
      {
       "label": "Critics argue",
-      "text": "A new Senate filled with party insiders might entrench patronage and reduce expertise."
+      "text": "Devolution advocates claim the stance betrays Welsh voters seeking more autonomy."
      },
      {
       "label": "From the left",
-      "text": "Abolishing the Lords could remove an unelected body that blocks progressive legislation."
-     }
-    ],
-    "key_term": {
-     "term": "Upper chamber",
-     "definition": "The second house of Parliament that reviews legislation passed by the Commons."
-    },
-    "exam_use": "Use as evidence in an essay on the strengths and weaknesses of the UK constitution’s bicameral system.",
-    "sources": [
-     "1fe88d2a041a"
-    ]
-   },
-   {
-    "title": "Welsh representation in EU agricultural talks",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "The Prime Minister announced that at least one of six new UK agricultural trade specialists will be Welsh, to work on EU negotiations. The pledge was reported by Nation.Cymru.",
-    "why_it_matters": "Shows the executive’s role in foreign policy and devolution, linking to AQA topics on the powers of the Prime Minister and the impact of devolution on UK‑EU relations.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Including Welsh expertise ensures regional interests are heard in trade deals."
-     },
-     {
-      "label": "Critics argue",
-      "text": "A single Welsh specialist may be tokenistic and insufficient for meaningful influence."
-     },
-     {
-      "label": "From the right",
-      "text": "The appointment demonstrates effective central coordination of trade policy."
+      "text": "Progressive factions view the comment as a retreat from democratic empowerment."
      }
     ],
     "key_term": {
      "term": "Devolution",
-     "definition": "The statutory transfer of powers from the UK Parliament to regional governments."
+     "definition": "The statutory transfer of powers from the central UK government to regional administrations."
     },
-    "exam_use": "Cite in a question comparing the executive’s handling of international negotiations with devolved responsibilities.",
+    "exam_use": "Cite when discussing how party politics can shape devolution policy in a comparative essay on UK political parties.",
     "sources": [
-     "ce3a0a1d2011",
-     "c82c941cd050"
+     "79178be69d25"
     ]
    },
    {
-    "title": "Congress overrides Trump veto on Epstein transparency",
+    "title": "US Senate passes bipartisan health care bill",
     "section": "us",
     "topic": "congress",
-    "what_happened": "The US House and Senate voted to override President Trump’s veto of the Epstein Files Transparency Act, passing the legislation despite his objections. Reported by NPR.",
-    "why_it_matters": "Illustrates the legislative check on presidential power, a key AQA focus on the US constitution’s separation of powers and the role of Congress.",
+    "what_happened": "The Senate approved a health‑care package that increases price transparency, protects physician pay and reforms pharmaceutical practices. The vote occurred early on Sunday with bipartisan support.",
+    "why_it_matters": "The legislation demonstrates congressional law‑making and the role of bipartisan cooperation, relevant to AQA sections on the US Congress and policy making.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The override protects transparency and congressional authority."
+      "text": "Proponents say the bill curbs excessive drug prices and improves patient choice."
      },
      {
       "label": "Critics argue",
-      "text": "The move disregards the President’s constitutional veto power."
-     },
-     {
-      "label": "From the left",
-      "text": "Congress acted to uphold accountability over elite misconduct."
-     }
-    ],
-    "key_term": {
-     "term": "Veto override",
-     "definition": "A two‑thirds majority in both chambers can overturn a presidential veto."
-    },
-    "exam_use": "Use as evidence in an essay evaluating the balance of power between the US executive and legislature.",
-    "sources": [
-     "6ab5237ba375"
-    ]
-   },
-   {
-    "title": "Potential constitutional clash over Epstein law",
-    "section": "us",
-    "topic": "us-constitution",
-    "what_happened": "President Trump and the Department of Justice signalled a willingness to challenge the Epstein Files Transparency Act in court, alleging constitutional issues. Reported by The Hill.",
-    "why_it_matters": "Highlights disputes over legislative authority versus executive interpretation of the Constitution, relevant to AQA topics on judicial review and separation of powers.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The administration defends executive discretion and checks legislative overreach."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Challenging the law could undermine congressional intent and transparency."
+      "text": "Opponents claim it does not go far enough to address systemic health‑care costs."
      },
      {
       "label": "From the right",
-      "text": "The case tests limits of presidential power under the Constitution."
+      "text": "Conservatives praise the market‑based transparency measures."
      }
     ],
     "key_term": {
-     "term": "Judicial review",
-     "definition": "The process by which courts assess the legality of legislative and executive actions."
+     "term": "Bipartisanship",
+     "definition": "Cooperation between two major political parties to achieve legislative goals."
     },
-    "exam_use": "Reference in a discussion of constitutional conflicts between branches of US government.",
+    "exam_use": "Reference when analysing how US legislative bodies can overcome partisanship to pass policy.",
     "sources": [
-     "df9ee4967275"
+     "c5b4b1ca7305"
     ]
    },
    {
-    "title": "Welsh countryside campaigners oppose wind farm plan",
-    "section": "ukpol",
-    "topic": "pressure",
-    "what_happened": "The Welsh Countryside Charity (CPRW) criticised a proposal to install 107 wind turbines in a designated beauty spot, citing environmental and visual impacts. Reported by Nation.Cymru.",
-    "why_it_matters": "Demonstrates how pressure groups influence policy and public opinion, a core AQA theme in UK politics on interest groups and environmental policy.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The turbines are essential for meeting renewable energy targets."
-     },
-     {
-      "label": "Critics argue",
-      "text": "The development threatens cherished landscapes and local tourism."
-     },
-     {
-      "label": "From the left",
-      "text": "Opposition reflects a need for greener policies that also respect communities."
-     }
-    ],
-    "key_term": {
-     "term": "Pressure group",
-     "definition": "An organised group that seeks to influence public policy without seeking office."
-    },
-    "exam_use": "Use as a case study when evaluating the impact of interest groups on environmental legislation.",
-    "sources": [
-     "e1b7087c0784"
-    ]
-   },
-   {
-    "title": "Vice President Vance confronts hecklers at Turning Point USA",
+    "title": "Vice President Vance faces hecklers at Turning Point USA",
     "section": "us",
     "topic": "us-elections",
-    "what_happened": "Vice President Mike Vance responded to hecklers during a speech at a Turning Point USA conference, defending the Republican Party’s mid‑term strategy. Reported by The Hill.",
-    "why_it_matters": "Shows how political leaders use public appearances to shape electoral narratives, linking to AQA topics on US elections and campaign tactics.",
+    "what_happened": "Vice President Mike Vance was interrupted by hecklers while speaking at a Turning Point USA event about the upcoming mid‑term elections and the Republican Party’s future. He continued his remarks despite the disruption.",
+    "why_it_matters": "The incident reflects the heightened political tension surrounding US mid‑terms, linking to AQA content on elections and voter behaviour.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Vance’s assertiveness energises the party base ahead of the midterms."
+      "text": "Republicans view Vance’s response as a sign of resilience under pressure."
      },
      {
       "label": "Critics argue",
-      "text": "The confrontation highlights deep political polarization."
+      "text": "Progressives see the heckling as a legitimate protest against the administration."
      },
      {
-      "label": "From the right",
-      "text": "Strong messaging is necessary to counter Democratic narratives."
+      "label": "From the left",
+      "text": "Left‑leaning commentators argue the event shows growing political polarization."
      }
     ],
     "key_term": {
-     "term": "Midterm elections",
-     "definition": "US congressional elections held halfway through a president’s four‑year term."
+     "term": "Mid‑term elections",
+     "definition": "US elections held halfway through a president’s four‑year term, determining control of Congress."
     },
-    "exam_use": "Cite when discussing the role of party leadership in influencing voter behaviour.",
+    "exam_use": "Use to illustrate voter sentiment and campaign dynamics in an essay on US electoral politics.",
     "sources": [
      "c29bc0b881b1"
+    ]
+   },
+   {
+    "title": "Calls to scrap the House of Lords intensify",
+    "section": "ukgov",
+    "topic": "parliament",
+    "what_happened": "Opinion piece argues for abolishing the House of Lords without replacing it with a second chamber, criticizing the current first‑past‑the‑post system and party‑appointed peers. The author suggests a more democratic alternative.",
+    "why_it_matters": "The argument engages with AQA themes on parliamentary reform, the legitimacy of bicameralism and electoral systems.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Reform advocates claim removal would increase democratic accountability."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Traditionalists warn that losing a revising chamber could reduce legislative scrutiny."
+     },
+     {
+      "label": "From the left",
+      "text": "Left‑wing voices see the Lords as an undemocratic relic needing abolition."
+     }
+    ],
+    "key_term": {
+     "term": "Bicameralism",
+     "definition": "A legislature divided into two separate chambers, typically an upper and a lower house."
+    },
+    "exam_use": "Employ as evidence when debating the merits of a bicameral versus unicameral parliament in a UK politics essay.",
+    "sources": [
+     "1fe88d2a041a"
     ]
    }
   ],
   "compare": {
    "theme": "executives",
-   "uk": "The UK Prime Minister can pledge specific regional representation in EU trade talks, reflecting executive discretion within a parliamentary system.",
-   "us": "The US President can veto legislation and challenge laws in court, illustrating a stronger separation of powers.",
-   "insight": "The contrast shows the UK executive’s reliance on parliamentary support versus the US executive’s constitutional checks, highlighting different balances of power.",
+   "uk": "The UK Prime Minister leads the executive but must work with the monarch and Parliament, as shown by the King’s comment on Lords reform.",
+   "us": "The US President heads the executive, with the Senate able to check power through legislation and confirmations, illustrated by the health‑care bill and Vance’s campaign role.",
+   "insight": "The contrast shows the UK’s blended constitutional monarchy limits executive autonomy, whereas the US’s separation of powers creates distinct checks by the legislature.",
    "sources": [
-    "ce3a0a1d2011",
-    "df9ee4967275"
+    "c5b4b1ca7305",
+    "c29bc0b881b1"
    ]
   },
   "ideas_lens": {
    "ideology": "conservatism",
-   "text": "The push to retain a traditional, unelected House of Lords aligns with conservative emphasis on gradual change and preserving established institutions, echoing Burke’s ideas on prudence and continuity.",
+   "text": "Conservative thinkers argue for preserving traditional institutions; the King’s intervention in Lords reform and Vance’s defence of Republican values both echo Burkean ideas of gradual change and respect for established order.",
    "sources": [
-    "1fe88d2a041a"
+    "c29bc0b881b1"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which the executive’s powers are checked by other branches of government in the UK and the US.",
+   "question": "Assess the extent to which constitutional arrangements limit the executive’s ability to enact reforms in the UK and the US.",
    "section": "ukgov | us",
-   "tip": "Compare the Prime Minister’s role in EU negotiations with the US President’s veto and judicial challenge, using recent examples."
+   "tip": "Compare the UK monarch’s informal influence with the US Senate’s formal powers of oversight and confirmation."
   }
  },
  "refs": {
-  "1fe88d2a041a": {
-   "id": "1fe88d2a041a",
-   "title": "Scrap the House of Lords – but don’t replace it with a Senate stuffed with party has-beens and no-hopers",
-   "link": "https://nation.cymru/opinion/scrap-the-house-of-lords-but-dont-replace-it-with-a-senate-stuffed-with-party-has-beens-and-no-hopers",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-19T20:15:09Z"
+  "79178be69d25": {
+   "id": "79178be69d25",
+   "title": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy",
+   "link": "https://www.bbc.co.uk/news/articles/cj20q0ldy3wro?at_medium=RSS&at_campaign=rss",
+   "source": "bbcwales",
+   "sourceName": "BBC Wales",
+   "lean": "centre",
+   "date": "2026-12-20T08:49:42Z"
   },
-  "ce3a0a1d2011": {
-   "id": "ce3a0a1d2011",
-   "title": "Prime Minister pledges Welsh representation in EU agricultural trade negotiations",
-   "link": "https://nation.cymru/news/prime-minister-pledges-welsh-representation-in-eu-agricultural-trade-negotiations",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-19T13:01:06Z"
-  },
-  "c82c941cd050": {
-   "id": "c82c941cd050",
-   "title": "Prime Minister pledges Welsh representation in EU agricultural trade negotiations",
-   "link": "https://nation.cymru/index.php/news/prime-minister-pledges-welsh-representation-in-eu-agricultural-trade-negotiations",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-19T13:01:06Z"
-  },
-  "6ab5237ba375": {
-   "id": "6ab5237ba375",
-   "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-12-19T12:37:24Z"
-  },
-  "df9ee4967275": {
-   "id": "df9ee4967275",
-   "title": "Trump, DOJ eye constitutional battle over Epstein law",
-   "link": "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/",
+  "c5b4b1ca7305": {
+   "id": "c5b4b1ca7305",
+   "title": "Senate passes bipartisan health care package",
+   "link": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-19T11:00:00Z"
-  },
-  "e1b7087c0784": {
-   "id": "e1b7087c0784",
-   "title": "Countryside campaigners blast plan that could see 107 wind turbines erected in beauty spot",
-   "link": "https://nation.cymru/news/countryside-campaigners-blast-plan-that-could-see-107-wind-turbines-erected-in-beauty-spot",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-18T19:52:00Z"
+   "date": "2026-12-20T08:19:38Z"
   },
   "c29bc0b881b1": {
    "id": "c29bc0b881b1",
@@ -267,6 +172,15 @@
    "sourceName": "The Hill",
    "lean": "centre",
    "date": "2026-12-19T21:25:37Z"
+  },
+  "1fe88d2a041a": {
+   "id": "1fe88d2a041a",
+   "title": "Scrap the House of Lords – but don’t replace it with a Senate stuffed with party has-beens and no-hopers",
+   "link": "https://nation.cymru/opinion/scrap-the-house-of-lords-but-dont-replace-it-with-a-senate-stuffed-with-party-has-beens-and-no-hopers",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-19T20:15:09Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
