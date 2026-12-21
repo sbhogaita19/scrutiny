@@ -1,206 +1,198 @@
 {
- "generated_at": "2026-12-21T00:23:29Z",
+ "generated_at": "2026-12-21T12:58:41Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Parliamentary reforms, devolution row and US congressional moves dominate",
-  "overview": "Britain sees debate over the House of Lords and Welsh devolution, while US Congress pushes legislation on college sports, spy powers and GAO leadership. Both sides feature sharp partisan splits.",
+  "headline": "UK cabinet rift, US Senate moves, and looming democratic risks",
+  "overview": "The UK Prime Minister is angry over unauthorised briefings about the King, while US Senate actions on nominees and ethics rules dominate headlines. A Guardian study warns that economic pessimism could threaten UK democracy.",
   "stories": [
    {
-    "title": "Peers resist Lords reform",
+    "title": "Prime Minister upset over briefings on the King",
     "section": "ukgov",
-    "topic": "parliament",
-    "what_happened": "Labour peers have voiced opposition to Prime Minister Andy Burnham's proposal to abolish the House of Lords. They argue the plan lacks detail and may not be the government's priority.",
-    "why_it_matters": "The issue tests the government's ability to change the constitution without a written document, a key AQA topic. It also highlights the balance of power between the executive and the upper chamber.",
+    "topic": "pm-cabinet",
+    "what_happened": "The Prime Minister said he was \"very upset\" about unauthorised government briefings that criticised King Charles, according to a report from Nation.Cymru. The briefings were said to come from a senior source within No 10.",
+    "why_it_matters": "The episode highlights the tension between the executive and the monarchy, a key issue in the UK constitution. It also raises questions about ministerial responsibility and the control of information.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Burnham's team says scrapping the Lords will modernise the legislature and increase democratic legitimacy."
+      "text": "Supporters of the Prime Minister say the briefings undermine the constitutional neutrality of the Crown and must be stopped."
      },
      {
       "label": "Critics argue",
-      "text": "Opposing peers claim the move threatens scrutiny of legislation and could concentrate power in the Commons."
+      "text": "Critics claim the government is trying to silence legitimate scrutiny of the monarchy."
      },
      {
+      "label": "From the right",
+      "text": "Right‑leaning commentators stress the importance of respecting the historic role of the monarch."
+     }
+    ],
+    "key_term": {
+     "term": "constitutional monarchy",
+     "definition": "A system where a monarch is head of state but powers are limited by a constitution."
+    },
+    "exam_use": "Use as evidence in an essay on the balance of power between the executive and the Crown in the UK constitution.",
+    "sources": [
+     "ee46c3f3c88c"
+    ]
+   },
+   {
+    "title": "Labour MP warns against Lords abolition",
+    "section": "ukpol",
+    "topic": "parliament",
+    "what_happened": "Labour MP Karl Turner cautioned Andy Burnham that abolishing the House of Lords could have unintended consequences. The comment was published by PoliticsHome.",
+    "why_it_matters": "The debate touches on the structure of the UK legislature and the role of the upper chamber in revising legislation, a core A‑level topic. It also reflects party positions on constitutional reform.",
+    "perspectives": [
+     {
       "label": "From the left",
-      "text": "Many Labour members fear the reform could be used to push through a Conservative agenda without adequate checks."
+      "text": "Labour members argue the Lords provide essential scrutiny and should be reformed, not removed."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservative supporters claim the Lords are an outdated, undemocratic institution."
+     },
+     {
+      "label": "Supporters argue",
+      "text": "Proponents of abolition say a unicameral system would be more democratic and efficient."
      }
     ],
     "key_term": {
      "term": "bicameralism",
-     "definition": "A system of government with two legislative chambers."
+     "definition": "A legislature with two separate chambers, typically an upper and a lower house."
     },
-    "exam_use": "Use as evidence in an essay on constitutional reform and the challenges of altering the UK’s uncodified constitution.",
+    "exam_use": "Cite in a comparative essay on the advantages and disadvantages of bicameral versus unicameral parliaments.",
     "sources": [
-     "cf0bed9e9690"
+     "63db1a9caa2b"
     ]
    },
    {
-    "title": "Tories and Reform demand probe over royal briefings",
-    "section": "ukpol",
-    "topic": "devolution",
-    "what_happened": "Opposition parties have written to the UK Government requesting an investigation into unauthorised briefings about the King. They allege a breach of protocol.",
-    "why_it_matters": "The case illustrates tensions between central government and devolved institutions, relevant to the AQA devolution topic. It also shows how pressure groups can influence political accountability.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The parties claim transparency is essential for public trust in the monarchy."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Government officials say the briefings were routine and not a breach of devolution powers."
-     },
-     {
-      "label": "From the right",
-      "text": "Some conservatives view the inquiry as a politically motivated attack on the Crown."
-     }
-    ],
-    "key_term": {
-     "term": "devolution",
-     "definition": "The statutory granting of powers from the central government to regional bodies."
-    },
-    "exam_use": "Cite in a discussion of how devolution can create conflicts over authority between Westminster and regional governments.",
-    "sources": [
-     "5bf3f49e1ec8"
-    ]
-   },
-   {
-    "title": "Congress passes college sports overhaul",
+    "title": "US Senate blocks Trump’s GAO pick",
     "section": "us",
-    "topic": "congress",
-    "what_happened": "The US House and Senate approved the Protect College Sports Act, a bipartisan bill reforming college athletics governance. The bill now heads to President Trump for signature.",
-    "why_it_matters": "The legislation shows how Congress can respond to public pressure on higher‑education policy, linking to the AQA topic on US legislative processes and interest groups.",
+    "topic": "us-parties",
+    "what_happened": "The Senate refused to confirm Eric Ueland as comptroller general of the Government Accountability Office after Democrats opposed the nomination. PBS NewsHour reported the vote.",
+    "why_it_matters": "The case illustrates the Senate’s advice‑and‑consent role in appointments, a key feature of the US executive‑legislative relationship. It also shows partisan conflict over oversight institutions.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Proponents say the act will protect student‑athletes’ rights and ensure fair competition."
+      "label": "Democrats argue",
+      "text": "Democrats say the nominee would weaken the GAO’s independence."
      },
      {
-      "label": "Critics argue",
-      "text": "Opponents warn it could increase federal control over universities and reduce institutional autonomy."
+      "label": "Republicans argue",
+      "text": "Republicans contend the rejection is a partisan power grab."
      },
      {
       "label": "From the left",
-      "text": "Progressive groups view it as a step toward greater athlete compensation."
-     }
-    ],
-    "key_term": {
-     "term": "interest group",
-     "definition": "An organised group that seeks to influence public policy."
-    },
-    "exam_use": "Use as a case study of congressional action driven by bipartisan cooperation and lobbying.",
-    "sources": [
-     "918647688220"
-    ]
-   },
-   {
-    "title": "Senate blocks Trump’s GAO nominee",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "The Senate rejected Eric Ueland as comptroller general of the Government Accountability Office after Democrats opposed the pick, citing concerns over agency independence. A retiring Republican senator also voted against him.",
-    "why_it_matters": "The vote highlights the Senate’s advice‑and‑consent role and partisan checks on executive appointments, a core AQA theme on US checks and balances.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Democrats say the rejection protects the GAO’s watchdog function from political interference."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Republicans argue the decision is a partisan move that undermines the President’s right to appoint."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservatives view the block as an overreach by the opposition party."
+      "text": "Progressive commentators view the move as protecting accountability."
      }
     ],
     "key_term": {
      "term": "advice and consent",
-     "definition": "The Senate’s constitutional power to approve presidential appointments."
+     "definition": "The Senate’s constitutional power to approve or reject presidential nominations."
     },
-    "exam_use": "Reference in an essay on the separation of powers and the role of the Senate in checking the executive.",
+    "exam_use": "Use as evidence when discussing checks and balances between the US President and Congress.",
     "sources": [
      "70e345e9f339"
     ]
    },
    {
-    "title": "Temporary extension of US spy powers approved",
+    "title": "Senate adopts new sexual‑relations rule for staff",
     "section": "us",
-    "topic": "us-courts",
-    "what_happened": "Congress gave final approval to extend a surveillance tool used for national security for a limited period. Supporters argue it is essential, while critics demand stronger privacy safeguards.",
-    "why_it_matters": "The measure illustrates the tension between security and civil liberties, linking to AQA topics on the US courts and constitutional rights.",
+    "topic": "us-parties",
+    "what_happened": "Senators Katie Britt and Adam Schiff introduced a rule banning sexual relationships between senators and their staff, which the Senate approved before adjourning. PBS NewsHour covered the change.",
+    "why_it_matters": "The rule reflects how internal Senate ethics are governed, linking to the broader theme of institutional accountability. It also shows bipartisan cooperation on workplace standards.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Lawmakers claim the extension is vital for counter‑terrorism and protecting citizens."
+      "text": "Supporters say the rule protects staff from abuse of power."
      },
      {
       "label": "Critics argue",
-      "text": "Civil‑liberty groups warn it threatens privacy and lacks adequate oversight."
+      "text": "Critics warn it could be difficult to enforce and may intrude on personal freedoms."
      },
      {
-      "label": "From the left",
-      "text": "Progressives see it as an overreach of government surveillance powers."
+      "label": "From the right",
+      "text": "Conservative voices stress the need for clear moral standards in government."
      }
     ],
     "key_term": {
-     "term": "civil liberties",
-     "definition": "Individual rights protected from government interference."
+     "term": "ethics rule",
+     "definition": "A regulation that sets standards of conduct for public officials."
     },
-    "exam_use": "Use as evidence when discussing the balance between security and liberty in US constitutional law.",
+    "exam_use": "Reference in an essay on how US legislative bodies maintain internal discipline and ethical standards.",
     "sources": [
-     "fe9ceb87bd78"
+     "64de612c30a6"
+    ]
+   },
+   {
+    "title": "Study links economic gloom to democratic risk in UK",
+    "section": "ukpol",
+    "topic": "democracy",
+    "what_happened": "Researchers reported that a bleak economic outlook could increase support for authoritarian leaders if the Prime Minister’s ten‑year plan fails, according to The Guardian. The study surveyed public mood across the UK.",
+    "why_it_matters": "The findings connect economic conditions with voter behaviour, a central issue in the A‑level study of democracy and participation. They also raise concerns about political stability.",
+    "perspectives": [
+     {
+      "label": "From the left",
+      "text": "Left‑leaning analysts argue the government must address inequality to protect democracy."
+     },
+     {
+      "label": "From the right",
+      "text": "Right‑wing commentators claim strong leadership can restore confidence."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Critics warn the study may overstate the link between economics and authoritarianism."
+     }
+    ],
+    "key_term": {
+     "term": "political legitimacy",
+     "definition": "The right of a government to rule, based on public acceptance and consent."
+    },
+    "exam_use": "Use as contemporary evidence in a discussion of factors that threaten democratic stability.",
+    "sources": [
+     "3529bae93fba"
     ]
    }
   ],
   "compare": {
    "theme": "executives",
-   "uk": "Burnham’s push to reform the House of Lords shows the UK Prime Minister’s ability to propose constitutional change, but it requires parliamentary support and faces institutional resistance.",
-   "us": "Vice‑President Vance’s confrontation with hecklers at a conservative conference illustrates the US executive’s public visibility and the limits of authority compared with the President’s formal powers.",
-   "insight": "The contrast reveals that UK executive power is exercised through parliamentary mechanisms, whereas US executives operate in a highly personalised, media‑driven arena.",
+   "uk": "The UK Prime Minister’s authority is limited by constitutional conventions and the need to maintain good relations with the monarchy, as seen in the recent briefing dispute.",
+   "us": "The US President’s power is checked by the Senate’s advice‑and‑consent role, illustrated by the rejection of a GAO nominee.",
+   "insight": "Both systems show that executives are constrained by other institutions, but the UK relies on unwritten conventions while the US uses explicit constitutional checks.",
    "sources": [
-    "cf0bed9e9690",
-    "41b01f79cffc"
+    "ee46c3f3c88c",
+    "70e345e9f339"
    ]
   },
   "ideas_lens": {
-   "ideology": "liberalism",
-   "text": "The debate over extending US spy powers pits liberal ideas of individual freedom and limited government against arguments for state security, echoing John Stuart Mill’s harm principle that liberty may be curtailed only to prevent harm to others.",
+   "ideology": "conservatism",
+   "text": "Conservatives stress the importance of preserving traditional institutions like the monarchy and the House of Lords, arguing they provide stability—a view echoed in the Prime Minister’s reaction to the briefings and Labour’s caution on Lords reform.",
    "sources": [
-    "fe9ceb87bd78"
+    "ee46c3f3c88c",
+    "63db1a9caa2b"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which recent legislative actions in the UK and US demonstrate the effectiveness of checks and balances on executive power.",
+   "question": "Assess the extent to which institutional checks limit the power of the executive in the UK and the US.",
    "section": "ukgov | us",
-   "tip": "Structure your answer by comparing the UK parliamentary scrutiny of Lords reform with the US Senate’s role in confirming appointments and overseeing surveillance legislation."
+   "tip": "Compare the Prime Minister’s constitutional constraints with the US Senate’s advice‑and‑consent role, using recent news examples."
   }
  },
  "refs": {
-  "cf0bed9e9690": {
-   "id": "cf0bed9e9690",
-   "title": "Labour peers push back on Burnham plan to scrap House of Lords",
-   "link": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-12-20T18:13:58Z"
-  },
-  "5bf3f49e1ec8": {
-   "id": "5bf3f49e1ec8",
-   "title": "Tories and Reform pressure UK Government over unauthorised briefings against King",
-   "link": "https://nation.cymru/news/tories-and-reform-pressure-uk-government-over-unauthorised-briefings-against-king",
+  "ee46c3f3c88c": {
+   "id": "ee46c3f3c88c",
+   "title": "Burnham ‘very upset’ over unauthorised briefings against the King – Rayner",
+   "link": "https://nation.cymru/news/burnham-very-upset-over-unauthorised-briefings-against-the-king-rayner",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-20T17:30:05Z"
+   "date": "2026-12-21T10:15:40Z"
   },
-  "918647688220": {
-   "id": "918647688220",
-   "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-   "link": "https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
+  "63db1a9caa2b": {
+   "id": "63db1a9caa2b",
+   "title": "\"Be Careful What You Wish For\" On Lords Abolition, Labour MP Warns Burnham",
+   "link": "https://www.politicshome.com/news/article/be-careful-what-you-wish-for-lords-reform-turner-tells-burnham",
+   "source": "politicshome",
+   "sourceName": "PoliticsHome",
    "lean": "centre",
-   "date": "2026-12-20T15:54:12Z"
+   "date": "2026-12-21T11:05:00Z"
   },
   "70e345e9f339": {
    "id": "70e345e9f339",
@@ -211,23 +203,23 @@
    "lean": "centre",
    "date": "2026-12-20T17:52:20Z"
   },
-  "fe9ceb87bd78": {
-   "id": "fe9ceb87bd78",
-   "title": "U.S. spy powers set for temporary extension as Congress gives final approval",
-   "link": "https://www.pbs.org/newshour/politics/u-s-spy-powers-set-for-temporary-extension-as-congress-gives-final-approval",
+  "64de612c30a6": {
+   "id": "64de612c30a6",
+   "title": "A new rule bans sexual relations between U.S. senators and staff",
+   "link": "https://www.pbs.org/newshour/politics/a-new-rule-bans-sexual-relations-between-u-s-senators-and-staff",
    "source": "pbs",
    "sourceName": "PBS NewsHour",
    "lean": "centre",
-   "date": "2026-12-20T16:41:46Z"
+   "date": "2026-12-20T17:35:39Z"
   },
-  "41b01f79cffc": {
-   "id": "41b01f79cffc",
-   "title": "Vance calls out hecklers as he's booed at conservative conference",
-   "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "source": "bbcus",
-   "sourceName": "BBC News (US)",
-   "lean": "centre",
-   "date": "2026-12-20T15:29:13Z"
+  "3529bae93fba": {
+   "id": "3529bae93fba",
+   "title": "Lack of economic hope in UK puts democracy at risk, study finds",
+   "link": "https://www.theguardian.com/politics/2026/dec/21/lack-of-economic-hope-uk-democracy-risk-study",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-21T10:30:26Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
