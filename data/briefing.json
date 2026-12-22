@@ -1,195 +1,209 @@
 {
- "generated_at": "2026-12-22T12:41:55Z",
+ "generated_at": "2026-12-22T19:55:05Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "US Democrats block Red Cross sale; UK debates Lords and phone guidance",
-  "overview": "Today the US Senate sees Democrats move to stop a controversial property deal linked to former President Trump, while in the UK Labour warns against abolishing the House of Lords and the Prime Minister likens child phone use to smoking. Both debates highlight tensions between reform ambitions and institutional checks.",
+  "headline": "Parliamentary reforms, budget talks and US political moves dominate headlines",
+  "overview": "Today's news covers UK constitutional debates over the House of Lords, a broken budget in Northern Ireland, and US actions on a historic building sale and diversity office revival. These stories illustrate key A‑level concepts of devolution, executive power and party politics.",
   "stories": [
    {
-    "title": "Democrats move to block Red Cross HQ sale to Trump foundation",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "Democrats in the Senate announced they will introduce legislation to prevent the sale of the American Red Cross headquarters to a foundation linked to former President Trump. The sale price is reported to be a quarter of the property's market value, though a US government agency says all laws were followed.",
-    "why_it_matters": "The case illustrates how party politics can shape policy outcomes and raises questions about the role of government oversight in private transactions, a key theme in A-level US Politics. It also touches on constitutional checks on executive influence over public assets.",
+    "title": "Labour MP cautions against Lords abolition",
+    "section": "ukgov",
+    "topic": "parliament",
+    "what_happened": "Labour MP Karl Turner warned Andy Burnham that abolishing the House of Lords could have unintended consequences. The comment followed Burnham's recent proposal to scrap the upper chamber.",
+    "why_it_matters": "The debate highlights the constitutional role of the UK Parliament's bicameral structure and arguments over checks and balances. It links to AQA's study of the constitution and the purpose of the Lords.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Democrats say the sale would reward a former president with a lucrative asset and undermine public trust."
+      "text": "Proponents say the Lords is unelected and undemocratic, so its removal would modernise Parliament."
      },
      {
       "label": "Critics argue",
-      "text": "Republicans claim the deal follows legal procedures and that interference would set a dangerous precedent for government overreach."
-     }
-    ],
-    "key_term": {
-     "term": "legislative oversight",
-     "definition": "Parliamentary scrutiny of executive actions to ensure legality and accountability."
-    },
-    "exam_use": "Use as evidence in an essay on how party competition influences policy making in the US Congress.",
-    "sources": [
-     "971764b4e0b4"
-    ]
-   },
-   {
-    "title": "Labour MP warns Burnham on Lords abolition plan",
-    "section": "ukpol",
-    "topic": "parliament",
-    "what_happened": "Labour MP Karl Turner cautioned Mayor Andy Burnham that abolishing the House of Lords could have unintended consequences. The comment was made during a debate on constitutional reform.",
-    "why_it_matters": "The debate highlights the tension between reformist agendas and the principle of checks and balances within the UK Parliament, a core AQA topic on the structure of government.",
-    "perspectives": [
-     {
-      "label": "From the left",
-      "text": "Labour argues the Lords provide essential scrutiny of legislation and should be reformed, not removed."
+      "text": "Opponents warn that abolishing the Lords would eliminate a revising chamber that scrutinises legislation."
      },
      {
-      "label": "From the right",
-      "text": "Conservative supporters claim the Lords are an outdated, undemocratic institution that hampers efficient law‑making."
+      "label": "From the left",
+      "text": "Labour MPs often view the Lords as a barrier to progressive reform."
      }
     ],
     "key_term": {
      "term": "bicameralism",
-     "definition": "A legislature with two separate chambers, such as the Commons and the Lords."
+     "definition": "A system where the legislature has two separate chambers."
     },
-    "exam_use": "Cite in an essay comparing the advantages and disadvantages of a bicameral system.",
+    "exam_use": "Use as evidence in an essay on the advantages and disadvantages of a bicameral parliament.",
     "sources": [
      "63db1a9caa2b"
     ]
    },
    {
-    "title": "PM Burnham likens child phone use to cigarettes",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Prime Minister Andy Burnham said on a parenting podcast that allowing children to have mobile phones is comparable to giving them cigarettes, and promised clear guidance for parents.",
-    "why_it_matters": "The statement shows how the executive can shape public policy and social behaviour, linking to AQA concepts of ministerial responsibility and policy formulation.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Public health advocates say the comparison highlights real risks of screen addiction."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Libertarians contend the government is over‑reaching into family decisions."
-     }
-    ],
-    "key_term": {
-     "term": "ministerial guidance",
-     "definition": "Advice issued by the government to influence public behaviour without creating law."
-    },
-    "exam_use": "Use as a case study of executive influence on social policy in a UK Government essay.",
-    "sources": [
-     "561a742f4f53"
-    ]
-   },
-   {
-    "title": "Mike Johnson reflects on House Speaker legacy amid GOP losses",
-    "section": "us",
-    "topic": "congress",
-    "what_happened": "Former House Speaker Mike Johnson discussed his tenure and the Republican Party’s midterm setbacks in a PBS interview. He noted his rise from an unexpected candidacy to speaker and the challenges faced by the GOP.",
-    "why_it_matters": "Johnson’s experience illustrates the dynamics of party leadership and legislative agenda‑setting in the US Congress, relevant to AQA topics on congressional power and party politics.",
-    "perspectives": [
-     {
-      "label": "From the right",
-      "text": "Republicans view Johnson’s speakership as a defence of conservative priorities despite losses."
-     },
-     {
-      "label": "From the left",
-      "text": "Democrats argue his tenure exemplified partisan obstruction of bipartisan legislation."
-     }
-    ],
-    "key_term": {
-     "term": "party leadership",
-     "definition": "The role of elected officials in directing party strategy and legislative priorities."
-    },
-    "exam_use": "Reference when discussing how party leadership affects congressional effectiveness.",
-    "sources": [
-     "578f67eb334f"
-    ]
-   },
-   {
-    "title": "Digital network upgrade completed across Wales schools and hospitals",
+    "title": "Northern Ireland budget deadlock resolved",
     "section": "ukgov",
     "topic": "devolution",
-    "what_happened": "A multi‑million‑pound project to upgrade digital infrastructure for Welsh schools, hospitals and emergency services has been finished, according to Nation.Cymru. The upgrade aims to improve connectivity and service delivery.",
-    "why_it_matters": "The story shows how devolved administrations can implement policy in areas like education and health, illustrating the principle of devolution in the UK political system.",
+    "what_happened": "Stormont ministers reached an agreement to pass a budget after months of stalemate. The deal gave parties more time to negotiate remaining policy issues.",
+    "why_it_matters": "The story illustrates how devolution creates shared executive responsibility and the challenges of power‑sharing in the UK. It connects to the AQA focus on devolution and executive functions.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Welsh Labour praises the upgrade as evidence of effective devolved governance."
+      "text": "Unionists say the agreement shows the devolution model can work with compromise."
      },
      {
       "label": "Critics argue",
-      "text": "Opposition parties warn the project may have overruns and question its long‑term sustainability."
-     }
-    ],
-    "key_term": {
-     "term": "devolution",
-     "definition": "The statutory transfer of powers from the central UK government to regional bodies."
-    },
-    "exam_use": "Use as evidence of devolved policy action in an essay on the benefits and challenges of devolution.",
-    "sources": [
-     "daba247f59ee"
-    ]
-   },
-   {
-    "title": "US midterm wins reshape 2028 swing state map",
-    "section": "us",
-    "topic": "us-elections",
-    "what_happened": "NPR reported that Democratic victories in traditionally Republican states during recent midterms have expanded the number of potential swing states for the 2028 presidential election. Analysts suggest the political landscape is shifting.",
-    "why_it_matters": "The changing swing‑state map demonstrates how electoral dynamics can alter party strategies, a key concept in the AQA study of US elections and party competition.",
-    "perspectives": [
-     {
-      "label": "From the left",
-      "text": "Democrats see the results as evidence of growing support for progressive policies."
+      "text": "Nationalists claim the delay exposed flaws in the power‑sharing arrangement."
      },
      {
       "label": "From the right",
-      "text": "Republicans warn that demographic changes could threaten traditional voting blocs."
+      "text": "Conservative commentators view the settlement as a success of fiscal prudence."
      }
     ],
     "key_term": {
-     "term": "swing state",
-     "definition": "A state where neither major party has a secure majority, making it pivotal in elections."
+     "term": "power‑sharing",
+     "definition": "An arrangement where different parties share executive authority."
     },
-    "exam_use": "Cite when analysing how demographic shifts influence electoral strategy in a US Politics essay.",
+    "exam_use": "Cite as a case study of devolution's impact on budgetary governance in an essay on the effectiveness of devolved institutions.",
     "sources": [
-     "1cabacdf72ae"
+     "b1ab4cab5b62"
+    ]
+   },
+   {
+    "title": "Welsh minister threatens to name‑and‑shame developers",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Welsh minister Mark Mansfield said developers failing fire‑safety repairs by year‑end will be publicly named. The policy aims to enforce compliance on apartment blocks.",
+    "why_it_matters": "This reflects executive use of regulatory power to protect public safety, linking to AQA topics on the role of the cabinet and ministerial accountability.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Housing advocates say public naming will pressure firms to act quickly."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Industry groups warn it could damage reputations before due process."
+     },
+     {
+      "label": "From the left",
+      "text": "Labour supporters view it as necessary state intervention for safety."
+     }
+    ],
+    "key_term": {
+     "term": "regulatory enforcement",
+     "definition": "Government action to ensure compliance with laws and standards."
+    },
+    "exam_use": "Use to illustrate how the Welsh Executive can employ enforcement tools in an essay on ministerial powers.",
+    "sources": [
+     "a620e079206d"
+    ]
+   },
+   {
+    "title": "Trump sells historic building for library foundation",
+    "section": "us",
+    "topic": "us-constitution",
+    "what_happened": "Former President Donald Trump confirmed a deal to sell a historic building near the White House to his library foundation for $25 million. Critics say the price is far below market value.",
+    "why_it_matters": "The transaction raises questions about presidential use of public assets and the legal limits of executive authority, relevant to the AQA study of the US Constitution and separation of powers.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "The administration says the sale complied with all legal requirements."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opponents claim the deal exploits public property for private gain."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservative voices defend the president’s right to manage his legacy."
+     }
+    ],
+    "key_term": {
+     "term": "executive privilege",
+     "definition": "The right of the president to keep certain communications confidential."
+    },
+    "exam_use": "Reference in an essay evaluating limits on presidential power under the US Constitution.",
+    "sources": [
+     "971764b4e0b4"
+    ]
+   },
+   {
+    "title": "Democrats plan to revive Office of Diversity and Inclusion",
+    "section": "us",
+    "topic": "us-parties",
+    "what_happened": "House Democrats announced a proposal to restore the Office of Diversity and Inclusion if they regain a congressional majority. The office had been eliminated by the previous Republican leadership.",
+    "why_it_matters": "The move demonstrates how party control shapes institutional structures within Congress, tying into AQA content on US party politics and legislative organization.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Democrats say the office promotes equity and better representation."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Republicans view it as unnecessary bureaucracy and partisan."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressive groups welcome the focus on inclusion."
+     }
+    ],
+    "key_term": {
+     "term": "institutional reform",
+     "definition": "Changes made to the structure or function of a governmental body."
+    },
+    "exam_use": "Use as evidence of how party shifts can lead to institutional changes in a comparative essay on US legislative politics.",
+    "sources": [
+     "fa997ae9ba8d"
+    ]
+   },
+   {
+    "title": "Judge orders release of ICE‑detained woman in Seattle",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "A federal judge ordered the release of a woman arrested by ICE on a Seattle airport jet bridge after video evidence sparked public outcry. The ruling came following a habeas corpus petition.",
+    "why_it_matters": "The case highlights judicial oversight of immigration enforcement and civil‑rights protections, linking to AQA topics on the US courts and civil liberties.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Civil‑rights groups say the decision upholds constitutional protections."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Immigration officials claim the release undermines enforcement."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressive advocates view the ruling as a victory for due process."
+     }
+    ],
+    "key_term": {
+     "term": "habeas corpus",
+     "definition": "A legal action requiring a person under arrest to be brought before a judge."
+    },
+    "exam_use": "Cite in an essay on the role of the judiciary in protecting individual rights in the US.",
+    "sources": [
+     "90204cbd0e4e"
     ]
    }
   ],
   "compare": {
-   "theme": "executives",
-   "uk": "The UK Prime Minister uses ministerial guidance to influence social behaviour, as seen in Burnham’s phone advice, reflecting executive soft power within a parliamentary system.",
-   "us": "In the US, the President’s personal business interests, such as Trump’s Red Cross sale, trigger legislative action, showing executive influence through formal checks by Congress.",
-   "insight": "The contrast shows the UK relies on persuasive guidance, while the US system emphasizes formal legislative oversight of executive actions.",
+   "theme": "elections",
+   "uk": "The UK saw local election controversy with a councillor charged over false nomination papers, highlighting strict electoral regulations.",
+   "us": "US midterm gains in traditionally red states have prompted parties to reassess swing‑state strategies ahead of the 2028 presidential election.",
+   "insight": "Both systems show how electoral outcomes can reshape party tactics, but the UK focuses on legal compliance while the US emphasizes demographic shifts.",
    "sources": [
-    "561a742f4f53",
-    "971764b4e0b4"
+    "22d3e5d61b66",
+    "1cabacdf72ae"
    ]
   },
   "ideas_lens": {
-   "ideology": "liberalism",
-   "text": "Liberalism’s emphasis on individual freedom underpins both Burnham’s call for parental choice on phone use and the US Democrats’ push to block a sale they view as a misuse of power, echoing thinkers like John Stuart Mill on limiting state and elite influence.",
+   "ideology": "conservatism",
+   "text": "Trump’s building sale reflects a conservative emphasis on private ownership and limited government intervention in property matters, echoing ideas from thinkers like Edmund Burke about preserving tradition through private stewardship.",
    "sources": [
-    "561a742f4f53",
     "971764b4e0b4"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which executive actions are checked by other political institutions in the UK and the US.",
-   "section": "ukgov | us",
-   "tip": "Compare the UK Prime Minister’s use of guidance with US legislative attempts to block a presidential‑linked property deal, focusing on institutional checks and balances."
+   "question": "Assess the extent to which party control influences institutional reforms in the US Congress and the UK Parliament.",
+   "section": "us | ukgov",
+   "tip": "Compare the Democrats’ plan to revive the Office of Diversity and Inclusion with Labour’s proposal to abolish the House of Lords, evaluating motivations and constraints."
   }
  },
  "refs": {
-  "971764b4e0b4": {
-   "id": "971764b4e0b4",
-   "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "bbcus",
-   "sourceName": "BBC News (US)",
-   "lean": "centre",
-   "date": "2026-12-22T12:33:53Z"
-  },
   "63db1a9caa2b": {
    "id": "63db1a9caa2b",
    "title": "\"Be Careful What You Wish For\" On Lords Abolition, Labour MP Warns Burnham",
@@ -199,32 +213,59 @@
    "lean": "centre",
    "date": "2026-12-21T11:05:00Z"
   },
-  "561a742f4f53": {
-   "id": "561a742f4f53",
-   "title": "Burnham: allowing children to have mobile phones is like giving them cigarettes",
-   "link": "https://www.theguardian.com/politics/2026/dec/22/burnham-mobile-phones-cigarettes",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-12-22T12:21:49Z"
-  },
-  "578f67eb334f": {
-   "id": "578f67eb334f",
-   "title": "Mike Johnson reflects on legacy as House Speaker and GOP's midterm losses",
-   "link": "https://www.pbs.org/newshour/show/mike-johnson-reflects-on-legacy-as-house-speaker-and-gops-midterm-losses",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
+  "b1ab4cab5b62": {
+   "id": "b1ab4cab5b62",
+   "title": "Budget deadlock broken but Stormont ministers seek more time",
+   "link": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
+   "source": "bbcni",
+   "sourceName": "BBC Northern Ireland",
    "lean": "centre",
-   "date": "2026-12-21T23:30:46Z"
+   "date": "2026-12-22T19:40:10Z"
   },
-  "daba247f59ee": {
-   "id": "daba247f59ee",
-   "title": "Multi-million-pound digital network upgrade completed across Wales",
-   "link": "https://nation.cymru/news/multi-million-pound-digital-network-upgrade-completed-across-wales",
+  "a620e079206d": {
+   "id": "a620e079206d",
+   "title": "Welsh minister threatens to name and shame developers as fire safety deadline looms",
+   "link": "https://nation.cymru/news/welsh-minister-threatens-to-name-and-shame-developers-as-fire-safety-deadline-looms",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-22T11:56:05Z"
+   "date": "2026-12-22T19:14:23Z"
+  },
+  "971764b4e0b4": {
+   "id": "971764b4e0b4",
+   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "bbcus",
+   "sourceName": "BBC News (US)",
+   "lean": "centre",
+   "date": "2026-12-22T19:51:49Z"
+  },
+  "fa997ae9ba8d": {
+   "id": "fa997ae9ba8d",
+   "title": "House Democrats plan to revive Office of Diversity and Inclusion: Report",
+   "link": "https://thehill.com/homenews/house/6297861-democrats-to-revive-house-diversity-office/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-22T19:29:18Z"
+  },
+  "90204cbd0e4e": {
+   "id": "90204cbd0e4e",
+   "title": "Judge orders release of woman arrested by ICE on Seattle airport jet bridge",
+   "link": "https://www.pbs.org/newshour/politics/judge-orders-release-of-woman-arrested-by-ice-on-seattle-airport-jet-bridge",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-22T18:55:31Z"
+  },
+  "22d3e5d61b66": {
+   "id": "22d3e5d61b66",
+   "title": "Reform councillor charged over election papers",
+   "link": "https://www.bbc.co.uk/news/articles/cmzxxd73e77vo?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
+   "lean": "centre",
+   "date": "2026-12-22T17:44:27Z"
   },
   "1cabacdf72ae": {
    "id": "1cabacdf72ae",
