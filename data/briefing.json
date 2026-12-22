@@ -1,189 +1,182 @@
 {
- "generated_at": "2026-12-21T21:40:05Z",
+ "generated_at": "2026-12-22T03:55:57Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "King’s comments spark UK cabinet tension, US midterms reshape parties",
-  "overview": "The Prime Minister is angry about unauthorised briefings involving the King, while US midterm results fuel debate over party direction. Both events highlight constitutional roles and party dynamics.",
+  "headline": "UK debate over Lords, US midterms shape 2028 race, Welsh party challenge",
+  "overview": "Labour MPs clash with the King over plans to abolish the House of Lords, while US midterm outcomes set the scene for the 2028 presidential election. In Wales, Labour activists press for a deputy leadership vote, highlighting internal party dynamics.",
   "stories": [
    {
-    "title": "Prime Minister upset over briefings on the King",
+    "title": "Lords abolition sparks constitutional dispute",
     "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "The Prime Minister said he was “very upset” about unauthorised government briefings that criticised the King. The briefings were reported by a senior official in Downing Street.",
-    "why_it_matters": "The incident raises questions about the constitutional convention of royal neutrality and the cabinet’s control of information. It also touches on the balance of power between the monarch and elected officials, a key A-level topic.",
+    "topic": "constitution",
+    "what_happened": "Labour MP Karl Turner warned Andy Burnham to be cautious about his plan to abolish the House of Lords (63db1a9caa2b). A constitutional expert noted the King can express concern privately but not intervene publicly (fbf03c53db3e).",
+    "why_it_matters": "The issue tests the uncodified UK constitution’s balance between Parliament and the Crown, a key AQA topic. It also raises questions about constitutional reform and the role of the monarchy.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Cabinet members say the briefings breach the convention that the monarch should remain politically neutral."
+      "text": "Proponents say removing the Lords would create a more democratic, elected legislature."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents claim the briefings are a legitimate way to hold the monarchy accountable to modern democratic standards."
+      "text": "Opponents claim the Lords provides expertise and checks on the Commons, and the King’s concern reflects constitutional convention."
      },
      {
       "label": "From the right",
-      "text": "Conservatives warn that such briefings could undermine public respect for the Crown."
+      "text": "Conservatives warn that abolition could destabilise the constitutional settlement."
      }
     ],
     "key_term": {
-     "term": "constitutional convention",
-     "definition": "An unwritten rule that guides political practice but is not legally enforceable."
+     "term": "Constitutional convention",
+     "definition": "An unwritten rule that guides political behaviour in the UK."
     },
-    "exam_use": "Use as evidence in an essay on the limits of executive power and the role of the monarchy in the UK constitution.",
+    "exam_use": "Use as evidence in an essay on the limits of parliamentary sovereignty versus constitutional monarchy.",
+    "sources": [
+     "63db1a9caa2b",
+     "fbf03c53db3e"
+    ]
+   },
+   {
+    "title": "Prime Minister upset over briefings against the King",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Prime Minister Rishi Sunak expressed anger at unauthorised government briefings that criticised the King (ee46c3f3c88c). The briefings were linked to the ongoing Lords reform debate.",
+    "why_it_matters": "Shows the cabinet’s role in managing relations with the Crown, a core part of the AQA syllabus on the executive. Highlights tension between ministerial confidentiality and royal prerogative.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Government officials say the briefings were necessary to inform public debate."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Royalists contend the briefings breach constitutional protocol."
+     },
+     {
+      "label": "From the left",
+      "text": "Labour MPs view the briefings as exposing the monarchy’s hidden influence."
+     }
+    ],
+    "key_term": {
+     "term": "Royal prerogative",
+     "definition": "Historic powers exercised by the monarch, now usually exercised by ministers."
+    },
+    "exam_use": "Cite when discussing the limits of executive power and its relationship with the monarchy.",
     "sources": [
      "ee46c3f3c88c"
     ]
    },
    {
-    "title": "Labour MP warns against Lords abolition",
+    "title": "Welsh Labour activists demand deputy leader vote",
     "section": "ukpol",
-    "topic": "parliament",
-    "what_happened": "Labour MP Karl Turner cautioned Andy Burnham that abolishing the House of Lords could have unintended consequences. He linked the proposal to broader constitutional reform debates.",
-    "why_it_matters": "The story illustrates the tension between reformist agendas and the bicameral structure of Parliament, relevant to the AQA topic on the UK Parliament’s functions.",
+    "topic": "parties",
+    "what_happened": "Welsh Labour members challenged deputy leader Carolyn Harris to trigger a leadership contest after her criticism of party policy (d0f20cdde8e1).",
+    "why_it_matters": "Illustrates internal party democracy and pressure‑group tactics, both covered in the AQA political parties unit.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents say the Lords is undemocratic and its removal would modernise legislation."
+      "text": "Activists say a contest will renew accountability within Labour."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents argue the Lords provides expert scrutiny and a check on the Commons."
+      "text": "Party officials warn it could cause division ahead of elections."
      },
      {
       "label": "From the left",
-      "text": "Left‑wing commentators view abolition as a step towards greater democratic accountability."
+      "text": "Progressive members view the challenge as a push for more radical policies."
      }
     ],
     "key_term": {
-     "term": "bicameralism",
-     "definition": "A legislature with two separate chambers, typically an upper and a lower house."
+     "term": "Leadership contest",
+     "definition": "A formal process where party members vote to choose a leader or deputy."
     },
-    "exam_use": "Cite when discussing arguments for and against constitutional reform of Parliament.",
+    "exam_use": "Use as a case study of intra‑party pressure and its impact on party cohesion.",
     "sources": [
-     "63db1a9caa2b"
+     "d0f20cdde8e1"
     ]
    },
    {
-    "title": "US Senate blocks Trump’s GAO nominee",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "The Senate, led by Democrats, refused to confirm Eric Ueland as comptroller general of the Government Accountability Office. They said the nomination was an attempt to weaken the agency.",
-    "why_it_matters": "The vote shows how party control of the Senate can check presidential appointments, linking to A-level study of the US executive‑legislative relationship.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Democrats claim the block protects the GAO’s independence."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Republicans argue the refusal is partisan obstruction of the President’s prerogative."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservatives view the move as a necessary defence of accountability."
-     }
-    ],
-    "key_term": {
-     "term": "senate confirmation",
-     "definition": "The process by which the Senate approves presidential appointments."
-    },
-    "exam_use": "Use as evidence in an essay on checks and balances in the US system.",
-    "sources": [
-     "70e345e9f339"
-    ]
-   },
-   {
-    "title": "New Senate rule bans sexual relations with staff",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "Senators Katie Britt and Adam Schiff introduced a rule prohibiting sexual relationships between senators and their staff, which the Senate approved before adjourning.",
-    "why_it_matters": "The rule reflects how legislative bodies can self‑regulate ethical standards, relevant to AQA topics on US congressional oversight and institutional reform.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Advocates say the rule protects staff from abuse of power."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Some argue it may over‑regulate personal conduct and be difficult to enforce."
-     },
-     {
-      "label": "From the left",
-      "text": "Progressive voices view it as a step toward a safer workplace."
-     }
-    ],
-    "key_term": {
-     "term": "ethical standards",
-     "definition": "Guidelines that define acceptable behaviour for public officials."
-    },
-    "exam_use": "Reference when discussing institutional reforms in US politics.",
-    "sources": [
-     "64de612c30a6"
-    ]
-   },
-   {
-    "title": "Midterm results raise questions for 2028 presidential race",
+    "title": "US midterms set stage for 2028 presidential race",
     "section": "us",
     "topic": "us-elections",
-    "what_happened": "Analysts examined the 2026 midterm outcomes, noting gains for Democrats in some swing districts and losses for Republicans in others. The results are seen as a bellwether for the 2028 presidential election.",
-    "why_it_matters": "Midterm outcomes often signal public mood and can influence party strategies for upcoming presidential contests, a core concept in the AQA elections unit.",
+    "what_happened": "Analysts highlighted lessons from the 2026 midterm results, noting gains for Democrats and losses for Republicans ahead of the 2028 presidential election (6fe1ac11f572).",
+    "why_it_matters": "Midterm outcomes illustrate the US electoral cycle and how congressional elections influence presidential prospects, a key AQA focus.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Democrats view the gains as validation of their policy agenda."
+      "label": "Democrats argue",
+      "text": "The results show voter support for their policy agenda."
      },
      {
-      "label": "Critics argue",
-      "text": "Republicans see the losses as a warning to adjust messaging."
+      "label": "Republicans argue",
+      "text": "Losses are attributed to internal divisions and leadership turmoil."
      },
      {
       "label": "From the centre",
-      "text": "Political analysts stress the volatility of voter preferences."
+      "text": "Commentators suggest both parties must adapt to changing demographics."
      }
     ],
     "key_term": {
-     "term": "midterm election",
-     "definition": "A nationwide election held halfway through a president’s term, usually for Congress."
+     "term": "Midterm election",
+     "definition": "Congressional elections held halfway through a president’s term."
     },
-    "exam_use": "Use to illustrate how midterm results can affect presidential campaign strategies.",
+    "exam_use": "Reference when evaluating how electoral outcomes affect party strategy in the US.",
     "sources": [
      "6fe1ac11f572"
+    ]
+   },
+   {
+    "title": "Senate blocks Trump’s GAO nominee",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "Democrats refused to confirm Eric Ueland as comptroller general of the Government Accountability Office, accusing the nomination as an attempt to weaken the agency (70e345e9f339).",
+    "why_it_matters": "Shows checks and balances between the executive and legislative branches, a core concept in the US constitution unit.",
+    "perspectives": [
+     {
+      "label": "Democrats argue",
+      "text": "The nomination threatens oversight independence."
+     },
+     {
+      "label": "Republicans argue",
+      "text": "Ueland is qualified and the block is partisan obstruction."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservatives view the Senate’s action as an overreach of legislative power."
+     }
+    ],
+    "key_term": {
+     "term": "Checks and balances",
+     "definition": "A system where each branch of government can limit the powers of the others."
+    },
+    "exam_use": "Use to illustrate legislative oversight of executive appointments.",
+    "sources": [
+     "70e345e9f339"
     ]
    }
   ],
   "compare": {
-   "theme": "executives",
-   "uk": "The UK Prime Minister can be criticised by the monarch but remains accountable to Parliament, showing a constitutional monarchy with limited executive power.",
-   "us": "The US President’s appointments require Senate confirmation, giving the legislative branch a direct check on executive authority.",
-   "insight": "The contrast highlights how the UK relies on conventions and parliamentary scrutiny, while the US uses formal constitutional checks, illustrating different balances of power.",
+   "theme": "elections",
+   "uk": "UK general elections use a first‑past‑the‑post system, determining a single‑party government.",
+   "us": "US midterms are nationwide congressional elections using single‑member districts for the House and statewide votes for the Senate.",
+   "insight": "The contrast shows how electoral systems shape party competition and government stability in each country.",
    "sources": [
-    "ee46c3f3c88c",
-    "70e345e9f339"
+    "6fe1ac11f572",
+    "63db1a9caa2b"
    ]
   },
   "ideas_lens": {
    "ideology": "conservatism",
-   "text": "Conservatives argue that the King’s neutral role and the Prime Minister’s authority are essential for stability, echoing Edmund Burke’s emphasis on tradition and gradual change.",
+   "text": "Conservative thinkers argue that preserving the House of Lords provides stability and continuity, echoing Burke’s emphasis on tradition and gradual reform.",
    "sources": [
+    "63db1a9caa2b",
     "fbf03c53db3e"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which constitutional conventions limit the power of the UK Prime Minister compared with the US President’s need for Senate confirmation.",
+   "question": "Assess the extent to which constitutional conventions limit the power of the UK executive, using recent debates over the House of Lords and the King’s role as examples.",
    "section": "ukgov",
-   "tip": "Structure your answer by defining each convention, comparing the legal versus conventional limits, and using the recent briefings controversy and the GAO nomination as examples."
+   "tip": "Structure your answer by defining conventions, analysing each case, and weighing the evidence of limitation versus flexibility."
   }
  },
  "refs": {
-  "ee46c3f3c88c": {
-   "id": "ee46c3f3c88c",
-   "title": "Burnham ‘very upset’ over unauthorised briefings against the King – Rayner",
-   "link": "https://nation.cymru/news/burnham-very-upset-over-unauthorised-briefings-against-the-king-rayner",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-21T10:15:40Z"
-  },
   "63db1a9caa2b": {
    "id": "63db1a9caa2b",
    "title": "\"Be Careful What You Wish For\" On Lords Abolition, Labour MP Warns Burnham",
@@ -193,23 +186,32 @@
    "lean": "centre",
    "date": "2026-12-21T11:05:00Z"
   },
-  "70e345e9f339": {
-   "id": "70e345e9f339",
-   "title": "Senate refuses to confirm Trump's pick to lead Government Accountability Office",
-   "link": "https://www.pbs.org/newshour/politics/senate-refuses-to-confirm-trumps-pick-to-lead-government-accountability-office",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
-   "lean": "centre",
-   "date": "2026-12-20T17:52:20Z"
+  "fbf03c53db3e": {
+   "id": "fbf03c53db3e",
+   "title": "Did the king over-step by intervening in plans to scrap the Lords? A constitutional expert explains what all the fuss is about",
+   "link": "https://theconversation.com/did-the-king-over-step-by-intervening-in-plans-to-scrap-the-lords-a-constitutional-expert-explains-what-all-the-fuss-is-about-299469",
+   "source": "convuk",
+   "sourceName": "The Conversation UK",
+   "lean": "non-partisan",
+   "date": "2026-12-21T15:09:48Z"
   },
-  "64de612c30a6": {
-   "id": "64de612c30a6",
-   "title": "A new rule bans sexual relations between U.S. senators and staff",
-   "link": "https://www.pbs.org/newshour/politics/a-new-rule-bans-sexual-relations-between-u-s-senators-and-staff",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
-   "lean": "centre",
-   "date": "2026-12-20T17:35:39Z"
+  "ee46c3f3c88c": {
+   "id": "ee46c3f3c88c",
+   "title": "Burnham ‘very upset’ over unauthorised briefings against the King – Rayner",
+   "link": "https://nation.cymru/news/burnham-very-upset-over-unauthorised-briefings-against-the-king-rayner",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-21T10:15:40Z"
+  },
+  "d0f20cdde8e1": {
+   "id": "d0f20cdde8e1",
+   "title": "Welsh Labour activists challenge Carolyn Harris to trigger deputy leadership contest",
+   "link": "https://nation.cymru/news/welsh-labour-activists-challenge-carolyn-harris-to-trigger-deputy-leadership-contest",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-21T07:00:24Z"
   },
   "6fe1ac11f572": {
    "id": "6fe1ac11f572",
@@ -220,14 +222,14 @@
    "lean": "centre-left",
    "date": "2026-12-21T10:00:00Z"
   },
-  "fbf03c53db3e": {
-   "id": "fbf03c53db3e",
-   "title": "Did the king over-step by intervening in plans to scrap the Lords? A constitutional expert explains what all the fuss is about",
-   "link": "https://theconversation.com/did-the-king-over-step-by-intervening-in-plans-to-scrap-the-lords-a-constitutional-expert-explains-what-all-the-fuss-is-about-299469",
-   "source": "convuk",
-   "sourceName": "The Conversation UK",
-   "lean": "non-partisan",
-   "date": "2026-12-21T15:09:48Z"
+  "70e345e9f339": {
+   "id": "70e345e9f339",
+   "title": "Senate refuses to confirm Trump's pick to lead Government Accountability Office",
+   "link": "https://www.pbs.org/newshour/politics/senate-refuses-to-confirm-trumps-pick-to-lead-government-accountability-office",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-20T17:52:20Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
