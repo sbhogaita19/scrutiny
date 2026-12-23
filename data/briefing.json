@@ -1,226 +1,224 @@
 {
- "generated_at": "2026-12-23T01:24:15Z",
+ "generated_at": "2026-12-23T12:18:43Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Midweek moves: US property sale, UK devolution talks, election shifts",
-  "overview": "Today's headlines cover a Trump property deal, new devolution negotiations in Wales, and US midterm results reshaping swing‑state strategies. Across the Atlantic, Congress plans oversight of the Iran war and Democrats aim to revive a diversity office.",
+  "headline": "Parliament reform, Welsh language target, US stats probe and party battles dominate",
+  "overview": "Debates over the House of Lords, Welsh education policy and US statistical integrity highlight tensions between institutions and parties. Across the Atlantic, Democrats confront Trump’s agenda while internal party fights shape upcoming elections.",
   "stories": [
    {
-    "title": "Trump sells historic property to his foundation",
-    "section": "us",
-    "topic": "president",
-    "what_happened": "The Trump administration approved the sale of a historic building near the White House to the Donald J. Trump Foundation for $25 million. Critics say the price is far below the market value of the Red Cross headquarters that previously occupied the site.",
-    "why_it_matters": "The deal raises questions about presidential ethics and the use of executive power, a key theme in A‑level US Politics. It also illustrates how the President can influence public‑sector assets.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The administration says the sale complied with all legal requirements and benefits public heritage."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents claim the transaction breaches conflict‑of‑interest rules and undermines public trust."
-     }
-    ],
-    "key_term": {
-     "term": "Conflict of interest",
-     "definition": "A situation where a public official's personal interests could improperly influence their official duties."
-    },
-    "exam_use": "Use as evidence in an essay on presidential powers and accountability.",
-    "sources": [
-     "971764b4e0b4"
-    ]
-   },
-   {
-    "title": "Stormont budget breakthrough gives stability",
+    "title": "Welsh cabinet drops language‑education target",
     "section": "ukgov",
     "topic": "pm-cabinet",
-    "what_happened": "Prime Minister Andy Burnham thanked Stormont ministers for reaching a budget agreement that stabilises public finances in Northern Ireland. The deal was described as constructive cooperation amid a difficult situation.",
-    "why_it_matters": "The story shows how the UK executive works with devolved administrations, relevant to the AQA topic of devolution and the powers of the Prime Minister and Cabinet.",
+    "what_happened": "The Welsh Government Cabinet decided to remove the manifesto pledge that at least 50% of children would receive Welsh‑language education. Campaigners say the move deliberately weakens the target.",
+    "why_it_matters": "The case illustrates executive decision‑making within devolution and raises questions about accountability of the Welsh cabinet to its electorate. It links to the AQA requirement to assess the powers and limits of the UK’s devolved executives.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The agreement demonstrates effective inter‑governmental relations and fiscal responsibility."
+      "text": "The cabinet claims the change reflects realistic funding constraints and avoids over‑promising."
      },
      {
       "label": "Critics argue",
-      "text": "Some say the deal may limit Stormont’s autonomy by increasing Westminster influence."
+      "text": "Opposition groups contend the decision breaches the government's own manifesto and harms the Welsh language."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservative commentators view the move as a prudent fiscal adjustment."
      }
     ],
     "key_term": {
-     "term": "Devolution",
-     "definition": "The statutory transfer of powers from the central UK government to regional bodies."
+     "term": "devolution",
+     "definition": "The statutory transfer of powers from the UK Parliament to regional bodies such as the Welsh Government."
     },
-    "exam_use": "Cite when discussing the balance of power between Westminster and devolved governments.",
+    "exam_use": "Use as evidence of how devolved executives can alter policy commitments, relevant to essays on the limits of devolution.",
     "sources": [
-     "b1ab4cab5b62"
+     "b3218bc1f271"
     ]
    },
    {
-    "title": "Former Welsh Tory announces General Election bid",
+    "title": "Labour defends police‑force cuts",
     "section": "ukpol",
     "topic": "parties",
-    "what_happened": "Emily Price, a former Conservative Member of the Senedd, declared her intention to stand as a candidate in the next UK General Election. The announcement follows internal party discussions about candidate selection.",
-    "why_it_matters": "The move highlights party candidate selection processes and the role of regional politicians in national elections, linking to the AQA unit on political parties and elections.",
+    "what_happened": "The Labour government agreed with the Home Office on a proposal that could halve the number of police forces from 43 to 20. The plan has sparked criticism from police leaders and opposition parties.",
+    "why_it_matters": "The story shows how party policy interacts with public‑service provision and illustrates the political debate over law‑and‑order priorities, a key AQA theme on parties and policy making.",
     "perspectives": [
      {
-      "label": "From the right",
-      "text": "Party members view the candidacy as a chance to regain seats in Wales."
+      "label": "Labour supporters argue",
+      "text": "The cuts will deliver efficiency and redirect resources to frontline policing."
+     },
+     {
+      "label": "Opposition critics argue",
+      "text": "Reducing forces risks public safety and undermines community policing."
      },
      {
       "label": "From the left",
-      "text": "Opponents warn it may polarise Welsh politics further."
-     },
-     {
-      "label": "Neutral analysts",
-      "text": "Political scientists note the strategic timing ahead of the election cycle."
+      "text": "Trade‑union voices see the cuts as an attack on workers' rights."
      }
     ],
     "key_term": {
-     "term": "Candidate selection",
-     "definition": "The process by which a political party chooses individuals to stand for election."
+     "term": "policy making",
+     "definition": "The process by which governments formulate and implement decisions to address public issues."
     },
-    "exam_use": "Use as a case study of party dynamics in an essay on UK elections.",
+    "exam_use": "Cite when discussing the influence of party ideology on public‑service reform in a comparative essay on UK parties.",
     "sources": [
-     "3b4922d53295"
+     "bfedd791551d"
     ]
    },
    {
-    "title": "Democrats plan Iran‑war oversight hearings",
-    "section": "us",
-    "topic": "congress",
-    "what_happened": "A leading Democratic senator announced a series of hearings in January to question Pentagon officials, including Defence Secretary Pete Hegseth, about the ongoing war in Iran. The hearings aim to increase congressional oversight of military actions.",
-    "why_it_matters": "The story illustrates the legislative check on the executive, a core concept in the US Constitution unit of the AQA syllabus.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Oversight hearings are essential for transparency and accountability."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Some claim the hearings could politicise military decisions and hinder operations."
-     }
-    ],
-    "key_term": {
-     "term": "Congressional oversight",
-     "definition": "The authority of Congress to monitor and review actions of the executive branch."
-    },
-    "exam_use": "Reference when evaluating the separation of powers in the US system.",
-    "sources": [
-     "673b14310b41"
-    ]
-   },
-   {
-    "title": "House Democrats aim to revive Diversity Office",
+    "title": "Larsen questions Trump’s Red Cross HQ sale",
     "section": "us",
     "topic": "us-parties",
-    "what_happened": "Democrats plan to restore the Office of Diversity and Inclusion in the House if they regain the majority next month. The office would focus on promoting equity within congressional staff and policy.",
-    "why_it_matters": "The proposal reflects partisan approaches to civil‑rights policy and institutional reform, linking to the AQA topics of civil rights and party politics.",
+    "what_happened": "Democratic Rep. Rick Larsen asked whether Democrats could block the Trump administration’s plan to sell the Red Cross headquarters to a foundation for the president’s library. The inquiry highlights intra‑party concerns about the deal.",
+    "why_it_matters": "The episode reflects partisan conflict over executive authority and the use of public assets, relevant to the AQA focus on US executive power and party politics.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "The office would help address systemic discrimination in government."
+      "label": "Democratic supporters argue",
+      "text": "Blocking the sale protects public assets and prevents cronyism."
      },
      {
-      "label": "Critics argue",
-      "text": "Opponents see it as unnecessary bureaucracy and partisan overreach."
+      "label": "Republican critics argue",
+      "text": "The sale is a legitimate exercise of presidential prerogative."
+     },
+     {
+      "label": "From the centre",
+      "text": "Some analysts warn the dispute could stall broader legislative cooperation."
      }
     ],
     "key_term": {
-     "term": "Affirmative action",
-     "definition": "Policies that aim to increase representation of historically disadvantaged groups."
+     "term": "executive power",
+     "definition": "The authority of the President to act independently of Congress in certain areas."
     },
-    "exam_use": "Use as evidence in an essay on US civil‑rights legislation and party ideology.",
+    "exam_use": "Use as evidence of partisan checks on executive decisions in an essay on US executive‑legislative relations.",
     "sources": [
-     "fa997ae9ba8d"
+     "e86c61431e04"
+    ]
+   },
+   {
+    "title": "Democrats seek GAO probe of US statistics",
+    "section": "us",
+    "topic": "us-parties",
+    "what_happened": "Senate Democrats asked the Government Accountability Office to review the integrity of jobs numbers, census data and other statistics after the Trump administration cut staff. The request aims to ensure data reliability.",
+    "why_it_matters": "The move illustrates legislative oversight of the executive and the role of accountability institutions, a core component of the US Constitution and Congress study in AQA.",
+    "perspectives": [
+     {
+      "label": "Democratic supporters argue",
+      "text": "An independent audit will restore public confidence in official data."
+     },
+     {
+      "label": "Republican critics argue",
+      "text": "The request is a partisan attempt to politicise neutral statistics."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservatives warn that excessive oversight could hinder efficient agency operation."
+     }
+    ],
+    "key_term": {
+     "term": "oversight",
+     "definition": "The review, monitoring and supervision of government actions by another branch, typically the legislature."
+    },
+    "exam_use": "Reference when discussing congressional checks on the executive in a short‑answer question on US institutions.",
+    "sources": [
+     "7caa10d0d3b6"
+    ]
+   },
+   {
+    "title": "Lord‑ship reform debate after peer’s memoir",
+    "section": "ukgov",
+    "topic": "parliament",
+    "what_happened": "Labour peer Jason Stockwood published a memoir arguing that the House of Lords needs reform, questioning whether current proposals are ambitious enough. The piece reignited debate over the chamber’s composition and powers.",
+    "why_it_matters": "The article highlights ongoing constitutional discussions about the role of the upper house, directly linked to the AQA requirement to evaluate the UK’s uncodified constitution and parliamentary reform.",
+    "perspectives": [
+     {
+      "label": "Reform advocates argue",
+      "text": "The Lords is undemocratic and should be elected or significantly reduced."
+     },
+     {
+      "label": "Traditionalists argue",
+      "text": "Peers provide expertise and independence that elected bodies lack."
+     },
+     {
+      "label": "From the left",
+      "text": "Labour sees reform as a step toward greater democratic legitimacy."
+     }
+    ],
+    "key_term": {
+     "term": "bicameralism",
+     "definition": "A legislature consisting of two separate chambers, such as the House of Commons and the House of Lords."
+    },
+    "exam_use": "Use as a contemporary example when evaluating arguments for and against Lords reform in a structured essay.",
+    "sources": [
+     "e37d540f51a6"
     ]
    }
   ],
   "compare": {
-   "theme": "elections",
-   "uk": "Reform councillor Ryan Coogan was charged with falsifying a nomination paper, highlighting strict electoral law enforcement in local elections.",
-   "us": "Democratic gains in traditionally red states this year have prompted parties to reconsider swing‑state strategies for the 2028 presidential election.",
-   "insight": "Both cases show how electoral rules and party performance shape political competition, though the UK example focuses on legal compliance while the US example emphasizes strategic realignment.",
+   "theme": "executives",
+   "uk": "The UK Prime Minister’s authority is limited by parliamentary confidence and devolution settlements, as seen in the Welsh cabinet’s policy shift.",
+   "us": "The US President can unilaterally propose sales of public property, prompting congressional and party challenges, exemplified by the Trump‑Red Cross deal.",
+   "insight": "The contrast shows the UK’s executive is more constrained by legislative and devolved bodies, whereas the US President enjoys broader unilateral powers subject to partisan checks.",
    "sources": [
-    "22d3e5d61b66",
-    "1cabacdf72ae"
+    "b3218bc1f271",
+    "e86c61431e04"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The US Democrats' plan to revive a Diversity and Inclusion office reflects liberalism’s emphasis on individual rights and equality, echoing John Stuart Mill’s arguments for protecting minorities from majoritarian oppression.",
+   "text": "Liberalism’s emphasis on individual rights and limited government is reflected in Democrats’ push for GAO oversight of statistics, seeking transparency and accountability, ideas championed by thinkers such as John Locke.",
    "sources": [
-    "fa997ae9ba8d"
+    "7caa10d0d3b6"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which institutional checks on executive power differ between the UK and the US, using recent examples.",
+   "question": "Assess the extent to which party politics influences executive decision‑making in the United Kingdom and the United States.",
    "section": "ukgov | us",
-   "tip": "Compare the UK’s devolution budget deal with the US congressional oversight hearings on the Iran war, focusing on the mechanisms each system uses to limit executive action."
+   "tip": "Compare a UK devolved executive case (Welsh cabinet) with a US presidential case (Trump’s property sale) and evaluate the role of party opposition in each."
   }
  },
  "refs": {
-  "971764b4e0b4": {
-   "id": "971764b4e0b4",
-   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "bbcus",
-   "sourceName": "BBC News (US)",
-   "lean": "centre",
-   "date": "2026-12-23T01:08:35Z"
-  },
-  "b1ab4cab5b62": {
-   "id": "b1ab4cab5b62",
-   "title": "Stormont budget breakthrough 'gives us immediate stability'",
-   "link": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
-   "source": "bbcni",
-   "sourceName": "BBC Northern Ireland",
-   "lean": "centre",
-   "date": "2026-12-22T22:16:36Z"
-  },
-  "3b4922d53295": {
-   "id": "3b4922d53295",
-   "title": "Former Tory Senedd Member announces general election bid",
-   "link": "https://nation.cymru/news/former-senedd-member-announces-general-election-bid",
+  "b3218bc1f271": {
+   "id": "b3218bc1f271",
+   "title": "Campaigners say Welsh Government Cabinet deliberately 'took steps' to weaken Welsh-language education target",
+   "link": "https://nation.cymru/news/campaigners-say-welsh-government-cabinet-deliberately-took-steps-to-weaken-welsh-language-education-target",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-22T20:28:06Z"
+   "date": "2026-12-23T08:54:59Z"
   },
-  "673b14310b41": {
-   "id": "673b14310b41",
-   "title": "Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war",
-   "link": "https://www.pbs.org/newshour/politics/democrats-plan-to-call-hegseth-other-pentagon-officials-to-testify-about-the-iran-war",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
-   "lean": "centre",
-   "date": "2026-12-22T20:24:39Z"
+  "bfedd791551d": {
+   "id": "bfedd791551d",
+   "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-23T12:09:13Z"
   },
-  "fa997ae9ba8d": {
-   "id": "fa997ae9ba8d",
-   "title": "House Democrats plan to revive Office of Diversity and Inclusion: Report",
-   "link": "https://thehill.com/homenews/house/6297861-democrats-to-revive-house-diversity-office/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-22T19:29:18Z"
-  },
-  "22d3e5d61b66": {
-   "id": "22d3e5d61b66",
-   "title": "Reform councillor charged over election papers",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxxd73e77vo?at_medium=RSS&at_campaign=rss",
-   "source": "bbc",
-   "sourceName": "BBC News",
-   "lean": "centre",
-   "date": "2026-12-22T17:44:27Z"
-  },
-  "1cabacdf72ae": {
-   "id": "1cabacdf72ae",
-   "title": "2028's presidential swing states could be larger after Democrats won big this year",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
+  "e86c61431e04": {
+   "id": "e86c61431e04",
+   "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
    "source": "npr",
    "sourceName": "NPR",
    "lean": "centre-left",
-   "date": "2026-12-22T10:00:00Z"
+   "date": "2026-12-23T11:41:43Z"
+  },
+  "7caa10d0d3b6": {
+   "id": "7caa10d0d3b6",
+   "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+   "source": "npr",
+   "sourceName": "NPR",
+   "lean": "centre-left",
+   "date": "2026-12-23T10:00:00Z"
+  },
+  "e37d540f51a6": {
+   "id": "e37d540f51a6",
+   "title": "I lost an election and ended up in parliament for life. This is why the Lords needs reform | Jason Stockwood",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/23/lords-reform-parliament-peers-expertise",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-23T12:00:32Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
