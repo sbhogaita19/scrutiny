@@ -1,180 +1,189 @@
 {
- "generated_at": "2026-12-23T12:18:43Z",
+ "generated_at": "2026-12-23T19:35:54Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Parliament reform, Welsh language target, US stats probe and party battles dominate",
-  "overview": "Debates over the House of Lords, Welsh education policy and US statistical integrity highlight tensions between institutions and parties. Across the Atlantic, Democrats confront Trump’s agenda while internal party fights shape upcoming elections.",
+  "headline": "Parliamentary earnings, Welsh language target, US farm bill and court reform",
+  "overview": "Today's news covers scrutiny of MPs' second‑job earnings, Welsh Government decisions on language education, the US farm bill signed by President Trump, and proposals to limit Supreme Court terms. These stories illustrate key debates about accountability, devolution, legislation and constitutional reform.",
   "stories": [
+   {
+    "title": "MPs' outside earnings under fire",
+    "section": "ukpol",
+    "topic": "parliament",
+    "what_happened": "More than 100 MPs were reported to have earned a total of £8 million from second jobs and freelance work. Campaigners are calling for stricter rules on outside income.",
+    "why_it_matters": "The issue raises questions about parliamentary standards and the balance between MPs' private interests and public duties, a core theme of the AQA \"Democracy & participation\" unit. It also touches on the concept of accountability in representative democracy.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Campaigners say tighter rules would restore public trust in Parliament."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Some MPs claim the earnings reflect legitimate expertise that benefits legislative work."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservative voices warn that excessive regulation could deter qualified professionals from entering politics."
+     }
+    ],
+    "key_term": {
+     "term": "Second‑job earnings",
+     "definition": "Income MPs receive from work outside their parliamentary duties."
+    },
+    "exam_use": "Use as evidence in an essay on the effectiveness of parliamentary standards mechanisms.",
+    "sources": [
+     "c19159f93178"
+    ]
+   },
    {
     "title": "Welsh cabinet drops language‑education target",
     "section": "ukgov",
     "topic": "pm-cabinet",
-    "what_happened": "The Welsh Government Cabinet decided to remove the manifesto pledge that at least 50% of children would receive Welsh‑language education. Campaigners say the move deliberately weakens the target.",
-    "why_it_matters": "The case illustrates executive decision‑making within devolution and raises questions about accountability of the Welsh cabinet to its electorate. It links to the AQA requirement to assess the powers and limits of the UK’s devolved executives.",
+    "what_happened": "Welsh Government Cabinet members voted to remove the manifesto pledge that at least 50% of children attend Welsh‑language schools. Campaigners claim the move weakens the language target.",
+    "why_it_matters": "The decision illustrates devolution in action and the tension between national policy goals and cabinet discretion, relevant to the AQA \"Devolution\" topic. It also raises the issue of policy continuity after elections.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The cabinet claims the change reflects realistic funding constraints and avoids over‑promising."
+      "text": "The cabinet says the change reflects realistic budget constraints."
      },
      {
       "label": "Critics argue",
-      "text": "Opposition groups contend the decision breaches the government's own manifesto and harms the Welsh language."
+      "text": "Language activists argue it undermines the preservation of Welsh culture."
      },
      {
-      "label": "From the right",
-      "text": "Conservative commentators view the move as a prudent fiscal adjustment."
+      "label": "From the left",
+      "text": "Welsh Labour members view the move as a retreat from progressive language policy."
      }
     ],
     "key_term": {
-     "term": "devolution",
-     "definition": "The statutory transfer of powers from the UK Parliament to regional bodies such as the Welsh Government."
+     "term": "Devolution",
+     "definition": "The transfer of powers from the central UK government to regional administrations."
     },
-    "exam_use": "Use as evidence of how devolved executives can alter policy commitments, relevant to essays on the limits of devolution.",
+    "exam_use": "Cite when discussing the limits of devolved executive authority.",
     "sources": [
      "b3218bc1f271"
     ]
    },
    {
-    "title": "Labour defends police‑force cuts",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "The Labour government agreed with the Home Office on a proposal that could halve the number of police forces from 43 to 20. The plan has sparked criticism from police leaders and opposition parties.",
-    "why_it_matters": "The story shows how party policy interacts with public‑service provision and illustrates the political debate over law‑and‑order priorities, a key AQA theme on parties and policy making.",
+    "title": "Trump signs $1.4 trillion farm bill",
+    "section": "us",
+    "topic": "us-elections",
+    "what_happened": "President Trump signed a five‑year farm bill worth $1.4 trillion after Senate approval. The legislation includes subsidies and conservation programs for American agriculture.",
+    "why_it_matters": "The bill shows how the executive can enact major fiscal policy, linking to the AQA \"The President\" and \"Congress\" units on separation of powers and legislative negotiation.",
     "perspectives": [
      {
-      "label": "Labour supporters argue",
-      "text": "The cuts will deliver efficiency and redirect resources to frontline policing."
+      "label": "Supporters argue",
+      "text": "Farmers and agribusiness praise the subsidies and stability the bill provides."
      },
      {
-      "label": "Opposition critics argue",
-      "text": "Reducing forces risks public safety and undermines community policing."
+      "label": "Critics argue",
+      "text": "Environmental groups warn the bill insufficiently addresses climate change."
      },
      {
       "label": "From the left",
-      "text": "Trade‑union voices see the cuts as an attack on workers' rights."
+      "text": "Progressive Democrats claim the bill favours large agribusiness over small producers."
      }
     ],
     "key_term": {
-     "term": "policy making",
-     "definition": "The process by which governments formulate and implement decisions to address public issues."
+     "term": "Farm bill",
+     "definition": "A comprehensive piece of legislation that sets agricultural and food policy for several years."
     },
-    "exam_use": "Cite when discussing the influence of party ideology on public‑service reform in a comparative essay on UK parties.",
+    "exam_use": "Use as a case study of presidential influence on policy making.",
     "sources": [
-     "bfedd791551d"
+     "928a7fa361de"
     ]
    },
    {
-    "title": "Larsen questions Trump’s Red Cross HQ sale",
+    "title": "Democrats plan Pentagon oversight hearings",
     "section": "us",
     "topic": "us-parties",
-    "what_happened": "Democratic Rep. Rick Larsen asked whether Democrats could block the Trump administration’s plan to sell the Red Cross headquarters to a foundation for the president’s library. The inquiry highlights intra‑party concerns about the deal.",
-    "why_it_matters": "The episode reflects partisan conflict over executive authority and the use of public assets, relevant to the AQA focus on US executive power and party politics.",
+    "what_happened": "A leading Democratic senator announced a series of hearings in January to question Defence Secretary Pete Hegseth about the Iran war. The hearings aim to increase congressional oversight.",
+    "why_it_matters": "The move highlights the role of parties in shaping legislative agendas and the system of checks and balances, key to the AQA \"Congress\" and \"Political parties\" topics.",
     "perspectives": [
      {
-      "label": "Democratic supporters argue",
-      "text": "Blocking the sale protects public assets and prevents cronyism."
+      "label": "Supporters argue",
+      "text": "Democrats say oversight is needed to ensure accountability for foreign interventions."
      },
      {
-      "label": "Republican critics argue",
-      "text": "The sale is a legitimate exercise of presidential prerogative."
-     },
-     {
-      "label": "From the centre",
-      "text": "Some analysts warn the dispute could stall broader legislative cooperation."
-     }
-    ],
-    "key_term": {
-     "term": "executive power",
-     "definition": "The authority of the President to act independently of Congress in certain areas."
-    },
-    "exam_use": "Use as evidence of partisan checks on executive decisions in an essay on US executive‑legislative relations.",
-    "sources": [
-     "e86c61431e04"
-    ]
-   },
-   {
-    "title": "Democrats seek GAO probe of US statistics",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "Senate Democrats asked the Government Accountability Office to review the integrity of jobs numbers, census data and other statistics after the Trump administration cut staff. The request aims to ensure data reliability.",
-    "why_it_matters": "The move illustrates legislative oversight of the executive and the role of accountability institutions, a core component of the US Constitution and Congress study in AQA.",
-    "perspectives": [
-     {
-      "label": "Democratic supporters argue",
-      "text": "An independent audit will restore public confidence in official data."
-     },
-     {
-      "label": "Republican critics argue",
-      "text": "The request is a partisan attempt to politicise neutral statistics."
+      "label": "Critics argue",
+      "text": "Republicans warn the hearings could politicise military decisions."
      },
      {
       "label": "From the right",
-      "text": "Conservatives warn that excessive oversight could hinder efficient agency operation."
+      "text": "Conservative commentators argue the hearings may undermine national security."
      }
     ],
     "key_term": {
-     "term": "oversight",
-     "definition": "The review, monitoring and supervision of government actions by another branch, typically the legislature."
+     "term": "Oversight hearings",
+     "definition": "Congressional inquiries into executive actions to ensure they comply with law and policy."
     },
-    "exam_use": "Reference when discussing congressional checks on the executive in a short‑answer question on US institutions.",
+    "exam_use": "Reference when analysing party influence on legislative scrutiny.",
     "sources": [
-     "7caa10d0d3b6"
+     "673b14310b41"
     ]
    },
    {
-    "title": "Lord‑ship reform debate after peer’s memoir",
-    "section": "ukgov",
-    "topic": "parliament",
-    "what_happened": "Labour peer Jason Stockwood published a memoir arguing that the House of Lords needs reform, questioning whether current proposals are ambitious enough. The piece reignited debate over the chamber’s composition and powers.",
-    "why_it_matters": "The article highlights ongoing constitutional discussions about the role of the upper house, directly linked to the AQA requirement to evaluate the UK’s uncodified constitution and parliamentary reform.",
+    "title": "Proposal to limit Supreme Court terms",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "A senator introduced legislation to cap Supreme Court justices' service at 18 years. The proposal follows declining interim docket activity and growing calls for court reform.",
+    "why_it_matters": "The initiative touches on constitutional design and judicial independence, central to the AQA \"US Constitution\" and \"The courts\" units.",
     "perspectives": [
      {
-      "label": "Reform advocates argue",
-      "text": "The Lords is undemocratic and should be elected or significantly reduced."
+      "label": "Supporters argue",
+      "text": "Proponents say term limits would reduce politicisation of the Court."
      },
      {
-      "label": "Traditionalists argue",
-      "text": "Peers provide expertise and independence that elected bodies lack."
+      "label": "Critics argue",
+      "text": "Opponents claim limits could undermine judicial experience and independence."
      },
      {
       "label": "From the left",
-      "text": "Labour sees reform as a step toward greater democratic legitimacy."
+      "text": "Progressive lawmakers view the reform as a way to balance the Court's conservative tilt."
      }
     ],
     "key_term": {
-     "term": "bicameralism",
-     "definition": "A legislature consisting of two separate chambers, such as the House of Commons and the House of Lords."
+     "term": "Term limits",
+     "definition": "A legal restriction on the length of time a public official may hold a particular office."
     },
-    "exam_use": "Use as a contemporary example when evaluating arguments for and against Lords reform in a structured essay.",
+    "exam_use": "Use as evidence when discussing arguments for and against judicial reform.",
     "sources": [
-     "e37d540f51a6"
+     "0323141af8a3"
     ]
    }
   ],
   "compare": {
-   "theme": "executives",
-   "uk": "The UK Prime Minister’s authority is limited by parliamentary confidence and devolution settlements, as seen in the Welsh cabinet’s policy shift.",
-   "us": "The US President can unilaterally propose sales of public property, prompting congressional and party challenges, exemplified by the Trump‑Red Cross deal.",
-   "insight": "The contrast shows the UK’s executive is more constrained by legislative and devolved bodies, whereas the US President enjoys broader unilateral powers subject to partisan checks.",
+   "theme": "courts",
+   "uk": "UK judges are appointed by the monarch on advice of the Lord Chancellor and serve until mandatory retirement, reflecting parliamentary sovereignty.",
+   "us": "US Supreme Court justices are appointed by the President, confirmed by the Senate, and serve for life unless they resign or are removed.",
+   "insight": "The contrast shows the UK’s blend of executive and legislative influence versus the US’s strict separation of powers, illustrating different approaches to judicial independence.",
    "sources": [
-    "b3218bc1f271",
-    "e86c61431e04"
+    "bfedd791551d",
+    "0323141af8a3"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "Liberalism’s emphasis on individual rights and limited government is reflected in Democrats’ push for GAO oversight of statistics, seeking transparency and accountability, ideas championed by thinkers such as John Locke.",
+   "text": "The US farm bill embodies liberal ideas of market support for agriculture while also providing state intervention to ensure food security, echoing John Stuart Mill’s balance of individual liberty and social welfare.",
    "sources": [
-    "7caa10d0d3b6"
+    "928a7fa361de"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which party politics influences executive decision‑making in the United Kingdom and the United States.",
+   "question": "Assess the extent to which recent reforms or proposals in the UK and US demonstrate the balance between executive power and legislative oversight.",
    "section": "ukgov | us",
-   "tip": "Compare a UK devolved executive case (Welsh cabinet) with a US presidential case (Trump’s property sale) and evaluate the role of party opposition in each."
+   "tip": "Structure your answer by comparing a UK case (e.g., Welsh cabinet decision) with a US case (e.g., Supreme Court term‑limit proposal), evaluating arguments from both sides."
   }
  },
  "refs": {
+  "c19159f93178": {
+   "id": "c19159f93178",
+   "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
+   "link": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-23T18:00:38Z"
+  },
   "b3218bc1f271": {
    "id": "b3218bc1f271",
    "title": "Campaigners say Welsh Government Cabinet deliberately 'took steps' to weaken Welsh-language education target",
@@ -184,41 +193,41 @@
    "lean": "centre-left",
    "date": "2026-12-23T08:54:59Z"
   },
+  "928a7fa361de": {
+   "id": "928a7fa361de",
+   "title": "Live updates: Trump set to sign farm bill; judge pauses Somali refugee deportation plan",
+   "link": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-23T19:05:25Z"
+  },
+  "673b14310b41": {
+   "id": "673b14310b41",
+   "title": "Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war",
+   "link": "https://www.pbs.org/newshour/politics/democrats-plan-to-call-hegseth-other-pentagon-officials-to-testify-about-the-iran-war",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-22T20:24:39Z"
+  },
+  "0323141af8a3": {
+   "id": "0323141af8a3",
+   "title": "Senator proposes new limits on Supreme Court service",
+   "link": "https://www.scotusblog.com/2026/12/senator-proposes-new-limits-on-supreme-court-service/",
+   "source": "scotusblog",
+   "sourceName": "SCOTUSblog",
+   "lean": "non-partisan",
+   "date": "2026-12-23T14:00:00Z"
+  },
   "bfedd791551d": {
    "id": "bfedd791551d",
-   "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
+   "title": "Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live",
    "link": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
    "source": "guardian",
    "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-12-23T12:09:13Z"
-  },
-  "e86c61431e04": {
-   "id": "e86c61431e04",
-   "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-12-23T11:41:43Z"
-  },
-  "7caa10d0d3b6": {
-   "id": "7caa10d0d3b6",
-   "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-12-23T10:00:00Z"
-  },
-  "e37d540f51a6": {
-   "id": "e37d540f51a6",
-   "title": "I lost an election and ended up in parliament for life. This is why the Lords needs reform | Jason Stockwood",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/23/lords-reform-parliament-peers-expertise",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-12-23T12:00:32Z"
+   "date": "2026-12-23T17:38:36Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
