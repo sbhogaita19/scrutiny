@@ -1,244 +1,199 @@
 {
- "generated_at": "2026-12-22T19:55:05Z",
+ "generated_at": "2026-12-23T01:24:15Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Parliamentary reforms, budget talks and US political moves dominate headlines",
-  "overview": "Today's news covers UK constitutional debates over the House of Lords, a broken budget in Northern Ireland, and US actions on a historic building sale and diversity office revival. These stories illustrate key A‑level concepts of devolution, executive power and party politics.",
+  "headline": "Midweek moves: US property sale, UK devolution talks, election shifts",
+  "overview": "Today's headlines cover a Trump property deal, new devolution negotiations in Wales, and US midterm results reshaping swing‑state strategies. Across the Atlantic, Congress plans oversight of the Iran war and Democrats aim to revive a diversity office.",
   "stories": [
    {
-    "title": "Labour MP cautions against Lords abolition",
-    "section": "ukgov",
-    "topic": "parliament",
-    "what_happened": "Labour MP Karl Turner warned Andy Burnham that abolishing the House of Lords could have unintended consequences. The comment followed Burnham's recent proposal to scrap the upper chamber.",
-    "why_it_matters": "The debate highlights the constitutional role of the UK Parliament's bicameral structure and arguments over checks and balances. It links to AQA's study of the constitution and the purpose of the Lords.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Proponents say the Lords is unelected and undemocratic, so its removal would modernise Parliament."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents warn that abolishing the Lords would eliminate a revising chamber that scrutinises legislation."
-     },
-     {
-      "label": "From the left",
-      "text": "Labour MPs often view the Lords as a barrier to progressive reform."
-     }
-    ],
-    "key_term": {
-     "term": "bicameralism",
-     "definition": "A system where the legislature has two separate chambers."
-    },
-    "exam_use": "Use as evidence in an essay on the advantages and disadvantages of a bicameral parliament.",
-    "sources": [
-     "63db1a9caa2b"
-    ]
-   },
-   {
-    "title": "Northern Ireland budget deadlock resolved",
-    "section": "ukgov",
-    "topic": "devolution",
-    "what_happened": "Stormont ministers reached an agreement to pass a budget after months of stalemate. The deal gave parties more time to negotiate remaining policy issues.",
-    "why_it_matters": "The story illustrates how devolution creates shared executive responsibility and the challenges of power‑sharing in the UK. It connects to the AQA focus on devolution and executive functions.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Unionists say the agreement shows the devolution model can work with compromise."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Nationalists claim the delay exposed flaws in the power‑sharing arrangement."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservative commentators view the settlement as a success of fiscal prudence."
-     }
-    ],
-    "key_term": {
-     "term": "power‑sharing",
-     "definition": "An arrangement where different parties share executive authority."
-    },
-    "exam_use": "Cite as a case study of devolution's impact on budgetary governance in an essay on the effectiveness of devolved institutions.",
-    "sources": [
-     "b1ab4cab5b62"
-    ]
-   },
-   {
-    "title": "Welsh minister threatens to name‑and‑shame developers",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Welsh minister Mark Mansfield said developers failing fire‑safety repairs by year‑end will be publicly named. The policy aims to enforce compliance on apartment blocks.",
-    "why_it_matters": "This reflects executive use of regulatory power to protect public safety, linking to AQA topics on the role of the cabinet and ministerial accountability.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Housing advocates say public naming will pressure firms to act quickly."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Industry groups warn it could damage reputations before due process."
-     },
-     {
-      "label": "From the left",
-      "text": "Labour supporters view it as necessary state intervention for safety."
-     }
-    ],
-    "key_term": {
-     "term": "regulatory enforcement",
-     "definition": "Government action to ensure compliance with laws and standards."
-    },
-    "exam_use": "Use to illustrate how the Welsh Executive can employ enforcement tools in an essay on ministerial powers.",
-    "sources": [
-     "a620e079206d"
-    ]
-   },
-   {
-    "title": "Trump sells historic building for library foundation",
+    "title": "Trump sells historic property to his foundation",
     "section": "us",
-    "topic": "us-constitution",
-    "what_happened": "Former President Donald Trump confirmed a deal to sell a historic building near the White House to his library foundation for $25 million. Critics say the price is far below market value.",
-    "why_it_matters": "The transaction raises questions about presidential use of public assets and the legal limits of executive authority, relevant to the AQA study of the US Constitution and separation of powers.",
+    "topic": "president",
+    "what_happened": "The Trump administration approved the sale of a historic building near the White House to the Donald J. Trump Foundation for $25 million. Critics say the price is far below the market value of the Red Cross headquarters that previously occupied the site.",
+    "why_it_matters": "The deal raises questions about presidential ethics and the use of executive power, a key theme in A‑level US Politics. It also illustrates how the President can influence public‑sector assets.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The administration says the sale complied with all legal requirements."
+      "text": "The administration says the sale complied with all legal requirements and benefits public heritage."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents claim the deal exploits public property for private gain."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservative voices defend the president’s right to manage his legacy."
+      "text": "Opponents claim the transaction breaches conflict‑of‑interest rules and undermines public trust."
      }
     ],
     "key_term": {
-     "term": "executive privilege",
-     "definition": "The right of the president to keep certain communications confidential."
+     "term": "Conflict of interest",
+     "definition": "A situation where a public official's personal interests could improperly influence their official duties."
     },
-    "exam_use": "Reference in an essay evaluating limits on presidential power under the US Constitution.",
+    "exam_use": "Use as evidence in an essay on presidential powers and accountability.",
     "sources": [
      "971764b4e0b4"
     ]
    },
    {
-    "title": "Democrats plan to revive Office of Diversity and Inclusion",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "House Democrats announced a proposal to restore the Office of Diversity and Inclusion if they regain a congressional majority. The office had been eliminated by the previous Republican leadership.",
-    "why_it_matters": "The move demonstrates how party control shapes institutional structures within Congress, tying into AQA content on US party politics and legislative organization.",
+    "title": "Stormont budget breakthrough gives stability",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Prime Minister Andy Burnham thanked Stormont ministers for reaching a budget agreement that stabilises public finances in Northern Ireland. The deal was described as constructive cooperation amid a difficult situation.",
+    "why_it_matters": "The story shows how the UK executive works with devolved administrations, relevant to the AQA topic of devolution and the powers of the Prime Minister and Cabinet.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Democrats say the office promotes equity and better representation."
+      "text": "The agreement demonstrates effective inter‑governmental relations and fiscal responsibility."
      },
      {
       "label": "Critics argue",
-      "text": "Republicans view it as unnecessary bureaucracy and partisan."
-     },
-     {
-      "label": "From the left",
-      "text": "Progressive groups welcome the focus on inclusion."
+      "text": "Some say the deal may limit Stormont’s autonomy by increasing Westminster influence."
      }
     ],
     "key_term": {
-     "term": "institutional reform",
-     "definition": "Changes made to the structure or function of a governmental body."
+     "term": "Devolution",
+     "definition": "The statutory transfer of powers from the central UK government to regional bodies."
     },
-    "exam_use": "Use as evidence of how party shifts can lead to institutional changes in a comparative essay on US legislative politics.",
+    "exam_use": "Cite when discussing the balance of power between Westminster and devolved governments.",
     "sources": [
-     "fa997ae9ba8d"
+     "b1ab4cab5b62"
     ]
    },
    {
-    "title": "Judge orders release of ICE‑detained woman in Seattle",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "A federal judge ordered the release of a woman arrested by ICE on a Seattle airport jet bridge after video evidence sparked public outcry. The ruling came following a habeas corpus petition.",
-    "why_it_matters": "The case highlights judicial oversight of immigration enforcement and civil‑rights protections, linking to AQA topics on the US courts and civil liberties.",
+    "title": "Former Welsh Tory announces General Election bid",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "Emily Price, a former Conservative Member of the Senedd, declared her intention to stand as a candidate in the next UK General Election. The announcement follows internal party discussions about candidate selection.",
+    "why_it_matters": "The move highlights party candidate selection processes and the role of regional politicians in national elections, linking to the AQA unit on political parties and elections.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Civil‑rights groups say the decision upholds constitutional protections."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Immigration officials claim the release undermines enforcement."
+      "label": "From the right",
+      "text": "Party members view the candidacy as a chance to regain seats in Wales."
      },
      {
       "label": "From the left",
-      "text": "Progressive advocates view the ruling as a victory for due process."
+      "text": "Opponents warn it may polarise Welsh politics further."
+     },
+     {
+      "label": "Neutral analysts",
+      "text": "Political scientists note the strategic timing ahead of the election cycle."
      }
     ],
     "key_term": {
-     "term": "habeas corpus",
-     "definition": "A legal action requiring a person under arrest to be brought before a judge."
+     "term": "Candidate selection",
+     "definition": "The process by which a political party chooses individuals to stand for election."
     },
-    "exam_use": "Cite in an essay on the role of the judiciary in protecting individual rights in the US.",
+    "exam_use": "Use as a case study of party dynamics in an essay on UK elections.",
     "sources": [
-     "90204cbd0e4e"
+     "3b4922d53295"
+    ]
+   },
+   {
+    "title": "Democrats plan Iran‑war oversight hearings",
+    "section": "us",
+    "topic": "congress",
+    "what_happened": "A leading Democratic senator announced a series of hearings in January to question Pentagon officials, including Defence Secretary Pete Hegseth, about the ongoing war in Iran. The hearings aim to increase congressional oversight of military actions.",
+    "why_it_matters": "The story illustrates the legislative check on the executive, a core concept in the US Constitution unit of the AQA syllabus.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Oversight hearings are essential for transparency and accountability."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Some claim the hearings could politicise military decisions and hinder operations."
+     }
+    ],
+    "key_term": {
+     "term": "Congressional oversight",
+     "definition": "The authority of Congress to monitor and review actions of the executive branch."
+    },
+    "exam_use": "Reference when evaluating the separation of powers in the US system.",
+    "sources": [
+     "673b14310b41"
+    ]
+   },
+   {
+    "title": "House Democrats aim to revive Diversity Office",
+    "section": "us",
+    "topic": "us-parties",
+    "what_happened": "Democrats plan to restore the Office of Diversity and Inclusion in the House if they regain the majority next month. The office would focus on promoting equity within congressional staff and policy.",
+    "why_it_matters": "The proposal reflects partisan approaches to civil‑rights policy and institutional reform, linking to the AQA topics of civil rights and party politics.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "The office would help address systemic discrimination in government."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opponents see it as unnecessary bureaucracy and partisan overreach."
+     }
+    ],
+    "key_term": {
+     "term": "Affirmative action",
+     "definition": "Policies that aim to increase representation of historically disadvantaged groups."
+    },
+    "exam_use": "Use as evidence in an essay on US civil‑rights legislation and party ideology.",
+    "sources": [
+     "fa997ae9ba8d"
     ]
    }
   ],
   "compare": {
    "theme": "elections",
-   "uk": "The UK saw local election controversy with a councillor charged over false nomination papers, highlighting strict electoral regulations.",
-   "us": "US midterm gains in traditionally red states have prompted parties to reassess swing‑state strategies ahead of the 2028 presidential election.",
-   "insight": "Both systems show how electoral outcomes can reshape party tactics, but the UK focuses on legal compliance while the US emphasizes demographic shifts.",
+   "uk": "Reform councillor Ryan Coogan was charged with falsifying a nomination paper, highlighting strict electoral law enforcement in local elections.",
+   "us": "Democratic gains in traditionally red states this year have prompted parties to reconsider swing‑state strategies for the 2028 presidential election.",
+   "insight": "Both cases show how electoral rules and party performance shape political competition, though the UK example focuses on legal compliance while the US example emphasizes strategic realignment.",
    "sources": [
     "22d3e5d61b66",
     "1cabacdf72ae"
    ]
   },
   "ideas_lens": {
-   "ideology": "conservatism",
-   "text": "Trump’s building sale reflects a conservative emphasis on private ownership and limited government intervention in property matters, echoing ideas from thinkers like Edmund Burke about preserving tradition through private stewardship.",
+   "ideology": "liberalism",
+   "text": "The US Democrats' plan to revive a Diversity and Inclusion office reflects liberalism’s emphasis on individual rights and equality, echoing John Stuart Mill’s arguments for protecting minorities from majoritarian oppression.",
    "sources": [
-    "971764b4e0b4"
+    "fa997ae9ba8d"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which party control influences institutional reforms in the US Congress and the UK Parliament.",
-   "section": "us | ukgov",
-   "tip": "Compare the Democrats’ plan to revive the Office of Diversity and Inclusion with Labour’s proposal to abolish the House of Lords, evaluating motivations and constraints."
+   "question": "Assess the extent to which institutional checks on executive power differ between the UK and the US, using recent examples.",
+   "section": "ukgov | us",
+   "tip": "Compare the UK’s devolution budget deal with the US congressional oversight hearings on the Iran war, focusing on the mechanisms each system uses to limit executive action."
   }
  },
  "refs": {
-  "63db1a9caa2b": {
-   "id": "63db1a9caa2b",
-   "title": "\"Be Careful What You Wish For\" On Lords Abolition, Labour MP Warns Burnham",
-   "link": "https://www.politicshome.com/news/article/be-careful-what-you-wish-for-lords-reform-turner-tells-burnham",
-   "source": "politicshome",
-   "sourceName": "PoliticsHome",
-   "lean": "centre",
-   "date": "2026-12-21T11:05:00Z"
-  },
-  "b1ab4cab5b62": {
-   "id": "b1ab4cab5b62",
-   "title": "Budget deadlock broken but Stormont ministers seek more time",
-   "link": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
-   "source": "bbcni",
-   "sourceName": "BBC Northern Ireland",
-   "lean": "centre",
-   "date": "2026-12-22T19:40:10Z"
-  },
-  "a620e079206d": {
-   "id": "a620e079206d",
-   "title": "Welsh minister threatens to name and shame developers as fire safety deadline looms",
-   "link": "https://nation.cymru/news/welsh-minister-threatens-to-name-and-shame-developers-as-fire-safety-deadline-looms",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-22T19:14:23Z"
-  },
   "971764b4e0b4": {
    "id": "971764b4e0b4",
-   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
    "source": "bbcus",
    "sourceName": "BBC News (US)",
    "lean": "centre",
-   "date": "2026-12-22T19:51:49Z"
+   "date": "2026-12-23T01:08:35Z"
+  },
+  "b1ab4cab5b62": {
+   "id": "b1ab4cab5b62",
+   "title": "Stormont budget breakthrough 'gives us immediate stability'",
+   "link": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
+   "source": "bbcni",
+   "sourceName": "BBC Northern Ireland",
+   "lean": "centre",
+   "date": "2026-12-22T22:16:36Z"
+  },
+  "3b4922d53295": {
+   "id": "3b4922d53295",
+   "title": "Former Tory Senedd Member announces general election bid",
+   "link": "https://nation.cymru/news/former-senedd-member-announces-general-election-bid",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-22T20:28:06Z"
+  },
+  "673b14310b41": {
+   "id": "673b14310b41",
+   "title": "Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war",
+   "link": "https://www.pbs.org/newshour/politics/democrats-plan-to-call-hegseth-other-pentagon-officials-to-testify-about-the-iran-war",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-22T20:24:39Z"
   },
   "fa997ae9ba8d": {
    "id": "fa997ae9ba8d",
@@ -248,15 +203,6 @@
    "sourceName": "The Hill",
    "lean": "centre",
    "date": "2026-12-22T19:29:18Z"
-  },
-  "90204cbd0e4e": {
-   "id": "90204cbd0e4e",
-   "title": "Judge orders release of woman arrested by ICE on Seattle airport jet bridge",
-   "link": "https://www.pbs.org/newshour/politics/judge-orders-release-of-woman-arrested-by-ice-on-seattle-airport-jet-bridge",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
-   "lean": "centre",
-   "date": "2026-12-22T18:55:31Z"
   },
   "22d3e5d61b66": {
    "id": "22d3e5d61b66",
