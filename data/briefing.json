@@ -1,74 +1,141 @@
 {
- "generated_at": "2026-12-23T19:35:54Z",
+ "generated_at": "2026-12-24T01:28:45Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Parliamentary earnings, Welsh language target, US farm bill and court reform",
-  "overview": "Today's news covers scrutiny of MPs' second‑job earnings, Welsh Government decisions on language education, the US farm bill signed by President Trump, and proposals to limit Supreme Court terms. These stories illustrate key debates about accountability, devolution, legislation and constitutional reform.",
+  "headline": "Parliamentary reforms, US court limits and refugee rulings dominate headlines",
+  "overview": "Today’s political news spans the UK and US, covering proposals to curb Supreme Court tenure, debates over House of Lords reform, and a US judge halting refugee deportations. Pressure on politicians over outside earnings and a new homelessness pledge also feature.",
   "stories": [
    {
-    "title": "MPs' outside earnings under fire",
-    "section": "ukpol",
-    "topic": "parliament",
-    "what_happened": "More than 100 MPs were reported to have earned a total of £8 million from second jobs and freelance work. Campaigners are calling for stricter rules on outside income.",
-    "why_it_matters": "The issue raises questions about parliamentary standards and the balance between MPs' private interests and public duties, a core theme of the AQA \"Democracy & participation\" unit. It also touches on the concept of accountability in representative democracy.",
+    "title": "Senator proposes new limits on Supreme Court service",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "A US senator introduced legislation to cap the length of service for Supreme Court justices. The proposal follows a decline in interim docket activity reported by the courts.",
+    "why_it_matters": "The bill raises questions about judicial independence and the balance of power, key themes in the AQA US Constitution and courts unit. It also illustrates how Congress can attempt to shape the judiciary.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Campaigners say tighter rules would restore public trust in Parliament."
+      "text": "Proponents say term limits would prevent lifetime appointments from entrenching ideology."
      },
      {
       "label": "Critics argue",
-      "text": "Some MPs claim the earnings reflect legitimate expertise that benefits legislative work."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservative voices warn that excessive regulation could deter qualified professionals from entering politics."
+      "text": "Opponents warn limits could politicise the Court and undermine its impartiality."
      }
     ],
     "key_term": {
-     "term": "Second‑job earnings",
-     "definition": "Income MPs receive from work outside their parliamentary duties."
+     "term": "Judicial independence",
+     "definition": "The principle that judges should be free from external pressures when making decisions."
     },
-    "exam_use": "Use as evidence in an essay on the effectiveness of parliamentary standards mechanisms.",
+    "exam_use": "Use as evidence in an essay on the separation of powers and judicial reform in the US.",
+    "sources": [
+     "0323141af8a3"
+    ]
+   },
+   {
+    "title": "Burnham pledges to end homelessness by Christmas",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Prime Minister Andy Burnham reiterated his promise to provide a route off the streets for every rough sleeper in England by 25 December. The pledge was made in his first Christmas message as PM.",
+    "why_it_matters": "The pledge highlights executive responsibility for social policy, linking to the AQA UK Government section on the powers and duties of the Prime Minister and Cabinet.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Supporters claim the pledge demonstrates strong leadership and commitment to welfare."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Critics question the feasibility and funding of delivering the promise within a short timeframe."
+     }
+    ],
+    "key_term": {
+     "term": "Executive agenda",
+     "definition": "The set of priorities a government seeks to achieve during its term."
+    },
+    "exam_use": "Cite as a contemporary example when discussing the limits of executive power and policy implementation.",
+    "sources": [
+     "98d99373573e"
+    ]
+   },
+   {
+    "title": "MPs earn £8m from second jobs, campaigners call for curbs",
+    "section": "ukpol",
+    "topic": "pressure",
+    "what_happened": "Campaigners reported that more than 100 MPs earned a total of £8 million from outside employment and freelance work. They are urging stricter rules on MPs’ second jobs.",
+    "why_it_matters": "The issue relates to the AQA UK Politics topic of pressure groups and public accountability, illustrating how civil society can influence parliamentary standards.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Advocates say limits are needed to prevent conflicts of interest and restore public trust."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opponents argue MPs should be free to earn a living and that restrictions could deter talented individuals from entering politics."
+     }
+    ],
+    "key_term": {
+     "term": "Conflict of interest",
+     "definition": "A situation where personal interests could improperly influence official duties."
+    },
+    "exam_use": "Use as evidence in an essay on the role of pressure groups in shaping parliamentary conduct.",
     "sources": [
      "c19159f93178"
     ]
    },
    {
-    "title": "Welsh cabinet drops language‑education target",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Welsh Government Cabinet members voted to remove the manifesto pledge that at least 50% of children attend Welsh‑language schools. Campaigners claim the move weakens the language target.",
-    "why_it_matters": "The decision illustrates devolution in action and the tension between national policy goals and cabinet discretion, relevant to the AQA \"Devolution\" topic. It also raises the issue of policy continuity after elections.",
+    "title": "Federal judge halts US plan to deport Somali refugees",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "U.S. District Judge Myong Joun granted an administrative stay on the Trump administration’s plan to deport thousands of Somali refugees, pausing the policy until at least 8 January.",
+    "why_it_matters": "The ruling demonstrates judicial review of executive immigration actions, a key point in the AQA US Constitution and courts syllabus.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The cabinet says the change reflects realistic budget constraints."
+      "text": "Human‑rights groups praise the decision as protecting vulnerable refugees."
      },
      {
       "label": "Critics argue",
-      "text": "Language activists argue it undermines the preservation of Welsh culture."
-     },
-     {
-      "label": "From the left",
-      "text": "Welsh Labour members view the move as a retreat from progressive language policy."
+      "text": "The administration argues the stay hampers enforcement of immigration law."
      }
     ],
     "key_term": {
-     "term": "Devolution",
-     "definition": "The transfer of powers from the central UK government to regional administrations."
+     "term": "Judicial review",
+     "definition": "The power of courts to assess the legality of actions taken by the executive or legislature."
     },
-    "exam_use": "Cite when discussing the limits of devolved executive authority.",
+    "exam_use": "Reference when discussing checks and balances between the US executive and judiciary.",
     "sources": [
-     "b3218bc1f271"
+     "dfd7024ea6db"
     ]
    },
    {
-    "title": "Trump signs $1.4 trillion farm bill",
+    "title": "Lawyers warn Burnham against abolishing House of Lords",
+    "section": "ukgov",
+    "topic": "parliament",
+    "what_happened": "Senior lawyers urged Prime Minister Andy Burnham to halt his plans to abolish the House of Lords, calling the proposals ‘ill‑considered’.",
+    "why_it_matters": "The debate touches on constitutional reform and the role of the upper chamber, central to the AQA UK Government Constitution and Parliament topics.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Reform advocates claim the Lords is undemocratic and needs replacement."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Legal experts warn abolition could destabilise the constitutional balance and remove a key revising chamber."
+     }
+    ],
+    "key_term": {
+     "term": "Bicameralism",
+     "definition": "A legislative system with two separate chambers, such as the Commons and the Lords."
+    },
+    "exam_use": "Use as a case study when evaluating arguments for and against upper‑chamber reform.",
+    "sources": [
+     "209346a9db97"
+    ]
+   },
+   {
+    "title": "Trump signs $1.4 trillion farm bill into law",
     "section": "us",
-    "topic": "us-elections",
-    "what_happened": "President Trump signed a five‑year farm bill worth $1.4 trillion after Senate approval. The legislation includes subsidies and conservation programs for American agriculture.",
-    "why_it_matters": "The bill shows how the executive can enact major fiscal policy, linking to the AQA \"The President\" and \"Congress\" units on separation of powers and legislative negotiation.",
+    "topic": "congress",
+    "what_happened": "President Trump signed a $1.4 trillion farm bill at Mar‑a‑Lago, completing Congress’s long‑awaited agricultural legislation. The bill includes subsidies and conservation measures.",
+    "why_it_matters": "The story illustrates the interaction between the US President and Congress in law‑making, a core component of the AQA US Politics – Congress unit.",
     "perspectives": [
      {
       "label": "Supporters argue",
@@ -76,141 +143,43 @@
      },
      {
       "label": "Critics argue",
-      "text": "Environmental groups warn the bill insufficiently addresses climate change."
-     },
-     {
-      "label": "From the left",
-      "text": "Progressive Democrats claim the bill favours large agribusiness over small producers."
+      "text": "Environmental groups argue the bill falls short on climate‑friendly farming reforms."
      }
     ],
     "key_term": {
-     "term": "Farm bill",
-     "definition": "A comprehensive piece of legislation that sets agricultural and food policy for several years."
+     "term": "Legislative process",
+     "definition": "The series of steps a proposal undergoes before becoming law, involving both houses of Congress and the President."
     },
-    "exam_use": "Use as a case study of presidential influence on policy making.",
+    "exam_use": "Cite when comparing US and UK legislative procedures in an essay on executive‑legislative relations.",
     "sources": [
-     "928a7fa361de"
-    ]
-   },
-   {
-    "title": "Democrats plan Pentagon oversight hearings",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "A leading Democratic senator announced a series of hearings in January to question Defence Secretary Pete Hegseth about the Iran war. The hearings aim to increase congressional oversight.",
-    "why_it_matters": "The move highlights the role of parties in shaping legislative agendas and the system of checks and balances, key to the AQA \"Congress\" and \"Political parties\" topics.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Democrats say oversight is needed to ensure accountability for foreign interventions."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Republicans warn the hearings could politicise military decisions."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservative commentators argue the hearings may undermine national security."
-     }
-    ],
-    "key_term": {
-     "term": "Oversight hearings",
-     "definition": "Congressional inquiries into executive actions to ensure they comply with law and policy."
-    },
-    "exam_use": "Reference when analysing party influence on legislative scrutiny.",
-    "sources": [
-     "673b14310b41"
-    ]
-   },
-   {
-    "title": "Proposal to limit Supreme Court terms",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "A senator introduced legislation to cap Supreme Court justices' service at 18 years. The proposal follows declining interim docket activity and growing calls for court reform.",
-    "why_it_matters": "The initiative touches on constitutional design and judicial independence, central to the AQA \"US Constitution\" and \"The courts\" units.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Proponents say term limits would reduce politicisation of the Court."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents claim limits could undermine judicial experience and independence."
-     },
-     {
-      "label": "From the left",
-      "text": "Progressive lawmakers view the reform as a way to balance the Court's conservative tilt."
-     }
-    ],
-    "key_term": {
-     "term": "Term limits",
-     "definition": "A legal restriction on the length of time a public official may hold a particular office."
-    },
-    "exam_use": "Use as evidence when discussing arguments for and against judicial reform.",
-    "sources": [
-     "0323141af8a3"
+     "c59b23d799bc"
     ]
    }
   ],
   "compare": {
    "theme": "courts",
-   "uk": "UK judges are appointed by the monarch on advice of the Lord Chancellor and serve until mandatory retirement, reflecting parliamentary sovereignty.",
-   "us": "US Supreme Court justices are appointed by the President, confirmed by the Senate, and serve for life unless they resign or are removed.",
-   "insight": "The contrast shows the UK’s blend of executive and legislative influence versus the US’s strict separation of powers, illustrating different approaches to judicial independence.",
+   "uk": "UK judges interpret statutes but cannot overturn primary legislation, reflecting parliamentary sovereignty.",
+   "us": "US judges can strike down laws as unconstitutional through judicial review, checking legislative power.",
+   "insight": "The contrast shows how the UK relies on parliamentary supremacy while the US embeds a written constitution that limits parliamentary authority.",
    "sources": [
-    "bfedd791551d",
-    "0323141af8a3"
+    "0323141af8a3",
+    "dfd7024ea6db"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The US farm bill embodies liberal ideas of market support for agriculture while also providing state intervention to ensure food security, echoing John Stuart Mill’s balance of individual liberty and social welfare.",
+   "text": "The US judge’s stay on refugee deportations reflects liberalism’s emphasis on individual rights and limited government, echoing John Locke’s ideas of protecting life and liberty.",
    "sources": [
-    "928a7fa361de"
+    "dfd7024ea6db"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which recent reforms or proposals in the UK and US demonstrate the balance between executive power and legislative oversight.",
-   "section": "ukgov | us",
-   "tip": "Structure your answer by comparing a UK case (e.g., Welsh cabinet decision) with a US case (e.g., Supreme Court term‑limit proposal), evaluating arguments from both sides."
+   "question": "Assess the extent to which judicial review can limit executive power in the United States and the United Kingdom.",
+   "section": "us | ukgov",
+   "tip": "Compare the US Supreme Court’s power to strike down legislation with the UK’s principle of parliamentary sovereignty and the limited role of courts."
   }
  },
  "refs": {
-  "c19159f93178": {
-   "id": "c19159f93178",
-   "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
-   "link": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-12-23T18:00:38Z"
-  },
-  "b3218bc1f271": {
-   "id": "b3218bc1f271",
-   "title": "Campaigners say Welsh Government Cabinet deliberately 'took steps' to weaken Welsh-language education target",
-   "link": "https://nation.cymru/news/campaigners-say-welsh-government-cabinet-deliberately-took-steps-to-weaken-welsh-language-education-target",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-23T08:54:59Z"
-  },
-  "928a7fa361de": {
-   "id": "928a7fa361de",
-   "title": "Live updates: Trump set to sign farm bill; judge pauses Somali refugee deportation plan",
-   "link": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-23T19:05:25Z"
-  },
-  "673b14310b41": {
-   "id": "673b14310b41",
-   "title": "Democrats plan to call Hegseth, other Pentagon officials to testify about the Iran war",
-   "link": "https://www.pbs.org/newshour/politics/democrats-plan-to-call-hegseth-other-pentagon-officials-to-testify-about-the-iran-war",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
-   "lean": "centre",
-   "date": "2026-12-22T20:24:39Z"
-  },
   "0323141af8a3": {
    "id": "0323141af8a3",
    "title": "Senator proposes new limits on Supreme Court service",
@@ -220,14 +189,50 @@
    "lean": "non-partisan",
    "date": "2026-12-23T14:00:00Z"
   },
-  "bfedd791551d": {
-   "id": "bfedd791551d",
-   "title": "Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
+  "98d99373573e": {
+   "id": "98d99373573e",
+   "title": "Burnham puts homelessness pledge at heart of first Christmas message",
+   "link": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
    "source": "guardian",
    "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-12-23T17:38:36Z"
+   "date": "2026-12-24T00:01:46Z"
+  },
+  "c19159f93178": {
+   "id": "c19159f93178",
+   "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
+   "link": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-23T18:00:38Z"
+  },
+  "dfd7024ea6db": {
+   "id": "dfd7024ea6db",
+   "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+   "link": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-23T19:46:43Z"
+  },
+  "209346a9db97": {
+   "id": "209346a9db97",
+   "title": "Lawyers warn Burnham against ‘ill-considered’ plans to abolish House of Lords",
+   "link": "https://nation.cymru/news/lawyers-warn-burnham-against-ill-considered-plans-to-abolish-house-of-lords",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-23T13:22:51Z"
+  },
+  "c59b23d799bc": {
+   "id": "c59b23d799bc",
+   "title": "Trump signs farm bill into law",
+   "link": "https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-23T23:09:19Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
