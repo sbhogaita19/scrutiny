@@ -1,238 +1,204 @@
 {
- "generated_at": "2026-12-25T01:19:38Z",
+ "generated_at": "2026-12-25T12:13:26Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Governments grapple with policy, politics and courts this week",
-  "overview": "US President Trump signs a major farm bill and backs an export‑control package, while UK MPs face scrutiny over outside earnings. In Wales, devolution issues dominate health and homelessness debates.",
+  "headline": "Trump to sign chip bill; Welsh devolution issues rise; US parties shift",
+  "overview": "President Trump announced plans to curb China's access to advanced chips, sparking debate over trade and security. In Wales, devolution matters dominate with record temperatures and housing debates, while US Republicans navigate post‑Trump dynamics.",
   "stories": [
    {
-    "title": "Trump signs $1.4 trillion farm bill",
+    "title": "Trump to sign legislation restricting Chinese chip access",
     "section": "us",
     "topic": "us-constitution",
-    "what_happened": "President Trump signed the farm bill into law at Mar‑a‑Lago. The legislation totals $1.4 trillion for agriculture and related programmes.",
-    "why_it_matters": "The bill shows how the US executive can use presidential authority to enact large‑scale fiscal policy, a key point in the A‑level study of the Constitution and executive power.",
+    "what_happened": "President Trump said he will sign a bill that limits China's ability to obtain advanced U.S. computing chips and will retain discretionary powers under the law. The move is presented as a national‑security measure.",
+    "why_it_matters": "The story illustrates executive power and the use of legislation to shape foreign‑policy, linking to A‑level topics on the President’s constitutional role and the balance of powers. It also raises questions about the impact of trade restrictions on the economy.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Pro‑farm groups say the bill secures vital subsidies for farmers and stabilises food supply."
+      "text": "Proponents say the bill protects critical technology and national security from hostile states."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents claim it favours large agribusinesses and increases the national deficit."
+      "text": "Opponents warn it could hurt U.S. tech firms and provoke retaliation, harming global trade."
      }
     ],
     "key_term": {
-     "term": "Executive order",
-     "definition": "A directive issued by the President that has the force of law without parliamentary approval."
+     "term": "Executive discretion",
+     "definition": "The authority of the President to decide how to apply or enforce a law."
     },
-    "exam_use": "Use as evidence of executive influence on fiscal policy in a Constitution‑focused essay.",
+    "exam_use": "Use as evidence in an essay on the limits of presidential power and its effect on international trade.",
     "sources": [
-     "c59b23d799bc"
+     "550945b02c33"
     ]
    },
    {
-    "title": "Trump pledges to sign export‑control bill",
+    "title": "Tom Cotton positions himself apart from Trump",
     "section": "us",
-    "topic": "us-constitution",
-    "what_happened": "President Trump announced he will sign a chip export‑control package despite earlier reservations. The bill aims to restrict certain technology exports.",
-    "why_it_matters": "The move illustrates the tension between national security and commercial interests, relevant to the AQA topic on the powers and limits of the US President.",
+    "topic": "us-parties",
+    "what_happened": "Senator Tom Cotton (R‑Ark.) is promoting an independent conservative stance, seeking to distance himself from President Trump as the GOP looks ahead to 2028. He emphasizes long‑term policy over personal loyalty.",
+    "why_it_matters": "Shows intra‑party dynamics and the role of individual politicians in shaping party ideology, relevant to the AQA study of parties and party systems. Highlights how parties can fragment and re‑brand.",
     "perspectives": [
      {
       "label": "From the right",
-      "text": "Republicans argue the bill protects American tech leadership."
+      "text": "Cotton’s supporters view his independence as a return to principled conservatism."
      },
      {
       "label": "From the left",
-      "text": "Liberals warn it could harm global supply chains and innovation."
+      "text": "Critics see his move as a tactical split to preserve GOP electability."
      }
     ],
     "key_term": {
-     "term": "Separation of powers",
-     "definition": "The division of government responsibilities into distinct branches to limit any one branch’s power."
+     "term": "Party faction",
+     "definition": "A subgroup within a political party that shares distinct policy preferences."
     },
-    "exam_use": "Cite when discussing checks on presidential authority in a Constitution essay.",
+    "exam_use": "Cite when discussing how parties manage internal dissent and leadership challenges.",
     "sources": [
-     "4ebb2c56d2bb"
+     "783e7d1a9721"
     ]
    },
    {
-    "title": "Senator proposes limits on Supreme Court tenure",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "A US senator introduced legislation to cap the length of service for Supreme Court justices. The proposal follows concerns about lifetime appointments.",
-    "why_it_matters": "It raises constitutional questions about judicial independence versus accountability, a core issue in the A‑level US Courts topic.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Advocates say term limits would modernise the judiciary and reduce politicisation."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents contend limits could undermine judicial independence and the Court’s role as a check on other branches."
-     }
-    ],
-    "key_term": {
-     "term": "Judicial review",
-     "definition": "The power of courts to assess the legality of legislative and executive actions."
-    },
-    "exam_use": "Useful for essays on the balance of power between courts and other branches.",
-    "sources": [
-     "0323141af8a3"
-    ]
-   },
-   {
-    "title": "MPs earn £8 m from second jobs",
-    "section": "ukpol",
-    "topic": "pressure",
-    "what_happened": "More than 100 MPs disclosed earnings of £8 million from outside employment. Campaign groups are calling for stricter rules on MPs’ second jobs.",
-    "why_it_matters": "The story highlights the influence of pressure groups and public scrutiny on parliamentary standards, linking to the AQA topic on pressure groups and political participation.",
-    "perspectives": [
-     {
-      "label": "From the left",
-      "text": "Labour supporters argue the earnings show a conflict of interest that erodes public trust."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservative voices claim MPs’ expertise from external work can benefit legislation."
-     }
-    ],
-    "key_term": {
-     "term": "Conflict of interest",
-     "definition": "A situation where personal interests could improperly influence official duties."
-    },
-    "exam_use": "Cite as evidence of pressure‑group impact on parliamentary reform debates.",
-    "sources": [
-     "c19159f93178"
-    ]
-   },
-   {
-    "title": "Welsh First Minister urges NHS winter support",
+    "title": "Welsh village sets Christmas Day temperature record",
     "section": "ukgov",
     "topic": "devolution",
-    "what_happened": "First Minister Rhun ap Iorwerth called on the public to help ease winter pressure on Welsh NHS services. The appeal came amid rising demand and staffing shortages.",
-    "why_it_matters": "The appeal illustrates how devolved administrations exercise health policy powers under the UK constitution, a key point for the Devolution topic.",
+    "what_happened": "A village in north Wales recorded the highest minimum temperature ever on Christmas Day, according to the Met Office. The extreme weather sparked local discussions about climate resilience.",
+    "why_it_matters": "Links to devolution as climate policy is largely devolved to Welsh authorities, illustrating how regional governments respond to environmental challenges. Connects to the AQA focus on powers of devolved administrations.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Welsh health charities praise the call as a needed community response."
+      "label": "Welsh Government",
+      "text": "Welsh officials stress the need for stronger regional climate action."
      },
      {
-      "label": "Critics argue",
-      "text": "Some Welsh Conservatives say the government should invest more rather than rely on public goodwill."
+      "label": "Local residents",
+      "text": "Some residents worry about the impact on agriculture and tourism."
      }
     ],
     "key_term": {
-     "term": "Devolution",
-     "definition": "The statutory transfer of powers from the central UK government to Scotland, Wales and Northern Ireland."
+     "term": "Devolved power",
+     "definition": "Authority transferred from the central UK government to regional bodies like the Welsh Senedd."
     },
-    "exam_use": "Use to show how devolved governments can shape policy within their competencies.",
+    "exam_use": "Use as a case study of devolved governments handling environmental issues.",
     "sources": [
-     "d4aa26a9d5b5"
+     "05164374c91d"
     ]
    },
    {
-    "title": "Plaid Cymru backs community hospital beds",
-    "section": "ukgov",
-    "topic": "parliament",
-    "what_happened": "A Plaid Cymru Senedd backbencher published a report urging the retention of community hospital beds to sustain local health services.",
-    "why_it_matters": "The report demonstrates the role of devolved legislatures in scrutinising and influencing health policy, relevant to the Parliament and Devolution topics.",
+    "title": "Reform UK denies Farage tax investigation",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "Reform UK responded to Nigel Farage’s claim that HMRC was investigating his taxes, stating that no such investigation exists. The party used the moment to defend Farage’s credibility.",
+    "why_it_matters": "Demonstrates how political parties manage media narratives and protect leaders, relevant to the AQA study of party organisation and media relations. Highlights the role of scandal in party politics.",
     "perspectives": [
      {
-      "label": "From the left",
-      "text": "Plaid supporters claim community beds are essential for equitable care."
+      "label": "Reform UK",
+      "text": "The party says the claim is unfounded and a distraction from policy."
      },
      {
-      "label": "From the right",
-      "text": "Opponents argue resources should be centralised for efficiency."
+      "label": "Opposition parties",
+      "text": "Critics suggest the denial reflects broader concerns about transparency."
      }
     ],
     "key_term": {
-     "term": "Senedd",
-     "definition": "The Welsh Parliament, responsible for making laws on devolved matters in Wales."
+     "term": "Party branding",
+     "definition": "The way a political party presents its identity and values to the public."
     },
-    "exam_use": "Evidence of legislative scrutiny at the devolved level for a Parliament essay.",
+    "exam_use": "Reference when analysing how parties handle accusations against prominent members.",
     "sources": [
-     "fc0867de9872"
+     "45d6c4b0f9a6"
+    ]
+   },
+   {
+    "title": "U.S. military to aid immigration enforcement",
+    "section": "us",
+    "topic": "civil-rights",
+    "what_happened": "The Pentagon approved the use of up to 5,000 National Guard troops to provide administrative support for immigration enforcement, following a September agreement. The troops will assist with processing and logistics.",
+    "why_it_matters": "Raises constitutional questions about the military’s role in civilian law enforcement and civil‑rights implications, tying into AQA topics on the separation of powers and individual rights.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Proponents claim the support improves border security and efficiency."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opponents warn it blurs the line between military and civilian duties, risking rights violations."
+     }
+    ],
+    "key_term": {
+     "term": "Posse Comitatus",
+     "definition": "A principle limiting the use of the military for domestic law enforcement."
+    },
+    "exam_use": "Use to discuss constitutional limits on executive use of the armed forces.",
+    "sources": [
+     "18fd92c7a869"
     ]
    }
   ],
   "compare": {
-   "theme": "executives",
-   "uk": "The UK Prime Minister leads the Cabinet and can advise on legislation, but must retain parliamentary confidence.",
-   "us": "The US President can sign bills into law and issue executive orders, operating independently of Congress.",
-   "insight": "The contrast shows the UK’s executive is more directly accountable to Parliament, whereas the US executive has broader unilateral powers.",
+   "theme": "parties",
+   "uk": "Reform UK defended Nigel Farage against tax allegations, showing how a minor party protects its leader’s image.",
+   "us": "Senator Tom Cotton is carving an independent conservative identity, illustrating factional shifts within the Republican Party.",
+   "insight": "Both cases reveal how parties manage internal challenges and public perception, but the UK example focuses on a single leader’s credibility while the US example highlights ideological repositioning within a major party.",
    "sources": [
-    "d4aa26a9d5b5",
-    "4ebb2c56d2bb"
+    "45d6c4b0f9a6",
+    "783e7d1a9721"
    ]
   },
   "ideas_lens": {
-   "ideology": "conservatism",
-   "text": "The farm bill signed by Trump reflects conservative priorities of supporting traditional agriculture and limiting government intervention, echoing ideas from Edmund Burke on preserving established institutions.",
+   "ideology": "liberalism",
+   "text": "The chip‑restriction bill reflects liberalism’s tension between free‑market principles and state intervention to protect individual rights and security, echoing John Stuart Mill’s argument for limiting liberty when it harms others. Critics invoke liberal market ideals, warning that such controls may stifle innovation.",
    "sources": [
-    "c59b23d799bc"
+    "550945b02c33"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which executive power shapes public policy in the UK and the US, using recent examples.",
-   "section": "ukgov | us",
-   "tip": "Compare the UK Prime Minister’s reliance on parliamentary support with the US President’s use of executive orders and signing legislation."
+   "question": "Assess the extent to which executive discretion can be used to shape foreign‑policy, using recent US and UK examples.",
+   "section": "ukgov",
+   "tip": "Compare the US President’s chip bill with a UK devolution response to climate challenges, focusing on constitutional limits and political accountability."
   }
  },
  "refs": {
-  "c59b23d799bc": {
-   "id": "c59b23d799bc",
-   "title": "Trump signs farm bill into law",
-   "link": "https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/",
+  "550945b02c33": {
+   "id": "550945b02c33",
+   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "source": "npr",
+   "sourceName": "NPR",
+   "lean": "centre-left",
+   "date": "2026-12-25T10:56:42Z"
+  },
+  "783e7d1a9721": {
+   "id": "783e7d1a9721",
+   "title": "Tom Cotton plays the long game as GOP looks beyond Trump",
+   "link": "https://thehill.com/homenews/senate/6295816-cotton-shaping-post-trump-republicanism/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-23T23:09:19Z"
+   "date": "2026-12-25T11:00:00Z"
   },
-  "4ebb2c56d2bb": {
-   "id": "4ebb2c56d2bb",
-   "title": "Trump says he will sign export control bill despite reservations",
-   "link": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/",
-   "source": "thehill",
-   "sourceName": "The Hill",
+  "05164374c91d": {
+   "id": "05164374c91d",
+   "title": "Welsh village breaks UK Christmas Day temperature record",
+   "link": "https://nation.cymru/news/welsh-village-breaks-uk-christmas-day-temperature-record",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-25T11:26:51Z"
+  },
+  "45d6c4b0f9a6": {
+   "id": "45d6c4b0f9a6",
+   "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+   "link": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
    "lean": "centre",
-   "date": "2026-12-24T18:27:49Z"
+   "date": "2026-12-24T01:50:32Z"
   },
-  "0323141af8a3": {
-   "id": "0323141af8a3",
-   "title": "Senator proposes new limits on Supreme Court service",
-   "link": "https://www.scotusblog.com/2026/12/senator-proposes-new-limits-on-supreme-court-service/",
-   "source": "scotusblog",
-   "sourceName": "SCOTUSblog",
-   "lean": "non-partisan",
-   "date": "2026-12-23T14:00:00Z"
-  },
-  "c19159f93178": {
-   "id": "c19159f93178",
-   "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
-   "link": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-12-23T18:00:38Z"
-  },
-  "d4aa26a9d5b5": {
-   "id": "d4aa26a9d5b5",
-   "title": "First Minister urges public to help ease winter pressures on Welsh NHS",
-   "link": "https://nation.cymru/news/first-minister-urges-public-to-help-ease-winter-pressures-on-welsh-nhs",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-24T12:09:50Z"
-  },
-  "fc0867de9872": {
-   "id": "fc0867de9872",
-   "title": "Plaid backbencher backs keeping community hospital beds",
-   "link": "https://nation.cymru/news/plaid-backbencher-backs-keeping-community-hospital-beds",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-24T20:15:10Z"
+  "18fd92c7a869": {
+   "id": "18fd92c7a869",
+   "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
+   "link": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-24T21:14:30Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
