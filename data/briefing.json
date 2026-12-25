@@ -1,237 +1,202 @@
 {
- "generated_at": "2026-12-24T19:31:00Z",
+ "generated_at": "2026-12-25T01:19:38Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Governments grapple with homelessness, courts, and party tensions",
-  "overview": "UK leaders address winter NHS pressure and homelessness, while US courts face reform proposals and a judge blocks a refugee deportation plan. Party dynamics intensify in both Westminster and Washington.",
+  "headline": "Governments grapple with policy, politics and courts this week",
+  "overview": "US President Trump signs a major farm bill and backs an export‑control package, while UK MPs face scrutiny over outside earnings. In Wales, devolution issues dominate health and homelessness debates.",
   "stories": [
    {
-    "title": "Welsh NHS urged to ease winter pressure",
-    "section": "ukgov",
-    "topic": "devolution",
-    "what_happened": "First Minister urged the public to help reduce strain on Welsh NHS services during the winter months. The call came amid rising demand for health care ahead of Christmas.",
-    "why_it_matters": "Devolution gives Wales authority over health policy, illustrating how power is shared between the UK government and the Welsh administration. The story shows the practical impact of devolved responsibilities on public services.",
-    "perspectives": [
-     {
-      "label": "Welsh Government argues",
-      "text": "The call demonstrates the government's duty to protect citizens' health under devolved powers."
-     },
-     {
-      "label": "Opposition critics argue",
-      "text": "Opponents say the government has failed to fund the NHS adequately, leading to winter crises."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservatives stress personal responsibility and community volunteering to ease NHS pressure."
-     }
-    ],
-    "key_term": {
-     "term": "Devolution",
-     "definition": "The transfer of powers from the central UK government to Scotland, Wales and Northern Ireland."
-    },
-    "exam_use": "Use as evidence of how devolution shapes health policy in an essay on the advantages and challenges of devolved governance.",
-    "sources": [
-     "d4aa26a9d5b5"
-    ]
-   },
-   {
-    "title": "Labour faces legal challenge over brownfield exemptions",
-    "section": "ukgov",
-    "topic": "judiciary",
-    "what_happened": "A conservation group filed a legal challenge claiming the UK government’s exemption of most brownfield sites from biodiversity rules is unlawful. The case targets a Labour decision to relax planning restrictions.",
-    "why_it_matters": "The judiciary can check government policy, illustrating the principle of judicial review in the UK constitution. It highlights tension between environmental protection and housing development.",
+    "title": "Trump signs $1.4 trillion farm bill",
+    "section": "us",
+    "topic": "us-constitution",
+    "what_happened": "President Trump signed the farm bill into law at Mar‑a‑Lago. The legislation totals $1.4 trillion for agriculture and related programmes.",
+    "why_it_matters": "The bill shows how the US executive can use presidential authority to enact large‑scale fiscal policy, a key point in the A‑level study of the Constitution and executive power.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Environmentalists say the courts are upholding the rule of law and protecting nature."
+      "text": "Pro‑farm groups say the bill secures vital subsidies for farmers and stabilises food supply."
      },
      {
       "label": "Critics argue",
-      "text": "Housing advocates claim the challenge delays needed construction and worsens the housing crisis."
+      "text": "Opponents claim it favours large agribusinesses and increases the national deficit."
+     }
+    ],
+    "key_term": {
+     "term": "Executive order",
+     "definition": "A directive issued by the President that has the force of law without parliamentary approval."
+    },
+    "exam_use": "Use as evidence of executive influence on fiscal policy in a Constitution‑focused essay.",
+    "sources": [
+     "c59b23d799bc"
+    ]
+   },
+   {
+    "title": "Trump pledges to sign export‑control bill",
+    "section": "us",
+    "topic": "us-constitution",
+    "what_happened": "President Trump announced he will sign a chip export‑control package despite earlier reservations. The bill aims to restrict certain technology exports.",
+    "why_it_matters": "The move illustrates the tension between national security and commercial interests, relevant to the AQA topic on the powers and limits of the US President.",
+    "perspectives": [
+     {
+      "label": "From the right",
+      "text": "Republicans argue the bill protects American tech leadership."
      },
      {
       "label": "From the left",
-      "text": "Labour supporters contend the exemption is necessary for affordable homes."
+      "text": "Liberals warn it could harm global supply chains and innovation."
      }
     ],
     "key_term": {
-     "term": "Judicial review",
-     "definition": "A process by which courts examine the lawfulness of governmental actions."
+     "term": "Separation of powers",
+     "definition": "The division of government responsibilities into distinct branches to limit any one branch’s power."
     },
-    "exam_use": "Cite in an essay on the role of the judiciary in checking executive power and shaping policy outcomes.",
+    "exam_use": "Cite when discussing checks on presidential authority in a Constitution essay.",
     "sources": [
-     "db6d05954cc2"
-    ]
-   },
-   {
-    "title": "US Senate aides expect GOP to block Trump’s Red Cross deal",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "Republican Senate aides said many GOP members will join Democrats to block President Trump’s proposal to sell the American Red Cross. They described the plan as corrupt.",
-    "why_it_matters": "The episode shows party alignment and bipartisan cooperation in Congress, relevant to the AQA topic of parties and legislative behaviour in the US system.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Democrats view the block as protecting a humanitarian organisation from political misuse."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Trump supporters claim the opposition is a partisan attempt to undermine the President’s agenda."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservatives stress the need for fiscal responsibility and transparency in charitable dealings."
-     }
-    ],
-    "key_term": {
-     "term": "Bipartisanship",
-     "definition": "Cooperation between two major political parties to achieve a legislative outcome."
-    },
-    "exam_use": "Use as evidence in an essay comparing party discipline and cross‑party alliances in US Congress.",
-    "sources": [
-     "8672fdb743e9"
+     "4ebb2c56d2bb"
     ]
    },
    {
     "title": "Senator proposes limits on Supreme Court tenure",
     "section": "us",
     "topic": "us-courts",
-    "what_happened": "A US senator introduced legislation to cap the length of service for Supreme Court justices. The proposal follows concerns about the Court’s increasing politicisation.",
-    "why_it_matters": "The move touches on constitutional design and the balance of power between the judiciary and legislature, linking to the AQA focus on the US Constitution and courts.",
+    "what_happened": "A US senator introduced legislation to cap the length of service for Supreme Court justices. The proposal follows concerns about lifetime appointments.",
+    "why_it_matters": "It raises constitutional questions about judicial independence versus accountability, a core issue in the A‑level US Courts topic.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents say term limits would reduce politicisation and increase accountability."
+      "text": "Advocates say term limits would modernise the judiciary and reduce politicisation."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents warn that limits could undermine judicial independence and the Court’s expertise."
-     },
-     {
-      "label": "From the left",
-      "text": "Progressives view limits as a way to diversify the Court’s composition."
+      "text": "Opponents contend limits could undermine judicial independence and the Court’s role as a check on other branches."
      }
     ],
     "key_term": {
-     "term": "Judicial independence",
-     "definition": "The principle that courts should decide cases free from political pressure."
+     "term": "Judicial review",
+     "definition": "The power of courts to assess the legality of legislative and executive actions."
     },
-    "exam_use": "Reference in an essay discussing reforms to the US judicial system and their constitutional implications.",
+    "exam_use": "Useful for essays on the balance of power between courts and other branches.",
     "sources": [
      "0323141af8a3"
     ]
    },
    {
-    "title": "Federal judge halts Trump administration’s Somali refugee deportations",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "U.S. District Judge Myong Joun issued an administrative stay, stopping the deportation of thousands of Somali refugees until at least 8 January. The ruling followed lawsuits by refugee organisations.",
-    "why_it_matters": "The case illustrates judicial review of executive immigration policy, a key area of US constitutional law and human rights protection.",
+    "title": "MPs earn £8 m from second jobs",
+    "section": "ukpol",
+    "topic": "pressure",
+    "what_happened": "More than 100 MPs disclosed earnings of £8 million from outside employment. Campaign groups are calling for stricter rules on MPs’ second jobs.",
+    "why_it_matters": "The story highlights the influence of pressure groups and public scrutiny on parliamentary standards, linking to the AQA topic on pressure groups and political participation.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Human‑rights groups say the stay protects vulnerable refugees from unlawful removal."
-     },
-     {
-      "label": "Critics argue",
-      "text": "The administration argues the policy is necessary for border security and immigration control."
+      "label": "From the left",
+      "text": "Labour supporters argue the earnings show a conflict of interest that erodes public trust."
      },
      {
       "label": "From the right",
-      "text": "Conservatives stress the need for strict immigration enforcement."
-     }
-    ],
-    "key_term": {
-     "term": "Administrative stay",
-     "definition": "A court order temporarily suspending the implementation of a government action."
-    },
-    "exam_use": "Use as a case study of how courts can intervene in executive decisions on immigration.",
-    "sources": [
-     "dfd7024ea6db"
-    ]
-   },
-   {
-    "title": "UK parties face scrutiny over MPs’ second‑job earnings",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "Campaigners reported that over 100 MPs earned a total of £8 million from second jobs and freelance work, prompting calls for stricter rules on outside income. Senior Tory MPs were among the highest earners.",
-    "why_it_matters": "The issue raises questions about political accountability and the influence of external interests on elected representatives, linking to the AQA focus on parties and pressure groups.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Advocates for reform say the earnings create conflicts of interest that undermine public trust."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Some MPs claim outside work brings valuable expertise and does not affect their parliamentary duties."
-     },
-     {
-      "label": "From the left",
-      "text": "Labour supporters argue the scandal shows the need for greater regulation of MPs’ financial interests."
+      "text": "Conservative voices claim MPs’ expertise from external work can benefit legislation."
      }
     ],
     "key_term": {
      "term": "Conflict of interest",
      "definition": "A situation where personal interests could improperly influence official duties."
     },
-    "exam_use": "Cite when discussing the role of pressure groups and public expectations of political integrity.",
+    "exam_use": "Cite as evidence of pressure‑group impact on parliamentary reform debates.",
     "sources": [
      "c19159f93178"
+    ]
+   },
+   {
+    "title": "Welsh First Minister urges NHS winter support",
+    "section": "ukgov",
+    "topic": "devolution",
+    "what_happened": "First Minister Rhun ap Iorwerth called on the public to help ease winter pressure on Welsh NHS services. The appeal came amid rising demand and staffing shortages.",
+    "why_it_matters": "The appeal illustrates how devolved administrations exercise health policy powers under the UK constitution, a key point for the Devolution topic.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Welsh health charities praise the call as a needed community response."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Some Welsh Conservatives say the government should invest more rather than rely on public goodwill."
+     }
+    ],
+    "key_term": {
+     "term": "Devolution",
+     "definition": "The statutory transfer of powers from the central UK government to Scotland, Wales and Northern Ireland."
+    },
+    "exam_use": "Use to show how devolved governments can shape policy within their competencies.",
+    "sources": [
+     "d4aa26a9d5b5"
+    ]
+   },
+   {
+    "title": "Plaid Cymru backs community hospital beds",
+    "section": "ukgov",
+    "topic": "parliament",
+    "what_happened": "A Plaid Cymru Senedd backbencher published a report urging the retention of community hospital beds to sustain local health services.",
+    "why_it_matters": "The report demonstrates the role of devolved legislatures in scrutinising and influencing health policy, relevant to the Parliament and Devolution topics.",
+    "perspectives": [
+     {
+      "label": "From the left",
+      "text": "Plaid supporters claim community beds are essential for equitable care."
+     },
+     {
+      "label": "From the right",
+      "text": "Opponents argue resources should be centralised for efficiency."
+     }
+    ],
+    "key_term": {
+     "term": "Senedd",
+     "definition": "The Welsh Parliament, responsible for making laws on devolved matters in Wales."
+    },
+    "exam_use": "Evidence of legislative scrutiny at the devolved level for a Parliament essay.",
+    "sources": [
+     "fc0867de9872"
     ]
    }
   ],
   "compare": {
-   "theme": "courts",
-   "uk": "UK courts can review government decisions, as seen in the legal challenge over brownfield exemptions, demonstrating judicial review within a parliamentary system.",
-   "us": "US courts also check executive power, illustrated by a federal judge halting refugee deportations and a senator proposing Supreme Court term limits.",
-   "insight": "Both systems use courts to balance other branches, but the UK relies on parliamentary sovereignty while the US emphasizes constitutional separation of powers.",
+   "theme": "executives",
+   "uk": "The UK Prime Minister leads the Cabinet and can advise on legislation, but must retain parliamentary confidence.",
+   "us": "The US President can sign bills into law and issue executive orders, operating independently of Congress.",
+   "insight": "The contrast shows the UK’s executive is more directly accountable to Parliament, whereas the US executive has broader unilateral powers.",
    "sources": [
-    "db6d05954cc2",
-    "dfd7024ea6db",
-    "0323141af8a3"
+    "d4aa26a9d5b5",
+    "4ebb2c56d2bb"
    ]
   },
   "ideas_lens": {
    "ideology": "conservatism",
-   "text": "Conservative thinkers stress limited government and personal responsibility; the Welsh NHS appeal for community help and the US GOP’s opposition to the Red Cross deal both echo these principles.",
+   "text": "The farm bill signed by Trump reflects conservative priorities of supporting traditional agriculture and limiting government intervention, echoing ideas from Edmund Burke on preserving established institutions.",
    "sources": [
-    "d4aa26a9d5b5",
-    "8672fdb743e9"
+    "c59b23d799bc"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which judicial review limits executive power in the UK and the US, using recent court cases as examples.",
-   "section": "ideas",
-   "tip": "Structure the answer by comparing the legal basis, scope and political impact of judicial review in each country."
+   "question": "Assess the extent to which executive power shapes public policy in the UK and the US, using recent examples.",
+   "section": "ukgov | us",
+   "tip": "Compare the UK Prime Minister’s reliance on parliamentary support with the US President’s use of executive orders and signing legislation."
   }
  },
  "refs": {
-  "d4aa26a9d5b5": {
-   "id": "d4aa26a9d5b5",
-   "title": "First Minister urges public to help ease winter pressures on Welsh NHS",
-   "link": "https://nation.cymru/news/first-minister-urges-public-to-help-ease-winter-pressures-on-welsh-nhs",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-24T12:09:50Z"
-  },
-  "db6d05954cc2": {
-   "id": "db6d05954cc2",
-   "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
-   "link": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-12-24T14:00:26Z"
-  },
-  "8672fdb743e9": {
-   "id": "8672fdb743e9",
-   "title": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
-   "link": "https://thehill.com/homenews/senate/6300600-gop-to-block-trump-red-cross-sale/",
+  "c59b23d799bc": {
+   "id": "c59b23d799bc",
+   "title": "Trump signs farm bill into law",
+   "link": "https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-24T11:00:00Z"
+   "date": "2026-12-23T23:09:19Z"
+  },
+  "4ebb2c56d2bb": {
+   "id": "4ebb2c56d2bb",
+   "title": "Trump says he will sign export control bill despite reservations",
+   "link": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-24T18:27:49Z"
   },
   "0323141af8a3": {
    "id": "0323141af8a3",
@@ -242,15 +207,6 @@
    "lean": "non-partisan",
    "date": "2026-12-23T14:00:00Z"
   },
-  "dfd7024ea6db": {
-   "id": "dfd7024ea6db",
-   "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-   "link": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
-   "lean": "centre",
-   "date": "2026-12-23T19:46:43Z"
-  },
   "c19159f93178": {
    "id": "c19159f93178",
    "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
@@ -259,6 +215,24 @@
    "sourceName": "The Guardian",
    "lean": "centre-left",
    "date": "2026-12-23T18:00:38Z"
+  },
+  "d4aa26a9d5b5": {
+   "id": "d4aa26a9d5b5",
+   "title": "First Minister urges public to help ease winter pressures on Welsh NHS",
+   "link": "https://nation.cymru/news/first-minister-urges-public-to-help-ease-winter-pressures-on-welsh-nhs",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-24T12:09:50Z"
+  },
+  "fc0867de9872": {
+   "id": "fc0867de9872",
+   "title": "Plaid backbencher backs keeping community hospital beds",
+   "link": "https://nation.cymru/news/plaid-backbencher-backs-keeping-community-hospital-beds",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-24T20:15:10Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
