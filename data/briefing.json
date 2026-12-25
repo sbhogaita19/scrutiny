@@ -1,157 +1,156 @@
 {
- "generated_at": "2026-12-25T12:13:26Z",
+ "generated_at": "2026-12-25T19:19:11Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Trump to sign chip bill; Welsh devolution issues rise; US parties shift",
-  "overview": "President Trump announced plans to curb China's access to advanced chips, sparking debate over trade and security. In Wales, devolution matters dominate with record temperatures and housing debates, while US Republicans navigate post‑Trump dynamics.",
+  "headline": "Trump to curb China chip access as UK devolution projects advance",
+  "overview": "President Trump announced plans to sign a bill limiting Chinese access to advanced computing chips. In Wales, a £4.2m redevelopment of Wrexham’s Hippodrome and new walking routes illustrate ongoing devolution initiatives.",
   "stories": [
    {
-    "title": "Trump to sign legislation restricting Chinese chip access",
+    "title": "Trump signs bill restricting Chinese chip exports",
     "section": "us",
     "topic": "us-constitution",
-    "what_happened": "President Trump said he will sign a bill that limits China's ability to obtain advanced U.S. computing chips and will retain discretionary powers under the law. The move is presented as a national‑security measure.",
-    "why_it_matters": "The story illustrates executive power and the use of legislation to shape foreign‑policy, linking to A‑level topics on the President’s constitutional role and the balance of powers. It also raises questions about the impact of trade restrictions on the economy.",
+    "what_happened": "President Trump said he will sign legislation that limits China’s access to advanced U.S. computing chips while retaining discretionary powers under the bill.",
+    "why_it_matters": "The move tests the balance of power between the executive and Congress, a key theme in the A-level study of the U.S. Constitution.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents say the bill protects critical technology and national security from hostile states."
+      "text": "They claim the restriction protects national security and American tech leadership."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents warn it could hurt U.S. tech firms and provoke retaliation, harming global trade."
+      "text": "They warn it could provoke trade retaliation and hurt U.S. businesses."
      }
     ],
     "key_term": {
      "term": "Executive discretion",
-     "definition": "The authority of the President to decide how to apply or enforce a law."
+     "definition": "The president’s authority to decide how to apply a law within limits set by Congress."
     },
-    "exam_use": "Use as evidence in an essay on the limits of presidential power and its effect on international trade.",
+    "exam_use": "Use as evidence in an essay on the separation of powers and executive authority in the U.S. Constitution.",
     "sources": [
      "550945b02c33"
     ]
    },
    {
-    "title": "Tom Cotton positions himself apart from Trump",
+    "title": "Congress considers banning foreign religious‑persecution lobbyists",
     "section": "us",
-    "topic": "us-parties",
-    "what_happened": "Senator Tom Cotton (R‑Ark.) is promoting an independent conservative stance, seeking to distance himself from President Trump as the GOP looks ahead to 2028. He emphasizes long‑term policy over personal loyalty.",
-    "why_it_matters": "Shows intra‑party dynamics and the role of individual politicians in shaping party ideology, relevant to the AQA study of parties and party systems. Highlights how parties can fragment and re‑brand.",
+    "topic": "us-pressure",
+    "what_happened": "A report highlighted that the U.S. allows lobbyists representing countries with widespread religious persecution, such as Nigeria, to operate in Washington.",
+    "why_it_matters": "The issue raises questions about how pressure groups influence policy, linking to the AQA topic of interest groups and lobbying.",
     "perspectives": [
-     {
-      "label": "From the right",
-      "text": "Cotton’s supporters view his independence as a return to principled conservatism."
-     },
      {
       "label": "From the left",
-      "text": "Critics see his move as a tactical split to preserve GOP electability."
+      "text": "Advocates say tighter rules are needed to protect human rights."
+     },
+     {
+      "label": "From the right",
+      "text": "Some argue existing regulations are sufficient and that bans could limit free speech."
      }
     ],
     "key_term": {
-     "term": "Party faction",
-     "definition": "A subgroup within a political party that shares distinct policy preferences."
+     "term": "Pressure group",
+     "definition": "An organised group that seeks to influence public policy without seeking electoral office."
     },
-    "exam_use": "Cite when discussing how parties manage internal dissent and leadership challenges.",
+    "exam_use": "Cite in a discussion of the role and regulation of interest groups in the U.S. political system.",
     "sources": [
-     "783e7d1a9721"
+     "8de06dc4ba0d"
     ]
    },
    {
-    "title": "Welsh village sets Christmas Day temperature record",
+    "title": "Wrexham’s Hippodrome site set for £4.2m redevelopment",
     "section": "ukgov",
     "topic": "devolution",
-    "what_happened": "A village in north Wales recorded the highest minimum temperature ever on Christmas Day, according to the Met Office. The extreme weather sparked local discussions about climate resilience.",
-    "why_it_matters": "Links to devolution as climate policy is largely devolved to Welsh authorities, illustrating how regional governments respond to environmental challenges. Connects to the AQA focus on powers of devolved administrations.",
-    "perspectives": [
-     {
-      "label": "Welsh Government",
-      "text": "Welsh officials stress the need for stronger regional climate action."
-     },
-     {
-      "label": "Local residents",
-      "text": "Some residents worry about the impact on agriculture and tourism."
-     }
-    ],
-    "key_term": {
-     "term": "Devolved power",
-     "definition": "Authority transferred from the central UK government to regional bodies like the Welsh Senedd."
-    },
-    "exam_use": "Use as a case study of devolved governments handling environmental issues.",
-    "sources": [
-     "05164374c91d"
-    ]
-   },
-   {
-    "title": "Reform UK denies Farage tax investigation",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "Reform UK responded to Nigel Farage’s claim that HMRC was investigating his taxes, stating that no such investigation exists. The party used the moment to defend Farage’s credibility.",
-    "why_it_matters": "Demonstrates how political parties manage media narratives and protect leaders, relevant to the AQA study of party organisation and media relations. Highlights the role of scandal in party politics.",
-    "perspectives": [
-     {
-      "label": "Reform UK",
-      "text": "The party says the claim is unfounded and a distraction from policy."
-     },
-     {
-      "label": "Opposition parties",
-      "text": "Critics suggest the denial reflects broader concerns about transparency."
-     }
-    ],
-    "key_term": {
-     "term": "Party branding",
-     "definition": "The way a political party presents its identity and values to the public."
-    },
-    "exam_use": "Reference when analysing how parties handle accusations against prominent members.",
-    "sources": [
-     "45d6c4b0f9a6"
-    ]
-   },
-   {
-    "title": "U.S. military to aid immigration enforcement",
-    "section": "us",
-    "topic": "civil-rights",
-    "what_happened": "The Pentagon approved the use of up to 5,000 National Guard troops to provide administrative support for immigration enforcement, following a September agreement. The troops will assist with processing and logistics.",
-    "why_it_matters": "Raises constitutional questions about the military’s role in civilian law enforcement and civil‑rights implications, tying into AQA topics on the separation of powers and individual rights.",
+    "what_happened": "A £4.2m scheme to revamp the old Hippodrome site and surrounding streets in Wrexham was announced.",
+    "why_it_matters": "The project illustrates how devolved administrations allocate funding and manage local development, relevant to the UK Government’s devolution topic.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents claim the support improves border security and efficiency."
+      "text": "They see it as boosting the local economy and cultural heritage."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents warn it blurs the line between military and civilian duties, risking rights violations."
+      "text": "They question the cost and priority of spending amid other local needs."
      }
     ],
     "key_term": {
-     "term": "Posse Comitatus",
-     "definition": "A principle limiting the use of the military for domestic law enforcement."
+     "term": "Devolution",
+     "definition": "The statutory transfer of powers from the central UK government to regional bodies."
     },
-    "exam_use": "Use to discuss constitutional limits on executive use of the armed forces.",
+    "exam_use": "Use as a case study of devolved government action in an essay on the advantages and challenges of devolution.",
     "sources": [
-     "18fd92c7a869"
+     "f890b4837347"
+    ]
+   },
+   {
+    "title": "Residents propose new walking and cycling routes in Wales",
+    "section": "ukpol",
+    "topic": "pressure",
+    "what_happened": "Nine new walking and cycling routes have been suggested by residents for inclusion in a Welsh county’s active transport plan.",
+    "why_it_matters": "The initiative shows how local pressure groups can shape policy, linking to the A-level topic of pressure groups and public participation.",
+    "perspectives": [
+     {
+      "label": "From the left",
+      "text": "Advocates argue it promotes sustainable transport and community health."
+     },
+     {
+      "label": "From the right",
+      "text": "Skeptics worry about the financial burden on local councils."
+     }
+    ],
+    "key_term": {
+     "term": "Grassroots campaign",
+     "definition": "A bottom‑up effort by ordinary citizens to influence political decisions."
+    },
+    "exam_use": "Reference when evaluating the impact of local pressure groups on policy decisions.",
+    "sources": [
+     "45078e398426"
+    ]
+   },
+   {
+    "title": "Tom Cotton positions himself beyond Trump within GOP",
+    "section": "us",
+    "topic": "us-parties",
+    "what_happened": "Senator Tom Cotton is emerging as an independent conservative voice, seeking distance from President Trump as the GOP looks ahead.",
+    "why_it_matters": "The story highlights intra‑party dynamics and factionalism, key concepts in the study of U.S. political parties.",
+    "perspectives": [
+     {
+      "label": "From the right",
+      "text": "Supporters view Cotton as preserving conservative principles without Trump’s polarising style."
+     },
+     {
+      "label": "From the left",
+      "text": "Critics see his move as a strategic bid for personal ambition rather than principle."
+     }
+    ],
+    "key_term": {
+     "term": "Factionalism",
+     "definition": "Division within a political party into groups with differing priorities or ideologies."
+    },
+    "exam_use": "Use to illustrate party fragmentation in an essay on U.S. party politics.",
+    "sources": [
+     "783e7d1a9721"
     ]
    }
   ],
   "compare": {
-   "theme": "parties",
-   "uk": "Reform UK defended Nigel Farage against tax allegations, showing how a minor party protects its leader’s image.",
-   "us": "Senator Tom Cotton is carving an independent conservative identity, illustrating factional shifts within the Republican Party.",
-   "insight": "Both cases reveal how parties manage internal challenges and public perception, but the UK example focuses on a single leader’s credibility while the US example highlights ideological repositioning within a major party.",
+   "theme": "executives",
+   "uk": "The UK Prime Minister can exercise discretion under new chip legislation, but must work within parliamentary constraints.",
+   "us": "The US President can sign the chip bill but must act within powers granted by Congress, retaining executive discretion.",
+   "insight": "Both systems grant executives discretion, yet the UK relies on parliamentary sovereignty while the US emphasizes constitutional separation of powers.",
    "sources": [
-    "45d6c4b0f9a6",
-    "783e7d1a9721"
+    "550945b02c33"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The chip‑restriction bill reflects liberalism’s tension between free‑market principles and state intervention to protect individual rights and security, echoing John Stuart Mill’s argument for limiting liberty when it harms others. Critics invoke liberal market ideals, warning that such controls may stifle innovation.",
+   "text": "The chip restriction reflects liberalism’s emphasis on protecting individual rights and market freedoms from foreign control, echoing John Locke’s ideas about safeguarding liberty.",
    "sources": [
     "550945b02c33"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which executive discretion can be used to shape foreign‑policy, using recent US and UK examples.",
-   "section": "ukgov",
-   "tip": "Compare the US President’s chip bill with a UK devolution response to climate challenges, focusing on constitutional limits and political accountability."
+   "question": "Assess the extent to which executive discretion in the United States and the United Kingdom is limited by other branches of government.",
+   "section": "us | ukgov",
+   "tip": "Compare constitutional/legal frameworks and give recent examples such as the US chip bill and UK devolution decisions."
   }
  },
  "refs": {
@@ -164,6 +163,33 @@
    "lean": "centre-left",
    "date": "2026-12-25T10:56:42Z"
   },
+  "8de06dc4ba0d": {
+   "id": "8de06dc4ba0d",
+   "title": "Congress can shut down the persecutor lobby",
+   "link": "https://thehill.com/opinion/international/6287148-ban-foreign-persecutor-lobbyists/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-25T14:00:00Z"
+  },
+  "f890b4837347": {
+   "id": "f890b4837347",
+   "title": "£4.2m revamp planned for Wrexham’s old Hippodrome site and surrounding streets",
+   "link": "https://nation.cymru/news/ps42m-revamp-planned-for-wrexhams-old-hippodrome-site-and-surrounding-streets",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-25T18:32:32Z"
+  },
+  "45078e398426": {
+   "id": "45078e398426",
+   "title": "Residents suggest nine new walking and cycling routes they’d like to see",
+   "link": "https://nation.cymru/news/residents-suggest-nine-new-walking-and-cycling-routes-theyd-like-to-see",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-25T17:33:07Z"
+  },
   "783e7d1a9721": {
    "id": "783e7d1a9721",
    "title": "Tom Cotton plays the long game as GOP looks beyond Trump",
@@ -172,33 +198,6 @@
    "sourceName": "The Hill",
    "lean": "centre",
    "date": "2026-12-25T11:00:00Z"
-  },
-  "05164374c91d": {
-   "id": "05164374c91d",
-   "title": "Welsh village breaks UK Christmas Day temperature record",
-   "link": "https://nation.cymru/news/welsh-village-breaks-uk-christmas-day-temperature-record",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-25T11:26:51Z"
-  },
-  "45d6c4b0f9a6": {
-   "id": "45d6c4b0f9a6",
-   "title": "Farage taxes not being investigated by HMRC, Reform UK says",
-   "link": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
-   "source": "bbc",
-   "sourceName": "BBC News",
-   "lean": "centre",
-   "date": "2026-12-24T01:50:32Z"
-  },
-  "18fd92c7a869": {
-   "id": "18fd92c7a869",
-   "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
-   "link": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
-   "lean": "centre",
-   "date": "2026-12-24T21:14:30Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
