@@ -1,156 +1,177 @@
 {
- "generated_at": "2026-12-25T19:19:11Z",
+ "generated_at": "2026-12-26T01:10:37Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Trump to curb China chip access as UK devolution projects advance",
-  "overview": "President Trump announced plans to sign a bill limiting Chinese access to advanced computing chips. In Wales, a £4.2m redevelopment of Wrexham’s Hippodrome and new walking routes illustrate ongoing devolution initiatives.",
+  "headline": "Trump to sign chip bill; UK devolution stories dominate Christmas coverage",
+  "overview": "US President Trump announced plans to restrict Chinese access to advanced chips, sparking debate over national security and trade. In Wales, devolution topics range from historic building plans to a Reform UK blacklist, illustrating local political dynamics.",
   "stories": [
    {
-    "title": "Trump signs bill restricting Chinese chip exports",
+    "title": "Trump to curb Chinese chip access",
     "section": "us",
     "topic": "us-constitution",
-    "what_happened": "President Trump said he will sign legislation that limits China’s access to advanced U.S. computing chips while retaining discretionary powers under the bill.",
-    "why_it_matters": "The move tests the balance of power between the executive and Congress, a key theme in the A-level study of the U.S. Constitution.",
+    "what_happened": "President Trump said he will sign legislation limiting China's access to advanced computing chips and will retain discretionary powers under the bill. The move follows growing concerns about technology transfer and national security.",
+    "why_it_matters": "The story shows how the US executive can use legislative authority and presidential discretion, linking to A-level study of the US Constitution’s separation of powers. It also illustrates executive influence on trade policy.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "They claim the restriction protects national security and American tech leadership."
+      "text": "They claim the bill protects US innovation and security from foreign espionage."
      },
      {
       "label": "Critics argue",
-      "text": "They warn it could provoke trade retaliation and hurt U.S. businesses."
+      "text": "They warn it could hurt US tech firms and provoke retaliation from China."
+     },
+     {
+      "label": "From the right",
+      "text": "Emphasise strong national defence and economic sovereignty."
      }
     ],
     "key_term": {
-     "term": "Executive discretion",
-     "definition": "The president’s authority to decide how to apply a law within limits set by Congress."
+     "term": "Presidential discretion",
+     "definition": "The authority of the President to decide how to apply or enforce a law."
     },
-    "exam_use": "Use as evidence in an essay on the separation of powers and executive authority in the U.S. Constitution.",
+    "exam_use": "Use as evidence in an essay on the balance of power between the US executive and Congress.",
     "sources": [
      "550945b02c33"
     ]
    },
    {
-    "title": "Congress considers banning foreign religious‑persecution lobbyists",
+    "title": "Diverse faiths enter US politics",
     "section": "us",
-    "topic": "us-pressure",
-    "what_happened": "A report highlighted that the U.S. allows lobbyists representing countries with widespread religious persecution, such as Nigeria, to operate in Washington.",
-    "why_it_matters": "The issue raises questions about how pressure groups influence policy, linking to the AQA topic of interest groups and lobbying.",
+    "topic": "civil-rights",
+    "what_happened": "Elected officials from Muslim, Sikh, Jain and other faiths announced that their religious beliefs will guide their policy decisions. The statement was made during a PBS NewsHour segment on religious diversity.",
+    "why_it_matters": "Highlights the role of civil‑rights protections for freedom of religion, a key topic in the AQA civil‑rights specification. Shows how identity politics can shape legislative agendas.",
     "perspectives": [
      {
+      "label": "Supporters argue",
+      "text": "Greater religious representation strengthens democratic legitimacy."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Some fear policy decisions may be influenced by particular religious doctrines."
+     },
+     {
       "label": "From the left",
-      "text": "Advocates say tighter rules are needed to protect human rights."
+      "text": "Emphasise inclusion and minority rights."
+     }
+    ],
+    "key_term": {
+     "term": "Freedom of religion",
+     "definition": "The right to practice any religion or none without government interference."
+    },
+    "exam_use": "Cite as contemporary evidence when discussing civil‑rights developments in the US.",
+    "sources": [
+     "7e7f3db7fcca"
+    ]
+   },
+   {
+    "title": "Reform UK blacklists Nation.Cymru",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "Reform UK publicly listed Nation.Cymru as a target for its political campaign, accusing the outlet of bias. The announcement was posted on the party’s website.",
+    "why_it_matters": "Illustrates how UK political parties use pressure tactics and media strategies, relevant to the AQA study of parties and pressure groups. Shows intra‑party attempts to shape public discourse.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Reform UK says it is defending voters from misinformation."
+     },
+     {
+      "label": "Critics argue",
+      "text": "The blacklist is seen as an attack on press freedom."
      },
      {
       "label": "From the right",
-      "text": "Some argue existing regulations are sufficient and that bans could limit free speech."
+      "text": "Frames the move as protecting conservative values."
      }
     ],
     "key_term": {
      "term": "Pressure group",
      "definition": "An organised group that seeks to influence public policy without seeking electoral office."
     },
-    "exam_use": "Cite in a discussion of the role and regulation of interest groups in the U.S. political system.",
+    "exam_use": "Use to discuss how parties employ pressure tactics in modern UK politics.",
     "sources": [
-     "8de06dc4ba0d"
+     "d4f8ff34e14d"
     ]
    },
    {
-    "title": "Wrexham’s Hippodrome site set for £4.2m redevelopment",
+    "title": "Historic building redevelopment in Caernarfon",
     "section": "ukgov",
     "topic": "devolution",
-    "what_happened": "A £4.2m scheme to revamp the old Hippodrome site and surrounding streets in Wrexham was announced.",
-    "why_it_matters": "The project illustrates how devolved administrations allocate funding and manage local development, relevant to the UK Government’s devolution topic.",
+    "what_happened": "A historic 19th‑century bath house in Caernarfon is slated for conversion as part of a new shop development plan. Local authorities are overseeing the project.",
+    "why_it_matters": "Shows devolution in action as Welsh local government makes decisions on heritage and economic development, linking to the AQA devolution topic. Highlights tensions between preservation and regeneration.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "They see it as boosting the local economy and cultural heritage."
+      "text": "The redevelopment will boost the local economy and create jobs."
      },
      {
       "label": "Critics argue",
-      "text": "They question the cost and priority of spending amid other local needs."
+      "text": "It risks damaging cultural heritage and community identity."
+     },
+     {
+      "label": "From the left",
+      "text": "Emphasise community involvement and social benefit."
      }
     ],
     "key_term": {
      "term": "Devolution",
-     "definition": "The statutory transfer of powers from the central UK government to regional bodies."
+     "definition": "The transfer of powers from the central UK government to regional administrations."
     },
-    "exam_use": "Use as a case study of devolved government action in an essay on the advantages and challenges of devolution.",
+    "exam_use": "Cite as a case study of devolved decision‑making in Wales.",
+    "sources": [
+     "ad72914bd3ec"
+    ]
+   },
+   {
+    "title": "Wrexham Hippodrome site set for £4.2m revamp",
+    "section": "ukgov",
+    "topic": "devolution",
+    "what_happened": "Wrexham council announced a £4.2 million redevelopment of the old Hippodrome site and surrounding streets. The project aims to create new public spaces and commercial units.",
+    "why_it_matters": "Provides an example of how devolved Welsh authorities allocate funding for urban regeneration, relevant to the AQA devolution and local government content.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "The investment will revitalise the town centre and attract visitors."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Funds could be better spent on essential services."
+     },
+     {
+      "label": "From the right",
+      "text": "Highlights the role of local enterprise and private‑sector partnership."
+     }
+    ],
+    "key_term": {
+     "term": "Local authority",
+     "definition": "A council responsible for providing services and making decisions within a specific area."
+    },
+    "exam_use": "Use to illustrate the powers and responsibilities of devolved administrations.",
     "sources": [
      "f890b4837347"
-    ]
-   },
-   {
-    "title": "Residents propose new walking and cycling routes in Wales",
-    "section": "ukpol",
-    "topic": "pressure",
-    "what_happened": "Nine new walking and cycling routes have been suggested by residents for inclusion in a Welsh county’s active transport plan.",
-    "why_it_matters": "The initiative shows how local pressure groups can shape policy, linking to the A-level topic of pressure groups and public participation.",
-    "perspectives": [
-     {
-      "label": "From the left",
-      "text": "Advocates argue it promotes sustainable transport and community health."
-     },
-     {
-      "label": "From the right",
-      "text": "Skeptics worry about the financial burden on local councils."
-     }
-    ],
-    "key_term": {
-     "term": "Grassroots campaign",
-     "definition": "A bottom‑up effort by ordinary citizens to influence political decisions."
-    },
-    "exam_use": "Reference when evaluating the impact of local pressure groups on policy decisions.",
-    "sources": [
-     "45078e398426"
-    ]
-   },
-   {
-    "title": "Tom Cotton positions himself beyond Trump within GOP",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "Senator Tom Cotton is emerging as an independent conservative voice, seeking distance from President Trump as the GOP looks ahead.",
-    "why_it_matters": "The story highlights intra‑party dynamics and factionalism, key concepts in the study of U.S. political parties.",
-    "perspectives": [
-     {
-      "label": "From the right",
-      "text": "Supporters view Cotton as preserving conservative principles without Trump’s polarising style."
-     },
-     {
-      "label": "From the left",
-      "text": "Critics see his move as a strategic bid for personal ambition rather than principle."
-     }
-    ],
-    "key_term": {
-     "term": "Factionalism",
-     "definition": "Division within a political party into groups with differing priorities or ideologies."
-    },
-    "exam_use": "Use to illustrate party fragmentation in an essay on U.S. party politics.",
-    "sources": [
-     "783e7d1a9721"
     ]
    }
   ],
   "compare": {
-   "theme": "executives",
-   "uk": "The UK Prime Minister can exercise discretion under new chip legislation, but must work within parliamentary constraints.",
-   "us": "The US President can sign the chip bill but must act within powers granted by Congress, retaining executive discretion.",
-   "insight": "Both systems grant executives discretion, yet the UK relies on parliamentary sovereignty while the US emphasizes constitutional separation of powers.",
+   "theme": "parties",
+   "uk": "Reform UK’s blacklist of a media outlet shows how a smaller party seeks influence through direct attacks on perceived opponents. It reflects the competitive nature of the UK multi‑party system.",
+   "us": "Sen. Tom Cotton’s positioning as an independent conservative illustrates intra‑party dynamics within the US two‑party system, where individual senators can shape party direction.",
+   "insight": "The contrast highlights that UK parties often use public campaigns against specific targets, while US parties see internal ideological battles play out through individual legislators.",
    "sources": [
-    "550945b02c33"
+    "d4f8ff34e14d",
+    "783e7d1a9721"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The chip restriction reflects liberalism’s emphasis on protecting individual rights and market freedoms from foreign control, echoing John Locke’s ideas about safeguarding liberty.",
+   "text": "The US story on religious diversity reflects liberalism’s emphasis on individual rights and freedom of conscience, ideas championed by John Locke. It demonstrates how liberal principles continue to shape policy debates.",
    "sources": [
-    "550945b02c33"
+    "7e7f3db7fcca"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which executive discretion in the United States and the United Kingdom is limited by other branches of government.",
-   "section": "us | ukgov",
-   "tip": "Compare constitutional/legal frameworks and give recent examples such as the US chip bill and UK devolution decisions."
+   "question": "Assess the extent to which the executive can influence policy in the United States and the United Kingdom, using recent examples.",
+   "section": "usgov | ukgov",
+   "tip": "Compare Trump’s use of presidential discretion with a Welsh devolved authority’s decisions on local development, linking each to the relevant constitutional framework."
   }
  },
  "refs": {
@@ -163,14 +184,32 @@
    "lean": "centre-left",
    "date": "2026-12-25T10:56:42Z"
   },
-  "8de06dc4ba0d": {
-   "id": "8de06dc4ba0d",
-   "title": "Congress can shut down the persecutor lobby",
-   "link": "https://thehill.com/opinion/international/6287148-ban-foreign-persecutor-lobbyists/",
-   "source": "thehill",
-   "sourceName": "The Hill",
+  "7e7f3db7fcca": {
+   "id": "7e7f3db7fcca",
+   "title": "Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity at all levels U.S. politics",
+   "link": "https://www.pbs.org/newshour/politics/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-at-all-levels-u-s-politics",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
    "lean": "centre",
-   "date": "2026-12-25T14:00:00Z"
+   "date": "2026-12-25T21:56:44Z"
+  },
+  "d4f8ff34e14d": {
+   "id": "d4f8ff34e14d",
+   "title": "A Christmas thank you to Reform UK for blacklisting Nation.Cymru",
+   "link": "https://nation.cymru/opinion/a-christmas-thank-you-to-reform-uk-for-blacklisting-nationcymru",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-25T08:15:10Z"
+  },
+  "ad72914bd3ec": {
+   "id": "ad72914bd3ec",
+   "title": "Historic town centre building in shop development plan",
+   "link": "https://nation.cymru/news/historic-town-centre-building-in-shop-development-plan",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-25T19:31:26Z"
   },
   "f890b4837347": {
    "id": "f890b4837347",
@@ -180,15 +219,6 @@
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
    "date": "2026-12-25T18:32:32Z"
-  },
-  "45078e398426": {
-   "id": "45078e398426",
-   "title": "Residents suggest nine new walking and cycling routes they’d like to see",
-   "link": "https://nation.cymru/news/residents-suggest-nine-new-walking-and-cycling-routes-theyd-like-to-see",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-25T17:33:07Z"
   },
   "783e7d1a9721": {
    "id": "783e7d1a9721",
