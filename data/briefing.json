@@ -1,189 +1,188 @@
 {
- "generated_at": "2026-12-26T11:40:50Z",
+ "generated_at": "2026-12-26T18:04:41Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Devolution debate, homelessness push and US chip bill dominate politics",
-  "overview": "Backbench Labour MPs question the government’s timing on a hunting ban, while Burnham faces criticism over devolution arguments in Wales. In the US, President Trump pledges to sign a bill restricting China’s access to advanced chips. Homelessness charities assess the impact of the Prime Minister’s rough‑sleeper challenge.",
+  "headline": "Devolution debate, hunting ban deadline, US election rumblings and Cuba talks",
+  "overview": "Labour MPs warn the government may miss its pledge to ban trail hunting, while the UK prime minister faces criticism over devolution arguments. In the US, former Rep. Greene warns Republicans about the 2028 race and Democrats push legislation on free speech, alongside a bipartisan effort to block a Cuba intervention.",
   "stories": [
    {
-    "title": "Labour backbenchers worry hunting ban will miss election deadline",
-    "section": "ukgov",
-    "topic": "parliament",
-    "what_happened": "Labour MPs warned that ministers may run out of time to pass legislation banning trail hunting before the next election. Backbenchers said Prime Minister Andy Burnham does not prioritise the issue.",
-    "why_it_matters": "The story illustrates parliamentary scrutiny of the executive and the tension between party leadership and backbenchers, a key aspect of the AQA UK Government syllabus.",
-    "perspectives": [
-     {
-      "label": "Backbenchers argue",
-      "text": "They claim the government is neglecting a promised reform."
-     },
-     {
-      "label": "Government supporters argue",
-      "text": "Burnham says other priorities, such as the economy, must come first."
-     },
-     {
-      "label": "Opposition parties argue",
-      "text": "Opponents say the delay shows a lack of commitment to rural communities."
-     }
-    ],
-    "key_term": {
-     "term": "Backbenchers",
-     "definition": "Members of parliament who are not ministers or shadow ministers."
-    },
-    "exam_use": "Use as evidence of intra‑party conflict and parliamentary oversight in an essay on the relationship between the executive and legislature.",
-    "sources": [
-     "e90c227fd440"
-    ]
-   },
-   {
-    "title": "Burnham’s devolution arguments labelled ‘insulting’ in Wales",
-    "section": "ukgov",
-    "topic": "devolution",
-    "what_happened": "A constitutional expert criticised Prime Minister Andy Burnham and Welsh Secretary Stephen Kinnock for allegedly misrepresenting devolution arguments. The experts called their statements ‘dishonest’.",
-    "why_it_matters": "The episode highlights the constitutional principle of devolution and the political dispute over powers between Westminster and Wales, relevant to the AQA Constitution topic.",
-    "perspectives": [
-     {
-      "label": "Constitutional scholars argue",
-      "text": "They say the government is undermining Wales’s devolved authority."
-     },
-     {
-      "label": "Government defenders argue",
-      "text": "Burnham’s team claims they are protecting the integrity of the UK’s constitutional arrangement."
-     },
-     {
-      "label": "Welsh nationalist perspective",
-      "text": "Welsh parties view the comments as an attack on Welsh self‑determination."
-     }
-    ],
-    "key_term": {
-     "term": "Devolution",
-     "definition": "The statutory transfer of powers from the central UK Parliament to regional bodies."
-    },
-    "exam_use": "Cite when discussing the limits of parliamentary sovereignty and the role of devolution in the UK constitution.",
-    "sources": [
-     "b13f4ce11485",
-     "206a06179f27"
-    ]
-   },
-   {
-    "title": "Homelessness charities assess PM’s rough‑sleeper challenge",
+    "title": "Labour MPs warn hunting ban deadline",
     "section": "ukpol",
-    "topic": "pressure",
-    "what_happened": "Charities reported that the Prime Minister’s challenge to find emergency beds for the homeless will take longer than the Christmas period. They called for longer‑term solutions beyond the short‑term push.",
-    "why_it_matters": "The story shows how pressure groups influence government policy and public debate, a core element of the AQA UK Politics syllabus on pressure groups.",
-    "perspectives": [
-     {
-      "label": "Charity perspective",
-      "text": "They argue the challenge is a publicity stunt without lasting impact."
-     },
-     {
-      "label": "Government perspective",
-      "text": "The PM claims the challenge raises awareness and mobilises resources."
-     },
-     {
-      "label": "Opposition perspective",
-      "text": "Opponents say the government is avoiding substantive housing reform."
-     }
-    ],
-    "key_term": {
-     "term": "Pressure group",
-     "definition": "An organised group that seeks to influence public policy without seeking electoral office."
-    },
-    "exam_use": "Use as a case study of how NGOs attempt to shape policy on social issues.",
-    "sources": [
-     "f2a32dd25da2"
-    ]
-   },
-   {
-    "title": "Trump to sign bill limiting China’s access to advanced chips",
-    "section": "us",
-    "topic": "president",
-    "what_happened": "President Donald Trump announced he will sign legislation restricting China’s access to advanced computing chips, while retaining discretionary powers under the bill.",
-    "why_it_matters": "The move illustrates executive use of legislative authority in foreign‑policy security, linking to the AQA US Constitution topic on presidential powers.",
+    "topic": "parties",
+    "what_happened": "Labour MPs said the government is running out of time to fulfil its manifesto promise to ban trail hunting. They warned that parliamentary scheduling could prevent the legislation from passing this session.",
+    "why_it_matters": "The issue tests the government's ability to deliver on its manifesto, a key aspect of the party system and executive accountability. It also illustrates how parliamentary time is allocated, linking to the AQA topic of Parliament.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "They say the bill protects US technological advantage."
+      "text": "Labour MPs claim the deadline shows the government's lack of commitment to rural reform."
      },
      {
       "label": "Critics argue",
-      "text": "They warn it could hurt US businesses and spark trade retaliation."
+      "text": "Conservative ministers suggest the timeline is unrealistic given other legislative priorities."
      },
      {
-      "label": "From the left",
-      "text": "Progressive voices question the lack of congressional oversight."
+      "label": "From the right",
+      "text": "Some right‑wing commentators say the ban would harm countryside traditions."
      }
     ],
     "key_term": {
-     "term": "Executive privilege",
-     "definition": "The president’s right to withhold information or act without congressional approval in certain areas."
+     "term": "manifesto pledge",
+     "definition": "A promise made by a political party to implement specific policies if elected."
     },
-    "exam_use": "Reference when analysing the balance of power between the US President and Congress.",
+    "exam_use": "Use as evidence of executive‑legislative tension in an essay on the effectiveness of the UK parliamentary system.",
     "sources": [
-     "550945b02c33"
+     "9853fc8b16b8"
     ]
    },
    {
-    "title": "Greene warns Trump endorsement could doom 2028 GOP hopefuls",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "Former Rep. Marjorie Taylor Greene warned that Republican candidates may find the 2028 election “treacherous” if they accept Trump’s endorsement. She suggested the endorsement could be a liability.",
-    "why_it_matters": "The comment reflects intra‑party dynamics and the influence of former presidents on party nominations, relevant to the AQA US Parties topic.",
+    "title": "Burnham’s devolution arguments criticised",
+    "section": "ukgov",
+    "topic": "devolution",
+    "what_happened": "A constitutional expert described the prime minister and Welsh secretary’s arguments against further devolution as \"insulting\" to Welsh people. The criticism centres on claims of dishonesty in the government's stance.",
+    "why_it_matters": "The episode highlights the constitutional debate over the distribution of power between Westminster and devolved administrations, a core element of the UK Constitution syllabus.",
     "perspectives": [
      {
-      "label": "Greene’s view",
-      "text": "She sees Trump’s backing as a political risk for GOP hopefuls."
+      "label": "Supporters argue",
+      "text": "The government maintains that further devolution would complicate national cohesion."
      },
      {
-      "label": "Pro‑Trump perspective",
-      "text": "Trump supporters argue his endorsement remains a decisive advantage."
+      "label": "Critics argue",
+      "text": "Devolution advocates say the comments undermine the principle of self‑determination for Wales."
      },
      {
-      "label": "Neutral analysts",
-      "text": "Political scientists note the endorsement’s impact varies by state."
+      "label": "From the left",
+      "text": "Left‑leaning scholars argue the stance reflects central‑government bias against regional autonomy."
      }
     ],
     "key_term": {
-     "term": "Party faction",
-     "definition": "A subgroup within a political party that shares distinct ideological goals."
+     "term": "devolution",
+     "definition": "The statutory transfer of powers from the central UK government to regional bodies such as the Welsh Senedd."
     },
-    "exam_use": "Use as evidence of factionalism within the US Republican Party in an essay on party politics.",
+    "exam_use": "Cite in an essay comparing the UK’s uncodified constitution with devolved arrangements.",
+    "sources": [
+     "b13f4ce11485"
+    ]
+   },
+   {
+    "title": "Greene warns of treacherous 2028 GOP race",
+    "section": "us",
+    "topic": "president",
+    "what_happened": "Former Rep. Marjorie Taylor Greene said the 2028 presidential election could be \"completely treacherous\" for Republicans, suggesting Trump would be the last endorsement most candidates want. She highlighted internal party divisions.",
+    "why_it_matters": "The comment reflects factionalism within the US Republican Party, illustrating how party identity and leadership contests shape electoral politics, a key AQA focus.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Greene’s supporters say she is warning Republicans to avoid Trump’s polarising brand."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Trump allies claim Greene is trying to undermine his influence within the party."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservative commentators view the warning as evidence of a split between establishment and populist wings."
+     }
+    ],
+    "key_term": {
+     "term": "party faction",
+     "definition": "A subgroup within a political party that shares distinct policy preferences or leadership loyalties."
+    },
+    "exam_use": "Use as evidence of intra‑party conflict in a comparative essay on US party systems.",
     "sources": [
      "2376fabc067f"
+    ]
+   },
+   {
+    "title": "Democrats seek limits on free speech claims",
+    "section": "us",
+    "topic": "civil-rights",
+    "what_happened": "Democratic lawmakers introduced legislation aimed at ensuring that free speech is not \"free\" for those who spread misinformation, arguing for regulatory safeguards. The proposal sparked debate over First Amendment rights.",
+    "why_it_matters": "The bill illustrates the tension between civil liberties and regulation, a central theme in the US Constitution and civil‑rights syllabus.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Democrats say the measure protects the public from harmful falsehoods."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Libertarians warn it threatens fundamental free‑speech protections."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressive voices view it as necessary to curb hate speech and disinformation."
+     }
+    ],
+    "key_term": {
+     "term": "First Amendment",
+     "definition": "The US constitutional provision guaranteeing freedoms of speech, religion, press, assembly and petition."
+    },
+    "exam_use": "Reference in an essay on the balance between rights and regulation in US constitutional law.",
+    "sources": [
+     "86f7a96c7504"
+    ]
+   },
+   {
+    "title": "Bipartisan opposition to Cuba intervention",
+    "section": "us",
+    "topic": "congress",
+    "what_happened": "A group of US lawmakers from both parties, including Senators Cassidy, Gallego and Representative Kim, publicly opposed a proposed military operation against Cuba. Their statement came as the Trump administration discussed possible action.",
+    "why_it_matters": "The bipartisan stance demonstrates congressional checks on executive military decisions, linking to the US system of separation of powers covered in the AQA syllabus.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Pro‑intervention advocates claim the threat to Cuba justifies swift action."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opponents argue a military strike would breach international law and waste resources."
+     },
+     {
+      "label": "From the centre",
+      "text": "Centrist analysts suggest the debate reflects broader concerns about US foreign policy overreach."
+     }
+    ],
+    "key_term": {
+     "term": "separation of powers",
+     "definition": "The division of government responsibilities into distinct branches to limit any one branch from exercising the core functions of another."
+    },
+    "exam_use": "Use as evidence of legislative oversight in a comparative essay on executive power in the UK and US.",
+    "sources": [
+     "3a6fed6c534c"
     ]
    }
   ],
   "compare": {
-   "theme": "executives",
-   "uk": "The UK Prime Minister can influence devolution debates but must work through Parliament and faces backbench scrutiny.",
-   "us": "The US President can sign legislation and claim discretionary powers, as shown by Trump’s chip bill, but remains subject to congressional checks.",
-   "insight": "The contrast shows the UK’s collective cabinet model limits unilateral action, whereas the US system gives the President more direct legislative influence, highlighting different executive constraints.",
+   "theme": "constitutions",
+   "uk": "The devolution dispute shows how the uncodified UK constitution allows political arguments over the allocation of powers between Westminster and Wales.",
+   "us": "Congressional budget chief Phillip Swagel’s comments on solving the fiscal impasse illustrate how the US written Constitution structures fiscal responsibility between the legislative and executive branches.",
+   "insight": "The contrast highlights the UK’s flexible, convention‑based constitution versus the US’s rigid, written framework that clearly delineates institutional duties.",
    "sources": [
     "b13f4ce11485",
-    "550945b02c33"
+    "01e38aa95bbb"
    ]
   },
   "ideas_lens": {
-   "ideology": "conservatism",
-   "text": "Burnham’s defence of a unified UK reflects conservative ideas of preserving national unity and scepticism of further devolution, echoing Edmund Burke’s emphasis on tradition and gradual change.",
+   "ideology": "liberalism",
+   "text": "Democrats’ proposal to regulate harmful speech reflects liberalism’s emphasis on protecting individual liberty while also ensuring that freedom does not harm others, echoing John Stuart Mill’s harm principle.",
    "sources": [
-    "b13f4ce11485"
+    "86f7a96c7504"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which executive power is checked by other institutions in the UK and the US.",
+   "question": "Assess the extent to which devolution debates in the UK and congressional oversight of military action in the US illustrate the strengths and limitations of their respective constitutional arrangements.",
    "section": "ukgov | us",
-   "tip": "Compare parliamentary scrutiny of the UK Prime Minister with congressional oversight of the US President, using recent examples."
+   "tip": "Structure the answer by comparing the UK’s uncodified, flexible constitution with the US’s written separation of powers, using the two news examples as evidence."
   }
  },
  "refs": {
-  "e90c227fd440": {
-   "id": "e90c227fd440",
+  "9853fc8b16b8": {
+   "id": "9853fc8b16b8",
    "title": "Labour MPs fear ministers running out of time to ban trail hunting",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
-   "source": "guardian",
-   "sourceName": "The Guardian",
+   "link": "https://nation.cymru/news/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-26T05:00:13Z"
+   "date": "2026-12-26T12:00:19Z"
   },
   "b13f4ce11485": {
    "id": "b13f4ce11485",
@@ -194,33 +193,6 @@
    "lean": "centre",
    "date": "2026-12-26T11:12:48Z"
   },
-  "206a06179f27": {
-   "id": "206a06179f27",
-   "title": "Academic asks Burnham and Kinnock to explain why they declined further powers",
-   "link": "https://nation.cymru/news/academic-asks-burnham-and-kinnock-to-explain-why-they-declined-further-powers",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-26T07:30:11Z"
-  },
-  "f2a32dd25da2": {
-   "id": "f2a32dd25da2",
-   "title": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
-   "link": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-12-26T08:16:12Z"
-  },
-  "550945b02c33": {
-   "id": "550945b02c33",
-   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-   "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-12-25T10:56:42Z"
-  },
   "2376fabc067f": {
    "id": "2376fabc067f",
    "title": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
@@ -229,6 +201,33 @@
    "sourceName": "The Hill",
    "lean": "centre",
    "date": "2026-12-26T01:50:22Z"
+  },
+  "86f7a96c7504": {
+   "id": "86f7a96c7504",
+   "title": "The taxman cometh: Democrats move to ensure free speech is not free",
+   "link": "https://thehill.com/opinion/congress-blog/6299638-taxing-campaign-contributions-free-speech/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-26T15:00:00Z"
+  },
+  "3a6fed6c534c": {
+   "id": "3a6fed6c534c",
+   "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+   "link": "https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-26T13:08:10Z"
+  },
+  "01e38aa95bbb": {
+   "id": "01e38aa95bbb",
+   "title": "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just unclear when",
+   "link": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-26T17:22:41Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
