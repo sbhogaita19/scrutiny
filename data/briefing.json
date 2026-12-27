@@ -1,177 +1,177 @@
 {
- "generated_at": "2026-12-27T02:34:19Z",
+ "generated_at": "2026-12-27T11:47:31Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Governments grapple with policy deadlines, devolution disputes and AI politics",
-  "overview": "Labour MPs warn the UK government may miss its manifesto deadline to ban trail hunting, while constitutional experts criticise the prime minister’s devolution stance. In the US, a poll shows a sizable share of voters prefer a president who avoids AI, amid partisan battles over foreign policy and House leadership.",
+  "headline": "Parliamentary, devolution and US party shifts dominate politics today",
+  "overview": "Labour MPs worry about a delayed hunting ban, while Wales faces devolution disputes and the US House GOP leadership changes. These developments illustrate tensions between executive promises, regional autonomy and party dynamics.",
   "stories": [
    {
-    "title": "Labour MPs warn of deadline pressure on trail‑hunting ban",
+    "title": "Labour MPs warn hunting ban may miss deadline",
     "section": "ukgov",
     "topic": "pm-cabinet",
-    "what_happened": "Labour MPs said the government is running out of time to fulfil its manifesto pledge to ban trail hunting. The deadline is approaching before the next parliamentary session.",
-    "why_it_matters": "The issue illustrates executive responsibility to deliver on electoral promises, a key point in the AQA study of the Prime Minister and Cabinet. It also raises questions about parliamentary scrutiny of government action.",
+    "what_happened": "Labour MPs expressed concern that the government may run out of time to fulfill its manifesto pledge to ban trail hunting. The issue was raised in Parliament amid upcoming legislative scheduling pressures.",
+    "why_it_matters": "The story links to the A‑level focus on the executive’s ability to deliver policy promises and the role of Parliament in scrutinising the cabinet. It highlights the tension between party manifestos and legislative timetables.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Labour MPs claim the ban is needed to protect animal welfare and honour voters' expectations."
+      "text": "Labour MPs say the ban is essential for animal welfare and must be enacted before the next election."
      },
      {
       "label": "Critics argue",
-      "text": "Some Conservative MPs suggest the deadline is unrealistic and warn of unintended consequences for rural economies."
+      "text": "Some Conservative backbenchers claim the ban would undermine rural traditions and could be delayed for practical reasons."
      },
      {
       "label": "From the right",
-      "text": "Right‑wing commentators argue the ban infringes on traditional countryside practices."
+      "text": "Right‑wing commentators warn that rapid legislation may set a precedent for over‑reach by the executive."
      }
     ],
     "key_term": {
-     "term": "manifesto pledge",
-     "definition": "A promise made by a political party in its election programme that it intends to implement if elected."
+     "term": "Legislative agenda",
+     "definition": "The set of bills a government plans to introduce and pass in a parliamentary session."
     },
-    "exam_use": "Use as evidence in an essay on executive accountability and the limits of government time‑constraints.",
+    "exam_use": "Use as evidence in an essay on the limits of executive power versus parliamentary scrutiny.",
     "sources": [
      "9853fc8b16b8"
     ]
    },
    {
-    "title": "Constitutional expert condemns PM’s devolution arguments",
+    "title": "Welsh devolution arguments labelled ‘insulting’",
     "section": "ukgov",
     "topic": "devolution",
-    "what_happened": "A constitutional scholar said the prime minister and Welsh secretary were \"dishonest\" in their arguments against further devolution for Wales. The criticism was published following a recent speech on the matter.",
-    "why_it_matters": "The case highlights the constitutional principle of devolution and the tension between central and regional authority, a core topic in the AQA Constitution unit. It also shows how legal expertise can challenge political narratives.",
+    "what_happened": "A constitutional expert criticised the Prime Minister and Welsh Secretary for their arguments against further devolution to Wales, calling them dishonest. The comments followed a recent debate on Wales’s powers.",
+    "why_it_matters": "The case illustrates the constitutional principle of devolution and the political contest over the distribution of powers between Westminster and the Welsh Government, a key A‑level topic.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The government maintains that further devolution would create administrative duplication and fiscal strain."
+      "text": "Pro‑devolution advocates say the expert’s view shows the need for clearer, legally‑backed powers for Wales."
      },
      {
       "label": "Critics argue",
-      "text": "Devolution advocates contend the remarks undermine Wales’s democratic rights and the spirit of the 1998 devolution settlement."
+      "text": "Unionist voices argue that too much devolution could fragment the UK’s constitutional integrity."
      },
      {
       "label": "From the left",
-      "text": "Left‑leaning analysts view the stance as an attempt to curb progressive regional reforms."
+      "text": "Left‑leaning analysts view the criticism as evidence of central government resistance to regional autonomy."
      }
     ],
     "key_term": {
-     "term": "devolution",
-     "definition": "The statutory transfer of powers from the central UK Parliament to regional bodies such as the Welsh Senedd."
+     "term": "Devolution",
+     "definition": "The statutory transfer of powers from a central government to regional or local administrations."
     },
-    "exam_use": "Cite when discussing the balance of power between Westminster and devolved administrations.",
+    "exam_use": "Cite when discussing the advantages and challenges of devolved governance in the UK.",
     "sources": [
      "b13f4ce11485"
-    ]
-   },
-   {
-    "title": "US voters prefer a president who avoids AI",
-    "section": "us",
-    "topic": "us-elections",
-    "what_happened": "A poll released on 26 December found 40 % of Americans would rather vote for a presidential candidate who does not use artificial intelligence. The figure was higher than for candidates who regularly employ AI tools.",
-    "why_it_matters": "The result links to the AQA study of public opinion and electoral behaviour, showing how emerging technology can shape voter preferences. It also raises issues of trust and accountability in modern campaigns.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Tech‑skeptics say AI use could manipulate information and threaten democratic integrity."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Pro‑AI advocates argue the technology can improve policy analysis and voter outreach."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservative commentators warn AI could be used to spread liberal propaganda."
-     }
-    ],
-    "key_term": {
-     "term": "public opinion poll",
-     "definition": "A survey that measures the attitudes or preferences of a population on a particular issue."
-    },
-    "exam_use": "Useful for an essay on how media and technology influence electoral politics in the US.",
-    "sources": [
-     "d6aff5564555"
-    ]
-   },
-   {
-    "title": "Bipartisan opposition to US military action in Cuba",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "A group of US lawmakers from both parties, including Senators Cassidy, Gallego and Representative Kim, publicly opposed a proposed military operation against Cuba. Their statement came as the administration discussed possible action.",
-    "why_it_matters": "The episode illustrates party coalition‑building and the role of Congress in foreign‑policy decisions, relevant to the AQA focus on the US Congress and executive relations. It also shows how pressure groups within parties can shape policy.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The bipartisan members claim military action would destabilise the region and breach international law."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Administration supporters argue a strong response is needed to protect US interests and deter aggression."
-     },
-     {
-      "label": "From the left",
-      "text": "Left‑leaning analysts view the opposition as a defence of diplomatic solutions over war."
-     }
-    ],
-    "key_term": {
-     "term": "bipartisan",
-     "definition": "Involving cooperation between two major political parties."
-    },
-    "exam_use": "Reference when analysing checks and balances between the US executive and legislature.",
-    "sources": [
-     "3a6fed6c534c"
     ]
    },
    {
     "title": "End of an era for House GOP leadership",
     "section": "us",
     "topic": "congress",
-    "what_happened": "Mike Johnson and Rep. Steve Scalise stepped down, ending the tenure of a Louisiana duo that had led the House Republican caucus. Their departure marks the close of a distinctive period of GOP leadership.",
-    "why_it_matters": "The change highlights internal party dynamics and leadership selection in the US Congress, a key area of the AQA syllabus on US political institutions. It also signals potential shifts in legislative priorities.",
+    "what_happened": "Mike Johnson and Rep. Steve Scalise stepped down, ending the tenure of a Louisiana duo leading the House Republican caucus. Their departure follows the loss of the Republican majority.",
+    "why_it_matters": "The shift highlights the US Congress’s party leadership structure and how changes in majority status affect legislative agendas, relevant to the A‑level study of the US executive‑legislative relationship.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Some Republicans welcome new leadership as an opportunity to reset the party’s agenda."
+      "text": "Republicans see the change as an opportunity to refresh leadership and adapt to a new political landscape."
      },
      {
       "label": "Critics argue",
-      "text": "Others warn that the loss of experienced leaders could weaken GOP effectiveness in Congress."
+      "text": "Democrats warn the turnover may lead to increased partisan conflict and legislative gridlock."
      },
      {
       "label": "From the right",
-      "text": "Conservative pundits stress the need for a leader who can unite the party’s diverse factions."
+      "text": "Conservative commentators stress the need for strong, unified leadership to counter the Democratic majority."
      }
     ],
     "key_term": {
-     "term": "caucus leadership",
-     "definition": "The group of elected officials who guide the strategy and policy positions of a party within a legislative chamber."
+     "term": "Majority party",
+     "definition": "The party that holds more than half the seats in a legislative chamber, allowing it to control the agenda."
     },
-    "exam_use": "Use to discuss how party leadership influences legislative outcomes in the US House of Representatives.",
+    "exam_use": "Use as a case study when evaluating how party control influences congressional action.",
     "sources": [
      "9aeeef0e3ca4"
+    ]
+   },
+   {
+    "title": "Poll shows Americans prefer non‑AI presidential candidates",
+    "section": "us",
+    "topic": "us-elections",
+    "what_happened": "A December poll found 40 % of US voters would rather choose a presidential candidate who does not use artificial intelligence. The preference was higher than for candidates who regularly employ AI.",
+    "why_it_matters": "The finding connects to A‑level themes of electoral behaviour and the impact of technology on democratic choice, illustrating voter attitudes toward AI in politics.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Tech‑skeptics claim AI use could manipulate public opinion and undermine authentic leadership."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Pro‑AI advocates argue that technology can enhance decision‑making and campaign efficiency."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressive voices worry AI could exacerbate existing inequalities in political influence."
+     }
+    ],
+    "key_term": {
+     "term": "Voter perception",
+     "definition": "How voters view and interpret candidates, policies, or political issues, influencing their choices."
+    },
+    "exam_use": "Reference when discussing factors that shape voter behaviour in US elections.",
+    "sources": [
+     "d6aff5564555"
+    ]
+   },
+   {
+    "title": "President takes control of Copyright Office appointments",
+    "section": "us",
+    "topic": "president",
+    "what_happened": "The US President assumed authority to appoint the head of the Copyright Office, prompting concerns from industry insiders about potential politicisation of the role.",
+    "why_it_matters": "The move illustrates executive influence over independent agencies, a point of comparison with the UK’s ministerial control of civil service bodies in the A‑level syllabus.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Administration officials say the change ensures accountability and alignment with national policy."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Copyright experts fear the appointment could be used for partisan purposes, compromising impartiality."
+     },
+     {
+      "label": "From the left",
+      "text": "Liberal commentators warn that politicising the office may threaten creative freedoms."
+     }
+    ],
+    "key_term": {
+     "term": "Executive appointment",
+     "definition": "The power of the head of state or government to select officials for senior positions in public bodies."
+    },
+    "exam_use": "Use as evidence when analysing executive control over quasi‑judicial agencies.",
+    "sources": [
+     "e7cabaa52ae4"
     ]
    }
   ],
   "compare": {
    "theme": "executives",
-   "uk": "The UK prime minister’s ability to deliver policy, such as the trail‑hunting ban, depends on parliamentary time‑limits and party discipline.",
-   "us": "In the US, the president’s agenda can be constrained by congressional opposition, as seen in the bipartisan push against a Cuba operation.",
-   "insight": "Both systems show that executive power is not absolute; it is moderated by legislative bodies and party dynamics.",
+   "uk": "The UK Prime Minister can influence devolution policy, as seen in the debate over Wales’s powers (b13f4c).",
+   "us": "The US President now directly appoints the Copyright Office head, expanding executive reach (e7cabaa).",
+   "insight": "Both cases show how executives can extend authority beyond traditional limits, raising questions about checks and balances in each system.",
    "sources": [
-    "9853fc8b16b8",
-    "3a6fed6c534c"
+    "b13f4ce11485",
+    "e7cabaa52ae4"
    ]
   },
   "ideas_lens": {
-   "ideology": "liberalism",
-   "text": "The AI‑avoidance poll reflects liberal concerns about individual autonomy and the protection of citizens from technological overreach, echoing John Stuart Mill’s emphasis on liberty and informed consent.",
+   "ideology": "conservatism",
+   "text": "Conservative thinkers such as Edmund Burke argue that change should respect tradition and existing institutions; the resistance to further Welsh devolution reflects a desire to preserve the UK’s historic constitutional order.",
    "sources": [
-    "d6aff5564555"
+    "b13f4ce11485"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which executive authority is limited by legislative and party constraints in the UK and the US.",
+   "question": "Assess the extent to which executive power can shape policy outcomes in the UK and the US, using recent examples.",
    "section": "ukgov | us",
-   "tip": "Compare the UK prime minister’s deadline‑driven policy making with the US president’s need for congressional approval on foreign interventions."
+   "tip": "Compare the UK Prime Minister’s role in devolution debates with the US President’s new authority over the Copyright Office, evaluating checks on each."
   }
  },
  "refs": {
@@ -193,6 +193,15 @@
    "lean": "centre",
    "date": "2026-12-26T11:12:48Z"
   },
+  "9aeeef0e3ca4": {
+   "id": "9aeeef0e3ca4",
+   "title": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
+   "link": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-26T22:00:00Z"
+  },
   "d6aff5564555": {
    "id": "d6aff5564555",
    "title": "40 percent of Americans would prefer a presidential candidate who doesn't use AI: Poll",
@@ -202,23 +211,14 @@
    "lean": "centre",
    "date": "2026-12-26T21:24:14Z"
   },
-  "3a6fed6c534c": {
-   "id": "3a6fed6c534c",
-   "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
-   "link": "https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-26T13:08:10Z"
-  },
-  "9aeeef0e3ca4": {
-   "id": "9aeeef0e3ca4",
-   "title": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
-   "link": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-26T22:00:00Z"
+  "e7cabaa52ae4": {
+   "id": "e7cabaa52ae4",
+   "title": "The president is now in charge of picking the head of the Copyright Office",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+   "source": "npr",
+   "sourceName": "NPR",
+   "lean": "centre-left",
+   "date": "2026-12-27T10:00:00Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
