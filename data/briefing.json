@@ -1,180 +1,218 @@
 {
- "generated_at": "2026-12-27T11:47:31Z",
+ "generated_at": "2026-12-27T18:28:42Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Parliamentary, devolution and US party shifts dominate politics today",
-  "overview": "Labour MPs worry about a delayed hunting ban, while Wales faces devolution disputes and the US House GOP leadership changes. These developments illustrate tensions between executive promises, regional autonomy and party dynamics.",
+  "headline": "Governments grapple with data, devolution, hunting ban and US legislative stalls",
+  "overview": "Today's news shows UK parties under pressure over data‑harvesting claims and a pending trail‑hunting ban, while devolved administrations plan new commitments. In the US, President Trump’s legislative agenda stalls as Congress prepares for a partisan shift.",
   "stories": [
    {
-    "title": "Labour MPs warn hunting ban may miss deadline",
+    "title": "Reform UK reported to data watchdog",
     "section": "ukgov",
     "topic": "pm-cabinet",
-    "what_happened": "Labour MPs expressed concern that the government may run out of time to fulfill its manifesto pledge to ban trail hunting. The issue was raised in Parliament amid upcoming legislative scheduling pressures.",
-    "why_it_matters": "The story links to the A‑level focus on the executive’s ability to deliver policy promises and the role of Parliament in scrutinising the cabinet. It highlights the tension between party manifestos and legislative timetables.",
+    "what_happened": "Reform UK was reported to the Information Commissioner’s Office over allegations it harvested data from online petitions. No 10 said it has no record of receiving any of those petitions.",
+    "why_it_matters": "The episode illustrates executive accountability and the role of regulatory bodies in protecting citizens’ data, linking to A‑level study of the Cabinet’s responsibility to Parliament and the public. It also raises questions about party‑government relations.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Labour MPs say the ban is essential for animal welfare and must be enacted before the next election."
+      "text": "Reform UK claims the allegations are politically motivated to damage a rising party."
      },
      {
       "label": "Critics argue",
-      "text": "Some Conservative backbenchers claim the ban would undermine rural traditions and could be delayed for practical reasons."
+      "text": "Campaigners say the case shows a need for stricter data‑protection enforcement on political organisations."
      },
      {
       "label": "From the right",
-      "text": "Right‑wing commentators warn that rapid legislation may set a precedent for over‑reach by the executive."
+      "text": "Some conservatives view the watchdog’s action as an example of over‑regulation."
      }
     ],
     "key_term": {
-     "term": "Legislative agenda",
-     "definition": "The set of bills a government plans to introduce and pass in a parliamentary session."
+     "term": "Data protection",
+     "definition": "Legal rules that control how personal information can be collected, stored and used."
     },
-    "exam_use": "Use as evidence in an essay on the limits of executive power versus parliamentary scrutiny.",
+    "exam_use": "Use as evidence when discussing executive accountability and the impact of regulatory oversight on party politics.",
+    "sources": [
+     "ac12d22512f9"
+    ]
+   },
+   {
+    "title": "Labour MPs warn hunting ban deadline looming",
+    "section": "ukgov",
+    "topic": "parliament",
+    "what_happened": "Labour MPs said the government may run out of time to fulfill its manifesto pledge to ban trail hunting before the parliamentary session ends. They warned that legislative delays could jeopardise the policy.",
+    "why_it_matters": "The story highlights the legislative process, the role of Parliament in scrutinising government promises and the limits of parliamentary time, all core to the AQA Constitution and Parliament content.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Pro‑hunting groups claim the deadline is unrealistic and that the ban would harm rural economies."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Animal‑rights advocates argue the government must prioritise the ban despite timing pressures."
+     },
+     {
+      "label": "From the left",
+      "text": "Labour MPs stress the need for swift action to deliver progressive legislation."
+     }
+    ],
+    "key_term": {
+     "term": "Legislative timetable",
+     "definition": "The schedule that determines how long a bill has to be debated and passed in Parliament."
+    },
+    "exam_use": "Cite when evaluating how parliamentary time constraints affect policy implementation.",
     "sources": [
      "9853fc8b16b8"
     ]
    },
    {
-    "title": "Welsh devolution arguments labelled ‘insulting’",
-    "section": "ukgov",
+    "title": "Burnham pledges to unlock Russian assets for Ukraine",
+    "section": "ukpol",
     "topic": "devolution",
-    "what_happened": "A constitutional expert criticised the Prime Minister and Welsh Secretary for their arguments against further devolution to Wales, calling them dishonest. The comments followed a recent debate on Wales’s powers.",
-    "why_it_matters": "The case illustrates the constitutional principle of devolution and the political contest over the distribution of powers between Westminster and the Welsh Government, a key A‑level topic.",
+    "what_happened": "Manchester Mayor Andy Burnham said he is determined to push for the release of frozen Russian assets to aid Ukraine. He urged the UK government to act more decisively.",
+    "why_it_matters": "The comment links local political leadership with national foreign‑policy debates, illustrating the influence of devolved officials on UK‑wide issues, a key point in the AQA Democracy & participation unit.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Pro‑devolution advocates say the expert’s view shows the need for clearer, legally‑backed powers for Wales."
+      "text": "Pro‑Ukraine groups welcome any effort to use frozen assets for humanitarian aid."
      },
      {
       "label": "Critics argue",
-      "text": "Unionist voices argue that too much devolution could fragment the UK’s constitutional integrity."
+      "text": "Some fiscal conservatives warn that unlocking assets could set a risky legal precedent."
      },
      {
       "label": "From the left",
-      "text": "Left‑leaning analysts view the criticism as evidence of central government resistance to regional autonomy."
+      "text": "Labour supporters see this as a moral duty to support an oppressed nation."
      }
     ],
     "key_term": {
      "term": "Devolution",
-     "definition": "The statutory transfer of powers from a central government to regional or local administrations."
+     "definition": "The statutory transfer of powers from central government to regional bodies."
     },
-    "exam_use": "Cite when discussing the advantages and challenges of devolved governance in the UK.",
+    "exam_use": "Use to discuss how devolved politicians can shape national foreign‑policy agendas.",
     "sources": [
-     "b13f4ce11485"
+     "a09cc838def7"
     ]
    },
    {
-    "title": "End of an era for House GOP leadership",
+    "title": "Trump’s SAVE America Act omitted from final Senate agenda",
     "section": "us",
-    "topic": "congress",
-    "what_happened": "Mike Johnson and Rep. Steve Scalise stepped down, ending the tenure of a Louisiana duo leading the House Republican caucus. Their departure follows the loss of the Republican majority.",
-    "why_it_matters": "The shift highlights the US Congress’s party leadership structure and how changes in majority status affect legislative agendas, relevant to the A‑level study of the US executive‑legislative relationship.",
+    "topic": "us-parties",
+    "what_happened": "The Senate concluded its session without placing the SAVE America Act, a priority for President Trump, on the legislative agenda. The GOP’s control of Congress is ending soon.",
+    "why_it_matters": "The episode shows how party control of Congress influences the legislative agenda and the limits of presidential power, directly relevant to the AQA study of the US executive‑legislative relationship.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Republicans see the change as an opportunity to refresh leadership and adapt to a new political landscape."
+      "text": "Trump allies claim the omission reflects Democratic obstructionism."
      },
      {
       "label": "Critics argue",
-      "text": "Democrats warn the turnover may lead to increased partisan conflict and legislative gridlock."
+      "text": "Democrats argue the bill lacked sufficient merit to merit Senate time."
      },
      {
       "label": "From the right",
-      "text": "Conservative commentators stress the need for strong, unified leadership to counter the Democratic majority."
+      "text": "Conservatives warn the loss of GOP control will hinder future Republican initiatives."
      }
     ],
     "key_term": {
-     "term": "Majority party",
-     "definition": "The party that holds more than half the seats in a legislative chamber, allowing it to control the agenda."
+     "term": "Legislative agenda",
+     "definition": "The list of bills that a legislative body intends to consider during a session."
     },
-    "exam_use": "Use as a case study when evaluating how party control influences congressional action.",
+    "exam_use": "Reference when analysing how party dominance shapes policy outcomes in the US Congress.",
     "sources": [
-     "9aeeef0e3ca4"
+     "02fd6098ca73"
     ]
    },
    {
-    "title": "Poll shows Americans prefer non‑AI presidential candidates",
+    "title": "Whitmer celebrates record number of female governors",
     "section": "us",
     "topic": "us-elections",
-    "what_happened": "A December poll found 40 % of US voters would rather choose a presidential candidate who does not use artificial intelligence. The preference was higher than for candidates who regularly employ AI.",
-    "why_it_matters": "The finding connects to A‑level themes of electoral behaviour and the impact of technology on democratic choice, illustrating voter attitudes toward AI in politics.",
+    "what_happened": "Outgoing Michigan Governor Gretchen Whitmer said the recent midterm elections produced a historic number of female governors, signalling public readiness for women leaders. The statement came after the elections concluded.",
+    "why_it_matters": "The result illustrates trends in US electoral politics and the impact of gender representation, linking to AQA topics on elections, representation and the role of identity in politics.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Tech‑skeptics claim AI use could manipulate public opinion and undermine authentic leadership."
+      "text": "Progressive groups view the outcome as a breakthrough for gender equality."
      },
      {
       "label": "Critics argue",
-      "text": "Pro‑AI advocates argue that technology can enhance decision‑making and campaign efficiency."
+      "text": "Conservative commentators suggest the focus on gender distracts from policy substance."
      },
      {
       "label": "From the left",
-      "text": "Progressive voices worry AI could exacerbate existing inequalities in political influence."
+      "text": "Democratic leaders see the result as evidence of a shifting electorate toward inclusive politics."
      }
     ],
     "key_term": {
-     "term": "Voter perception",
-     "definition": "How voters view and interpret candidates, policies, or political issues, influencing their choices."
+     "term": "Descriptive representation",
+     "definition": "When elected officials resemble the demographic characteristics of the population."
     },
-    "exam_use": "Reference when discussing factors that shape voter behaviour in US elections.",
+    "exam_use": "Use as evidence when discussing how electoral outcomes reflect changes in societal attitudes toward gender.",
     "sources": [
-     "d6aff5564555"
+     "a5e8112c5e80"
     ]
    },
    {
-    "title": "President takes control of Copyright Office appointments",
-    "section": "us",
-    "topic": "president",
-    "what_happened": "The US President assumed authority to appoint the head of the Copyright Office, prompting concerns from industry insiders about potential politicisation of the role.",
-    "why_it_matters": "The move illustrates executive influence over independent agencies, a point of comparison with the UK’s ministerial control of civil service bodies in the A‑level syllabus.",
+    "title": "Charities assess Burnham’s homelessness challenge",
+    "section": "ideas",
+    "topic": "pressure",
+    "what_happened": "The Guardian reported on homelessness charities evaluating Prime Minister Burnham’s ‘rough‑sleeper’ challenge, which aims to find more beds for rough sleepers. Charities say the effort will need longer than the holiday period to succeed.",
+    "why_it_matters": "The piece highlights the role of pressure groups in influencing government policy on social issues, a core concept in the Political Ideas unit’s study of civil society and advocacy.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Administration officials say the change ensures accountability and alignment with national policy."
+      "text": "Government supporters claim the challenge raises public awareness and mobilises resources."
      },
      {
       "label": "Critics argue",
-      "text": "Copyright experts fear the appointment could be used for partisan purposes, compromising impartiality."
+      "text": "Charity workers argue the target is unrealistic and underfunded."
      },
      {
       "label": "From the left",
-      "text": "Liberal commentators warn that politicising the office may threaten creative freedoms."
+      "text": "Progressive activists see the challenge as a starting point for broader welfare reform."
      }
     ],
     "key_term": {
-     "term": "Executive appointment",
-     "definition": "The power of the head of state or government to select officials for senior positions in public bodies."
+     "term": "Pressure group",
+     "definition": "An organised group that seeks to influence public policy without seeking electoral office."
     },
-    "exam_use": "Use as evidence when analysing executive control over quasi‑judicial agencies.",
+    "exam_use": "Cite when explaining how pressure groups can shape policy agendas and public debate.",
     "sources": [
-     "e7cabaa52ae4"
+     "f2a32dd25da2"
     ]
    }
   ],
   "compare": {
    "theme": "executives",
-   "uk": "The UK Prime Minister can influence devolution policy, as seen in the debate over Wales’s powers (b13f4c).",
-   "us": "The US President now directly appoints the Copyright Office head, expanding executive reach (e7cabaa).",
-   "insight": "Both cases show how executives can extend authority beyond traditional limits, raising questions about checks and balances in each system.",
+   "uk": "The UK Prime Minister relies on the Cabinet and parliamentary confidence to enact policy, as seen in the trail‑hunting deadline and data‑watchdog case.",
+   "us": "The US President depends on congressional support for legislation, illustrated by Trump’s SAVE America Act being dropped from the Senate agenda.",
+   "insight": "The contrast shows the UK’s executive is more directly tied to parliamentary time, while the US executive must negotiate with a separate legislature, highlighting differing checks on executive power.",
    "sources": [
-    "b13f4ce11485",
-    "e7cabaa52ae4"
+    "9853fc8b16b8",
+    "02fd6098ca73"
    ]
   },
   "ideas_lens": {
-   "ideology": "conservatism",
-   "text": "Conservative thinkers such as Edmund Burke argue that change should respect tradition and existing institutions; the resistance to further Welsh devolution reflects a desire to preserve the UK’s historic constitutional order.",
+   "ideology": "liberalism",
+   "text": "Liberalism’s emphasis on individual rights and limited government is reflected in the data‑protection concerns around Reform UK and the push for transparent, accountable governance. Thinkers such as John Stuart Mill argue that safeguarding personal liberty requires robust legal frameworks, echoing the watchdog investigation.",
    "sources": [
-    "b13f4ce11485"
+    "ac12d22512f9"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which executive power can shape policy outcomes in the UK and the US, using recent examples.",
+   "question": "Assess the extent to which party control of the legislature influences executive policy‑making in the UK and the US.",
    "section": "ukgov | us",
-   "tip": "Compare the UK Prime Minister’s role in devolution debates with the US President’s new authority over the Copyright Office, evaluating checks on each."
+   "tip": "Compare the UK Prime Minister’s reliance on parliamentary time with the US President’s need for congressional support, using recent examples."
   }
  },
  "refs": {
+  "ac12d22512f9": {
+   "id": "ac12d22512f9",
+   "title": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
+   "link": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-27T14:00:54Z"
+  },
   "9853fc8b16b8": {
    "id": "9853fc8b16b8",
    "title": "Labour MPs fear ministers running out of time to ban trail hunting",
@@ -184,41 +222,41 @@
    "lean": "centre-left",
    "date": "2026-12-26T12:00:19Z"
   },
-  "b13f4ce11485": {
-   "id": "b13f4ce11485",
-   "title": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
-   "link": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss",
-   "source": "bbcwales",
-   "sourceName": "BBC Wales",
-   "lean": "centre",
-   "date": "2026-12-26T11:12:48Z"
-  },
-  "9aeeef0e3ca4": {
-   "id": "9aeeef0e3ca4",
-   "title": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
-   "link": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-26T22:00:00Z"
-  },
-  "d6aff5564555": {
-   "id": "d6aff5564555",
-   "title": "40 percent of Americans would prefer a presidential candidate who doesn't use AI: Poll",
-   "link": "https://thehill.com/blogs/ballot-box/polls/6302781-americans-prefer-non-ai-presidential-candidates/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-26T21:24:14Z"
-  },
-  "e7cabaa52ae4": {
-   "id": "e7cabaa52ae4",
-   "title": "The president is now in charge of picking the head of the Copyright Office",
-   "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-   "source": "npr",
-   "sourceName": "NPR",
+  "a09cc838def7": {
+   "id": "a09cc838def7",
+   "title": "Burnham vows to go further to unlock ‘game-changing’ Russian assets for Ukraine",
+   "link": "https://nation.cymru/news/burnham-vows-to-go-further-to-unlock-game-changing-russian-assets-for-ukraine",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-27T10:00:00Z"
+   "date": "2026-12-27T13:00:37Z"
+  },
+  "02fd6098ca73": {
+   "id": "02fd6098ca73",
+   "title": "Trump's SAVE America Act crusade failed. The GOP is still paying the price",
+   "link": "https://thehill.com/homenews/senate/6301705-senate-save-act-failure/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-27T11:00:00Z"
+  },
+  "a5e8112c5e80": {
+   "id": "a5e8112c5e80",
+   "title": "Whitmer: Election of Democratic women governors shows US is ready for female executives",
+   "link": "https://thehill.com/homenews/state-watch/6303001-whitmer-historic-female-governors/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-27T17:29:42Z"
+  },
+  "f2a32dd25da2": {
+   "id": "f2a32dd25da2",
+   "title": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
+   "link": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-26T08:16:12Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
