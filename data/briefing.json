@@ -1,177 +1,177 @@
 {
- "generated_at": "2026-12-26T18:04:41Z",
+ "generated_at": "2026-12-27T02:34:19Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Devolution debate, hunting ban deadline, US election rumblings and Cuba talks",
-  "overview": "Labour MPs warn the government may miss its pledge to ban trail hunting, while the UK prime minister faces criticism over devolution arguments. In the US, former Rep. Greene warns Republicans about the 2028 race and Democrats push legislation on free speech, alongside a bipartisan effort to block a Cuba intervention.",
+  "headline": "Governments grapple with policy deadlines, devolution disputes and AI politics",
+  "overview": "Labour MPs warn the UK government may miss its manifesto deadline to ban trail hunting, while constitutional experts criticise the prime minister’s devolution stance. In the US, a poll shows a sizable share of voters prefer a president who avoids AI, amid partisan battles over foreign policy and House leadership.",
   "stories": [
    {
-    "title": "Labour MPs warn hunting ban deadline",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "Labour MPs said the government is running out of time to fulfil its manifesto promise to ban trail hunting. They warned that parliamentary scheduling could prevent the legislation from passing this session.",
-    "why_it_matters": "The issue tests the government's ability to deliver on its manifesto, a key aspect of the party system and executive accountability. It also illustrates how parliamentary time is allocated, linking to the AQA topic of Parliament.",
+    "title": "Labour MPs warn of deadline pressure on trail‑hunting ban",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Labour MPs said the government is running out of time to fulfil its manifesto pledge to ban trail hunting. The deadline is approaching before the next parliamentary session.",
+    "why_it_matters": "The issue illustrates executive responsibility to deliver on electoral promises, a key point in the AQA study of the Prime Minister and Cabinet. It also raises questions about parliamentary scrutiny of government action.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Labour MPs claim the deadline shows the government's lack of commitment to rural reform."
+      "text": "Labour MPs claim the ban is needed to protect animal welfare and honour voters' expectations."
      },
      {
       "label": "Critics argue",
-      "text": "Conservative ministers suggest the timeline is unrealistic given other legislative priorities."
+      "text": "Some Conservative MPs suggest the deadline is unrealistic and warn of unintended consequences for rural economies."
      },
      {
       "label": "From the right",
-      "text": "Some right‑wing commentators say the ban would harm countryside traditions."
+      "text": "Right‑wing commentators argue the ban infringes on traditional countryside practices."
      }
     ],
     "key_term": {
      "term": "manifesto pledge",
-     "definition": "A promise made by a political party to implement specific policies if elected."
+     "definition": "A promise made by a political party in its election programme that it intends to implement if elected."
     },
-    "exam_use": "Use as evidence of executive‑legislative tension in an essay on the effectiveness of the UK parliamentary system.",
+    "exam_use": "Use as evidence in an essay on executive accountability and the limits of government time‑constraints.",
     "sources": [
      "9853fc8b16b8"
     ]
    },
    {
-    "title": "Burnham’s devolution arguments criticised",
+    "title": "Constitutional expert condemns PM’s devolution arguments",
     "section": "ukgov",
     "topic": "devolution",
-    "what_happened": "A constitutional expert described the prime minister and Welsh secretary’s arguments against further devolution as \"insulting\" to Welsh people. The criticism centres on claims of dishonesty in the government's stance.",
-    "why_it_matters": "The episode highlights the constitutional debate over the distribution of power between Westminster and devolved administrations, a core element of the UK Constitution syllabus.",
+    "what_happened": "A constitutional scholar said the prime minister and Welsh secretary were \"dishonest\" in their arguments against further devolution for Wales. The criticism was published following a recent speech on the matter.",
+    "why_it_matters": "The case highlights the constitutional principle of devolution and the tension between central and regional authority, a core topic in the AQA Constitution unit. It also shows how legal expertise can challenge political narratives.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The government maintains that further devolution would complicate national cohesion."
+      "text": "The government maintains that further devolution would create administrative duplication and fiscal strain."
      },
      {
       "label": "Critics argue",
-      "text": "Devolution advocates say the comments undermine the principle of self‑determination for Wales."
+      "text": "Devolution advocates contend the remarks undermine Wales’s democratic rights and the spirit of the 1998 devolution settlement."
      },
      {
       "label": "From the left",
-      "text": "Left‑leaning scholars argue the stance reflects central‑government bias against regional autonomy."
+      "text": "Left‑leaning analysts view the stance as an attempt to curb progressive regional reforms."
      }
     ],
     "key_term": {
      "term": "devolution",
-     "definition": "The statutory transfer of powers from the central UK government to regional bodies such as the Welsh Senedd."
+     "definition": "The statutory transfer of powers from the central UK Parliament to regional bodies such as the Welsh Senedd."
     },
-    "exam_use": "Cite in an essay comparing the UK’s uncodified constitution with devolved arrangements.",
+    "exam_use": "Cite when discussing the balance of power between Westminster and devolved administrations.",
     "sources": [
      "b13f4ce11485"
     ]
    },
    {
-    "title": "Greene warns of treacherous 2028 GOP race",
+    "title": "US voters prefer a president who avoids AI",
     "section": "us",
-    "topic": "president",
-    "what_happened": "Former Rep. Marjorie Taylor Greene said the 2028 presidential election could be \"completely treacherous\" for Republicans, suggesting Trump would be the last endorsement most candidates want. She highlighted internal party divisions.",
-    "why_it_matters": "The comment reflects factionalism within the US Republican Party, illustrating how party identity and leadership contests shape electoral politics, a key AQA focus.",
+    "topic": "us-elections",
+    "what_happened": "A poll released on 26 December found 40 % of Americans would rather vote for a presidential candidate who does not use artificial intelligence. The figure was higher than for candidates who regularly employ AI tools.",
+    "why_it_matters": "The result links to the AQA study of public opinion and electoral behaviour, showing how emerging technology can shape voter preferences. It also raises issues of trust and accountability in modern campaigns.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Greene’s supporters say she is warning Republicans to avoid Trump’s polarising brand."
+      "text": "Tech‑skeptics say AI use could manipulate information and threaten democratic integrity."
      },
      {
       "label": "Critics argue",
-      "text": "Trump allies claim Greene is trying to undermine his influence within the party."
+      "text": "Pro‑AI advocates argue the technology can improve policy analysis and voter outreach."
      },
      {
       "label": "From the right",
-      "text": "Conservative commentators view the warning as evidence of a split between establishment and populist wings."
+      "text": "Conservative commentators warn AI could be used to spread liberal propaganda."
      }
     ],
     "key_term": {
-     "term": "party faction",
-     "definition": "A subgroup within a political party that shares distinct policy preferences or leadership loyalties."
+     "term": "public opinion poll",
+     "definition": "A survey that measures the attitudes or preferences of a population on a particular issue."
     },
-    "exam_use": "Use as evidence of intra‑party conflict in a comparative essay on US party systems.",
+    "exam_use": "Useful for an essay on how media and technology influence electoral politics in the US.",
     "sources": [
-     "2376fabc067f"
+     "d6aff5564555"
     ]
    },
    {
-    "title": "Democrats seek limits on free speech claims",
+    "title": "Bipartisan opposition to US military action in Cuba",
     "section": "us",
-    "topic": "civil-rights",
-    "what_happened": "Democratic lawmakers introduced legislation aimed at ensuring that free speech is not \"free\" for those who spread misinformation, arguing for regulatory safeguards. The proposal sparked debate over First Amendment rights.",
-    "why_it_matters": "The bill illustrates the tension between civil liberties and regulation, a central theme in the US Constitution and civil‑rights syllabus.",
+    "topic": "us-parties",
+    "what_happened": "A group of US lawmakers from both parties, including Senators Cassidy, Gallego and Representative Kim, publicly opposed a proposed military operation against Cuba. Their statement came as the administration discussed possible action.",
+    "why_it_matters": "The episode illustrates party coalition‑building and the role of Congress in foreign‑policy decisions, relevant to the AQA focus on the US Congress and executive relations. It also shows how pressure groups within parties can shape policy.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Democrats say the measure protects the public from harmful falsehoods."
+      "text": "The bipartisan members claim military action would destabilise the region and breach international law."
      },
      {
       "label": "Critics argue",
-      "text": "Libertarians warn it threatens fundamental free‑speech protections."
+      "text": "Administration supporters argue a strong response is needed to protect US interests and deter aggression."
      },
      {
       "label": "From the left",
-      "text": "Progressive voices view it as necessary to curb hate speech and disinformation."
+      "text": "Left‑leaning analysts view the opposition as a defence of diplomatic solutions over war."
      }
     ],
     "key_term": {
-     "term": "First Amendment",
-     "definition": "The US constitutional provision guaranteeing freedoms of speech, religion, press, assembly and petition."
+     "term": "bipartisan",
+     "definition": "Involving cooperation between two major political parties."
     },
-    "exam_use": "Reference in an essay on the balance between rights and regulation in US constitutional law.",
+    "exam_use": "Reference when analysing checks and balances between the US executive and legislature.",
     "sources": [
-     "86f7a96c7504"
+     "3a6fed6c534c"
     ]
    },
    {
-    "title": "Bipartisan opposition to Cuba intervention",
+    "title": "End of an era for House GOP leadership",
     "section": "us",
     "topic": "congress",
-    "what_happened": "A group of US lawmakers from both parties, including Senators Cassidy, Gallego and Representative Kim, publicly opposed a proposed military operation against Cuba. Their statement came as the Trump administration discussed possible action.",
-    "why_it_matters": "The bipartisan stance demonstrates congressional checks on executive military decisions, linking to the US system of separation of powers covered in the AQA syllabus.",
+    "what_happened": "Mike Johnson and Rep. Steve Scalise stepped down, ending the tenure of a Louisiana duo that had led the House Republican caucus. Their departure marks the close of a distinctive period of GOP leadership.",
+    "why_it_matters": "The change highlights internal party dynamics and leadership selection in the US Congress, a key area of the AQA syllabus on US political institutions. It also signals potential shifts in legislative priorities.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Pro‑intervention advocates claim the threat to Cuba justifies swift action."
+      "text": "Some Republicans welcome new leadership as an opportunity to reset the party’s agenda."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents argue a military strike would breach international law and waste resources."
+      "text": "Others warn that the loss of experienced leaders could weaken GOP effectiveness in Congress."
      },
      {
-      "label": "From the centre",
-      "text": "Centrist analysts suggest the debate reflects broader concerns about US foreign policy overreach."
+      "label": "From the right",
+      "text": "Conservative pundits stress the need for a leader who can unite the party’s diverse factions."
      }
     ],
     "key_term": {
-     "term": "separation of powers",
-     "definition": "The division of government responsibilities into distinct branches to limit any one branch from exercising the core functions of another."
+     "term": "caucus leadership",
+     "definition": "The group of elected officials who guide the strategy and policy positions of a party within a legislative chamber."
     },
-    "exam_use": "Use as evidence of legislative oversight in a comparative essay on executive power in the UK and US.",
+    "exam_use": "Use to discuss how party leadership influences legislative outcomes in the US House of Representatives.",
     "sources": [
-     "3a6fed6c534c"
+     "9aeeef0e3ca4"
     ]
    }
   ],
   "compare": {
-   "theme": "constitutions",
-   "uk": "The devolution dispute shows how the uncodified UK constitution allows political arguments over the allocation of powers between Westminster and Wales.",
-   "us": "Congressional budget chief Phillip Swagel’s comments on solving the fiscal impasse illustrate how the US written Constitution structures fiscal responsibility between the legislative and executive branches.",
-   "insight": "The contrast highlights the UK’s flexible, convention‑based constitution versus the US’s rigid, written framework that clearly delineates institutional duties.",
+   "theme": "executives",
+   "uk": "The UK prime minister’s ability to deliver policy, such as the trail‑hunting ban, depends on parliamentary time‑limits and party discipline.",
+   "us": "In the US, the president’s agenda can be constrained by congressional opposition, as seen in the bipartisan push against a Cuba operation.",
+   "insight": "Both systems show that executive power is not absolute; it is moderated by legislative bodies and party dynamics.",
    "sources": [
-    "b13f4ce11485",
-    "01e38aa95bbb"
+    "9853fc8b16b8",
+    "3a6fed6c534c"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "Democrats’ proposal to regulate harmful speech reflects liberalism’s emphasis on protecting individual liberty while also ensuring that freedom does not harm others, echoing John Stuart Mill’s harm principle.",
+   "text": "The AI‑avoidance poll reflects liberal concerns about individual autonomy and the protection of citizens from technological overreach, echoing John Stuart Mill’s emphasis on liberty and informed consent.",
    "sources": [
-    "86f7a96c7504"
+    "d6aff5564555"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which devolution debates in the UK and congressional oversight of military action in the US illustrate the strengths and limitations of their respective constitutional arrangements.",
+   "question": "Assess the extent to which executive authority is limited by legislative and party constraints in the UK and the US.",
    "section": "ukgov | us",
-   "tip": "Structure the answer by comparing the UK’s uncodified, flexible constitution with the US’s written separation of powers, using the two news examples as evidence."
+   "tip": "Compare the UK prime minister’s deadline‑driven policy making with the US president’s need for congressional approval on foreign interventions."
   }
  },
  "refs": {
@@ -193,23 +193,14 @@
    "lean": "centre",
    "date": "2026-12-26T11:12:48Z"
   },
-  "2376fabc067f": {
-   "id": "2376fabc067f",
-   "title": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
-   "link": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
+  "d6aff5564555": {
+   "id": "d6aff5564555",
+   "title": "40 percent of Americans would prefer a presidential candidate who doesn't use AI: Poll",
+   "link": "https://thehill.com/blogs/ballot-box/polls/6302781-americans-prefer-non-ai-presidential-candidates/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-26T01:50:22Z"
-  },
-  "86f7a96c7504": {
-   "id": "86f7a96c7504",
-   "title": "The taxman cometh: Democrats move to ensure free speech is not free",
-   "link": "https://thehill.com/opinion/congress-blog/6299638-taxing-campaign-contributions-free-speech/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-26T15:00:00Z"
+   "date": "2026-12-26T21:24:14Z"
   },
   "3a6fed6c534c": {
    "id": "3a6fed6c534c",
@@ -220,14 +211,14 @@
    "lean": "centre",
    "date": "2026-12-26T13:08:10Z"
   },
-  "01e38aa95bbb": {
-   "id": "01e38aa95bbb",
-   "title": "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just unclear when",
-   "link": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
+  "9aeeef0e3ca4": {
+   "id": "9aeeef0e3ca4",
+   "title": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
+   "link": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
+   "source": "thehill",
+   "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-26T17:22:41Z"
+   "date": "2026-12-26T22:00:00Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
