@@ -1,173 +1,167 @@
 {
- "generated_at": "2026-12-28T02:51:35Z",
+ "generated_at": "2026-12-28T14:16:45Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "AI regulation, data rights and devolution dominate politics today",
-  "overview": "US lawmakers debate AI chip export limits while US senators push broader AI safeguards. In the UK, Reform UK faces a data‑harvesting probe and Welsh leaders prepare for 2027 elections, with calls to unlock Russian assets for Ukraine.",
+  "headline": "US AI export bill, UK lobbying rules, and Labour employment push dominate headlines",
+  "overview": "Today's news covers a US congressional dispute over AI chip export limits, criticism of UK parliamentary lobbying standards, and a Labour MP's call for rapid disability employment schemes. The stories illustrate tensions between executive power, legislative oversight, and policy implementation.",
   "stories": [
    {
-    "title": "Trump refuses to sign AI chip export bill",
+    "title": "US Congress faces AI chip export bill stalemate",
     "section": "us",
-    "topic": "us-constitution",
-    "what_happened": "President Donald Trump said he will not sign the bill that tightens limits on AI chip exports to China, arguing it would harm US‑China relations, but he will allow the legislation to proceed without his signature. The bill now moves forward in Congress without the President’s endorsement.",
-    "why_it_matters": "The episode illustrates the constitutional balance between the executive’s veto power and Parliament’s (Congress’s) legislative authority, a key A‑level topic. It also raises questions about the limits of presidential influence over foreign‑policy legislation.",
+    "topic": "congress",
+    "what_happened": "Former President Donald Trump said he will not sign a bill that imposes tight limits on AI chip exports to China, claiming it would harm bilateral relations, but he will allow the legislation to proceed without his signature.",
+    "why_it_matters": "The episode highlights the US system of checks and balances, where Congress can pass legislation even if the President refuses to sign it, illustrating the role of the executive versus the legislature.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents say the bill protects national security by preventing advanced AI technology from reaching a strategic rival."
+      "text": "Proponents say the bill is necessary for national security and to prevent AI technology from enhancing rival militaries."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents warn it could damage trade ties with China and undermine US competitiveness in the tech sector."
+      "text": "Opponents contend the limits could damage US tech firms and strain diplomatic ties with China."
      }
     ],
     "key_term": {
      "term": "Veto",
-     "definition": "The constitutional power of a President to refuse to sign a bill into law."
+     "definition": "The constitutional power of the President to refuse to sign a bill into law."
     },
-    "exam_use": "Use as evidence of executive‑legislative tension in an essay on the separation of powers.",
+    "exam_use": "Use as evidence in an essay on the separation of powers and the limits of presidential authority in the US Constitution.",
     "sources": [
      "5fb0a309ed8f"
     ]
    },
    {
-    "title": "Reform UK reported to data watchdog",
+    "title": "Parliament's lobbying and second‑job rules under fire",
     "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "The Electoral Commission referred Reform UK to the Information Commissioner’s Office over allegations it harvested data from online petitions. No 10 Downing Street said it has no record of receiving those petitions.",
-    "why_it_matters": "The case highlights ministerial responsibility and the role of the Cabinet in overseeing party compliance with data‑protection law, linking to the A‑level study of the Prime Minister’s accountability.",
+    "topic": "parliament",
+    "what_happened": "A senior Labour MP and the chair of an all‑party anti‑corruption group said current parliamentary codes on paid second jobs and lobbying still fail the ‘sniff test’ and called for faster action on manifesto commitments.",
+    "why_it_matters": "The criticism touches on parliamentary accountability and the integrity of the legislative process, key concepts in the AQA Constitution and Parliament topics.",
     "perspectives": [
-     {
-      "label": "From the government",
-      "text": "Downing Street stresses there is no evidence of ministerial involvement, underscoring the principle of collective responsibility."
-     },
-     {
-      "label": "From the opposition",
-      "text": "Opponents claim the incident shows a lack of oversight and possible abuse of digital campaigning."
-     },
-     {
-      "label": "From data‑rights advocates",
-      "text": "Privacy groups argue stronger safeguards are needed for petition data to protect citizens."
-     }
-    ],
-    "key_term": {
-     "term": "Collective responsibility",
-     "definition": "The convention that all Cabinet members must publicly support government decisions."
-    },
-    "exam_use": "Cite when discussing checks on executive power and party regulation in a constitutional essay.",
-    "sources": [
-     "ac12d22512f9"
-    ]
-   },
-   {
-    "title": "Burnham pushes to unlock Russian assets for Ukraine",
-    "section": "ukpol",
-    "topic": "devolution",
-    "what_happened": "Mayor of Greater Manchester Andy Burnham said he is determined to go further in unlocking frozen Russian assets to aid Ukraine’s war effort. He urged the UK government to act swiftly.",
-    "why_it_matters": "The statement reflects the role of devolved leaders influencing national foreign‑policy debates, relevant to the A‑level focus on devolution and intergovernmental relations.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Advocates say using frozen assets is a moral duty to support Ukraine and a lawful use of UK resources."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Skeptics warn it could set a precedent for seizing foreign assets and strain diplomatic relations."
-     },
      {
       "label": "From the left",
-      "text": "Labour groups view it as a progressive step toward international solidarity."
-     }
-    ],
-    "key_term": {
-     "term": "Devolution",
-     "definition": "The statutory transfer of powers from central government to regional bodies."
-    },
-    "exam_use": "Use as a case study of devolved officials shaping national policy in a comparative politics essay.",
-    "sources": [
-     "a09cc838def7"
-    ]
-   },
-   {
-    "title": "Welsh Labour council leader eyes 2027 local elections",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "A Welsh Labour council leader described upcoming 2027 local elections as the hardest job of his career, amid concerns over declining Welsh‑speaker numbers and competition from Plaid Cymru. The party faces a tough electoral environment.",
-    "why_it_matters": "The story illustrates party competition, electoral strategy and the impact of demographic change on voting patterns, all core to the A‑level study of parties and elections.",
-    "perspectives": [
-     {
-      "label": "From Labour",
-      "text": "Labour stresses its commitment to local services and cultural preservation."
-     },
-     {
-      "label": "From Plaid Cymru",
-      "text": "Plaid sees the demographic shift as an opportunity to gain seats."
-     },
-     {
-      "label": "From analysts",
-      "text": "Commentators warn that voter fatigue could affect turnout."
-     }
-    ],
-    "key_term": {
-     "term": "Electoral competition",
-     "definition": "The contest between parties to win votes and seats in elections."
-    },
-    "exam_use": "Reference when analysing how parties adapt strategies to demographic trends in a UK elections essay.",
-    "sources": [
-     "3065bb693b9f"
-    ]
-   },
-   {
-    "title": "Sanders urges immediate AI regulation",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "Senator Bernie Sanders called on Congress to pass urgent AI guard‑rail legislation, describing the moment as an “urgency of the moment.” He warned that without regulation, AI could pose significant risks.",
-    "why_it_matters": "The push for AI regulation raises issues of legislative oversight versus judicial interpretation of new technology, linking to the A‑level focus on the US courts’ role in shaping policy.",
-    "perspectives": [
-     {
-      "label": "Progressives argue",
-      "text": "They claim swift regulation is needed to protect citizens and ensure ethical AI development."
-     },
-     {
-      "label": "Industry groups argue",
-      "text": "They caution that over‑regulation could stifle innovation and competitiveness."
+      "text": "Labour MPs argue stricter rules are needed to restore public trust in Parliament."
      },
      {
       "label": "From the right",
-      "text": "Conservatives warn that heavy regulation may infringe on free‑market principles."
+      "text": "Conservative voices warn that overly tight restrictions could deter expertise from entering politics."
+     },
+     {
+      "label": "Independent view",
+      "text": "Cross‑party watchdogs suggest clearer guidance rather than blanket bans."
      }
     ],
     "key_term": {
-     "term": "Regulatory oversight",
-     "definition": "The process by which legislative bodies create rules to control activities."
+     "term": "Code of Conduct",
+     "definition": "A set of rules governing the behaviour of MPs, including limits on outside earnings and lobbying."
     },
-    "exam_use": "Use as evidence of legislative initiative in a discussion of US policy‑making on emerging technologies.",
+    "exam_use": "Cite when discussing parliamentary reforms and the balance between transparency and expertise in an essay on the UK Constitution.",
     "sources": [
-     "24acc251ca4c"
+     "c426b3d3d1b8"
+    ]
+   },
+   {
+    "title": "Labour MP pushes for swift disability employment schemes",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "Labour MP Marie Tidball urged the government to quickly roll out tailored employment support for young disabled people following a report recommending such schemes.",
+    "why_it_matters": "The call illustrates how political parties translate policy proposals into action, linking to the AQA topics of parties, elections and government responsiveness.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Disability advocates say rapid implementation will reduce inequality and improve social mobility."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Fiscal conservatives caution that the schemes could strain the public purse without clear funding."
+     },
+     {
+      "label": "From the centre",
+      "text": "Policy analysts stress the need for evidence‑based design to ensure effectiveness."
+     }
+    ],
+    "key_term": {
+     "term": "Welfare-to-work",
+     "definition": "Government programmes that help unemployed people, especially vulnerable groups, find and keep jobs."
+    },
+    "exam_use": "Use as a case study when evaluating party policy commitments versus implementation in a UK politics essay.",
+    "sources": [
+     "06483445d13c"
+    ]
+   },
+   {
+    "title": "Democrats debate Supreme Court reform",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "Top Democratic figures discussed proposals to reform the US Supreme Court, while noting how former President Trump reshaped the judiciary during his term.",
+    "why_it_matters": "The debate reflects ongoing tensions between the legislative and judicial branches and the political impact of court composition, relevant to the AQA US Courts topic.",
+    "perspectives": [
+     {
+      "label": "From the left",
+      "text": "Democrats argue reforms are needed to restore public confidence and counter perceived partisan appointments."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservatives warn that changes could undermine judicial independence and the Constitution's separation of powers."
+     }
+    ],
+    "key_term": {
+     "term": "Judicial activism",
+     "definition": "When judges are perceived to create new policy through their rulings rather than merely interpret law."
+    },
+    "exam_use": "Reference in an essay on the role of the US courts and the balance of power between branches.",
+    "sources": [
+     "fda31e75b5a0"
+    ]
+   },
+   {
+    "title": "UK expresses concern over US strike on Cuba",
+    "section": "ukpol",
+    "topic": "pressure",
+    "what_happened": "Labour MPs and Liberal Democrat leader Ed Davey called on the Prime Minister to condemn a US military strike on Cuba, describing it as a breach of international law.",
+    "why_it_matters": "The reaction shows how UK pressure groups and opposition parties influence foreign policy debates, linking to the AQA pressure groups and foreign policy sections.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Opposition parties claim the UK must uphold international law and human rights."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Government supporters say diplomatic caution is preferable to direct condemnation."
+     }
+    ],
+    "key_term": {
+     "term": "Pressure group",
+     "definition": "An organised group that seeks to influence public policy without seeking electoral office."
+    },
+    "exam_use": "Use as evidence of how pressure groups and opposition parties shape foreign policy decisions in a UK politics essay.",
+    "sources": [
+     "ee9c032b8247",
+     "c283edf02a1d"
     ]
    }
   ],
   "compare": {
-   "theme": "devolution",
-   "uk": "Welsh leaders such as Andy Burnham and Plaid Cymru are influencing national policy on foreign assets and cultural issues, showing how devolved bodies can shape UK-wide decisions.",
-   "us": "US states have limited powers over foreign policy, with the federal Congress and President controlling export controls and AI regulation, illustrating a more centralized system.",
-   "insight": "The contrast highlights the UK’s asymmetrical devolution allowing regional actors to impact national policy, whereas the US’s federal structure concentrates such authority at the national level.",
+   "theme": "executives",
+   "uk": "In the UK, the Prime Minister can allow legislation to proceed without signing, but cannot veto Parliament; executive power is limited by parliamentary sovereignty.",
+   "us": "In the US, the President can veto bills, but Congress can override a veto with a two‑thirds majority, showing a stronger formal check on the executive.",
+   "insight": "The contrast demonstrates differing balances of power: the UK relies on parliamentary supremacy, while the US embeds a constitutional veto‑override mechanism.",
    "sources": [
-    "a09cc838def7",
-    "24acc251ca4c"
+    "5fb0a309ed8f",
+    "c426b3d3d1b8"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "Sanders’ call for AI safeguards reflects liberalism’s emphasis on protecting individual rights and preventing harm through government intervention, echoing John Stuart Mill’s principle of preventing harm to others.",
+   "text": "The US AI export debate reflects liberal concerns about individual freedoms versus collective security, echoing John Locke's emphasis on protecting property (technology) while ensuring the common good. Similarly, calls for stricter lobbying rules in the UK invoke liberal ideas of transparency and accountability in governance.",
    "sources": [
-    "24acc251ca4c"
+    "5fb0a309ed8f",
+    "c426b3d3d1b8"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which devolution in the UK allows regional leaders to influence national foreign‑policy decisions.",
-   "section": "ukpol",
-   "tip": "Structure your answer by defining devolution, giving examples (e.g., Burnham’s asset proposal), evaluating limits, and concluding on its overall impact."
+   "question": "Evaluate the effectiveness of checks and balances on executive power in the United States and the United Kingdom, using recent examples.",
+   "section": "us | ukgov",
+   "tip": "Structure your answer by comparing the US veto‑override process with the UK Parliament’s ability to pass legislation without a presidential signature, and assess real‑world outcomes."
   }
  },
  "refs": {
@@ -178,43 +172,52 @@
    "source": "bbcus",
    "sourceName": "BBC News (US)",
    "lean": "centre",
-   "date": "2026-12-27T22:57:46Z"
+   "date": "2026-12-28T08:29:23Z"
   },
-  "ac12d22512f9": {
-   "id": "ac12d22512f9",
-   "title": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
-   "link": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+  "c426b3d3d1b8": {
+   "id": "c426b3d3d1b8",
+   "title": "Parliament’s rules on lobbying and second jobs still fail ‘sniff test’, says top Labour MP",
+   "link": "https://www.theguardian.com/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp",
    "source": "guardian",
    "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-12-27T14:00:54Z"
+   "date": "2026-12-28T13:00:20Z"
   },
-  "a09cc838def7": {
-   "id": "a09cc838def7",
-   "title": "Burnham vows to go further to unlock ‘game-changing’ Russian assets for Ukraine",
-   "link": "https://nation.cymru/news/burnham-vows-to-go-further-to-unlock-game-changing-russian-assets-for-ukraine",
+  "06483445d13c": {
+   "id": "06483445d13c",
+   "title": "Labour MP urges quick rollout of employment schemes for young disabled people",
+   "link": "https://www.theguardian.com/society/2026/dec/28/labour-mp-marie-tidball-employment-young-disabled-people-milburn-report",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-28T10:00:17Z"
+  },
+  "fda31e75b5a0": {
+   "id": "fda31e75b5a0",
+   "title": "Top Democrats talk Supreme Court reform",
+   "link": "https://www.scotusblog.com/2026/12/top-democrats-talk-supreme-court-reform/",
+   "source": "scotusblog",
+   "sourceName": "SCOTUSblog",
+   "lean": "non-partisan",
+   "date": "2026-12-28T14:00:00Z"
+  },
+  "ee9c032b8247": {
+   "id": "ee9c032b8247",
+   "title": "UK should condemn ‘not legal’ US strike on Cuba, senior Labour MP says",
+   "link": "https://nation.cymru/news/uk-should-condemn-not-legal-us-strike-on-cuba-senior-labour-mp-says",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-27T13:00:37Z"
+   "date": "2026-12-28T10:30:05Z"
   },
-  "3065bb693b9f": {
-   "id": "3065bb693b9f",
-   "title": "‘It’s the hardest job I’ve ever done in my life’: Welsh Labour council leader looks ahead to 2027 elections",
-   "link": "https://nation.cymru/feature/its-the-hardest-job-ive-ever-done-in-my-life-welsh-labour-council-leader-looks-ahead-to-2027-elections",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
+  "c283edf02a1d": {
+   "id": "c283edf02a1d",
+   "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+   "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+   "source": "guardian",
+   "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-12-27T19:20:15Z"
-  },
-  "24acc251ca4c": {
-   "id": "24acc251ca4c",
-   "title": "Sanders calls for immediate AI regulation, stresses ‘urgency of the moment’",
-   "link": "https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-28T02:43:24Z"
+   "date": "2026-12-28T13:32:24Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
