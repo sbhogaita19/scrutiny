@@ -1,177 +1,189 @@
 {
- "generated_at": "2026-12-29T00:11:25Z",
+ "generated_at": "2026-12-29T13:31:19Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "US AI export bill sparks debate; UK faces pressure over Cuba strike",
-  "overview": "President Trump refuses to sign a bill tightening AI chip exports to China, while UK Labour MPs call for a condemnation of the US strike on Cuba. Parallel concerns about lobbying rules and devolution‑related welfare appear in Westminster.",
+  "headline": "Global tensions and domestic reforms dominate politics today",
+  "overview": "US Democrats are gearing up to challenge President Trump’s Cuba strike while planning health reforms. In the UK, the government faces criticism over special‑needs education and parliamentary lobbying rules.",
   "stories": [
    {
-    "title": "Trump declines to sign AI chip export limits",
-    "section": "us",
-    "topic": "us-constitution",
-    "what_happened": "Donald Trump said he will not sign a bill that restricts AI chip exports to China, arguing it would harm bilateral relations but allowing the bill to become law without his signature.",
-    "why_it_matters": "The episode illustrates executive discretion in the US constitutional system and raises questions about the balance of power between the President and Congress.",
+    "title": "Special needs education overhaul criticised as postcode lottery",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Education Minister Georgia Gould said the new special‑needs system is uneven, with councils warning of staff shortages. The government acknowledges \"a lot of work to do\" to address the gaps.",
+    "why_it_matters": "The story illustrates executive responsibility for public services, a key AQA theme on the role of the Prime Minister and Cabinet. It also raises questions about accountability and implementation of policy.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents say the bill is essential for national security and to prevent China gaining a technological edge."
+      "text": "The overhaul aims to give local authorities flexibility to meet diverse needs."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents claim the move could damage trade ties and that the President should not undermine congressional intent."
-     }
-    ],
-    "key_term": {
-     "term": "Veto power",
-     "definition": "The President's constitutional right to refuse to sign a bill into law."
-    },
-    "exam_use": "Use as evidence in a essay on the separation of powers in the US Constitution.",
-    "sources": [
-     "5fb0a309ed8f"
-    ]
-   },
-   {
-    "title": "Labour urges UK condemnation of US Cuba strike",
-    "section": "ukpol",
-    "topic": "pressure",
-    "what_happened": "Senior Labour MP Andy Burnham called for the UK government to condemn the US strike on Cuba, describing it as illegal under international law.",
-    "why_it_matters": "The call shows how pressure groups and opposition parties attempt to shape foreign policy, a key aspect of UK democratic participation.",
-    "perspectives": [
-     {
-      "label": "From the left",
-      "text": "Labour and the Liberal Democrats argue the UK must uphold international law and human rights."
+      "text": "Unequal provision creates a postcode lottery, breaching the principle of equal access."
      },
      {
       "label": "From the right",
-      "text": "Conservative officials caution against damaging the UK‑US strategic partnership."
+      "text": "Centralised mandates risk over‑regulation and waste of public funds."
      }
     ],
     "key_term": {
-     "term": "Pressure group",
-     "definition": "An organised group that seeks to influence public policy without seeking election."
+     "term": "postcode lottery",
+     "definition": "Variation in public service quality depending on where one lives."
     },
-    "exam_use": "Cite in a discussion of how pressure groups affect foreign policy decisions.",
+    "exam_use": "Use as evidence in an essay on the effectiveness of executive policy implementation.",
     "sources": [
-     "ee9c032b8247"
+     "01c45201494b"
     ]
    },
    {
-    "title": "Parliament's lobbying rules fail 'sniff test'",
-    "section": "ukgov",
+    "title": "Parliament’s lobbying rules fail ‘sniff test’",
+    "section": "ukpol",
     "topic": "parliament",
-    "what_happened": "Labour MP Phil Brickell criticised the current codes of conduct on paid second jobs and lobbying, saying they do not meet public expectations.",
-    "why_it_matters": "The issue highlights parliamentary accountability and the mechanisms for regulating members' conduct, central to the UK constitution.",
+    "what_happened": "Labour MP Phil Brickell said current codes on paid second jobs and lobbying do not meet anti‑corruption standards. He urged faster action on manifesto commitments.",
+    "why_it_matters": "Highlights parliamentary scrutiny and the balance between transparency and legislative independence, linking to the AQA focus on Parliament’s role in accountability.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Reform advocates say stricter rules are needed to restore public trust."
+      "text": "Stricter rules are needed to restore public trust in MPs."
      },
      {
       "label": "Critics argue",
-      "text": "Some argue existing rules are sufficient and further regulation could deter qualified individuals from public service."
+      "text": "Over‑regulation could deter expertise from entering politics."
+     },
+     {
+      "label": "From the left",
+      "text": "Weak rules perpetuate elite capture of the political process."
      }
     ],
     "key_term": {
-     "term": "Code of conduct",
-     "definition": "A set of rules governing the behaviour of MPs, especially regarding conflicts of interest."
+     "term": "second jobs",
+     "definition": "Paid employment held by MPs alongside their parliamentary duties."
     },
-    "exam_use": "Use as evidence when evaluating the effectiveness of parliamentary oversight mechanisms.",
+    "exam_use": "Cite when discussing reforms to improve parliamentary integrity.",
     "sources": [
      "c426b3d3d1b8"
     ]
    },
    {
-    "title": "Welsh charity warns of winter loneliness",
-    "section": "ukgov",
-    "topic": "devolution",
-    "what_happened": "A mental‑health charity in Wales urged people struggling with loneliness during the festive season to seek support, highlighting regional welfare gaps.",
-    "why_it_matters": "The story illustrates how devolved administrations address social policy, a key feature of the UK’s constitutional arrangement.",
+    "title": "Democrats plan to curb Trump’s Cuba strike",
+    "section": "us",
+    "topic": "us-constitution",
+    "what_happened": "Democratic leaders announced they will use congressional oversight to limit the President’s military action in Cuba. They seek hearings to expose the decision‑making process.",
+    "why_it_matters": "Shows the constitutional check of Congress over the executive’s war powers, a core AQA topic on the US Constitution’s separation of powers.",
     "perspectives": [
      {
-      "label": "From the left",
-      "text": "Welsh Labour stresses the need for increased funding for mental‑health services."
+      "label": "Supporters argue",
+      "text": "Congress must rein in unilateral military actions to protect democratic oversight."
      },
      {
-      "label": "From the right",
-      "text": "Welsh Conservatives argue existing services are adequate and warn against over‑spending."
+      "label": "Critics argue",
+      "text": "Interference could hamper swift response to security threats."
+     },
+     {
+      "label": "From the left",
+      "text": "The strike violates international law and reflects aggressive foreign policy."
      }
     ],
     "key_term": {
-     "term": "Devolution",
-     "definition": "The statutory transfer of powers from the central UK government to regional bodies."
+     "term": "War Powers",
+     "definition": "Congressional authority to declare war and limit the President’s use of military force."
     },
-    "exam_use": "Reference in an essay on the impact of devolution on public‑health policy.",
+    "exam_use": "Use as evidence in an essay on checks and balances in the US system.",
     "sources": [
-     "f1081407835e"
+     "e660bb68d797"
     ]
    },
    {
-    "title": "Supreme Court to hear major immigration case",
+    "title": "Democrats eye sweeping health reforms in 2027",
     "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The US Supreme Court scheduled arguments on a dispute over the Trump administration’s policy of detaining non‑citizens apprehended within the United States.",
-    "why_it_matters": "The case will test the judiciary’s role in checking executive immigration powers, a core element of US constitutional law.",
+    "topic": "us-elections",
+    "what_happened": "With control of Congress expected in 2027, Democrats are outlining plans for universal coverage and drug‑price controls. Legislative success will depend on Senate composition.",
+    "why_it_matters": "Connects electoral outcomes to policy change, illustrating the AQA focus on how elections shape the US executive and legislative agenda.",
     "perspectives": [
      {
-      "label": "From the liberal side",
-      "text": "Civil‑rights groups argue the policy violates constitutional protections."
+      "label": "Supporters argue",
+      "text": "Universal coverage will reduce inequality and improve public health."
      },
      {
-      "label": "From the conservative side",
-      "text": "Supporters claim the policy is necessary for national security and within presidential authority."
+      "label": "Critics argue",
+      "text": "Costs could burden taxpayers and stifle innovation."
+     },
+     {
+      "label": "From the right",
+      "text": "Government‑run health systems threaten free‑market principles."
      }
     ],
     "key_term": {
-     "term": "Judicial review",
-     "definition": "The power of courts to assess the legality of actions by the executive or legislature."
+     "term": "universal coverage",
+     "definition": "A system where all citizens have access to health services."
     },
-    "exam_use": "Employ as a contemporary example of judicial review in a US Constitution essay.",
+    "exam_use": "Reference when discussing the impact of party control on policy making.",
     "sources": [
-     "82a1184ee2da"
+     "51d87814c765"
+    ]
+   },
+   {
+    "title": "Eight key elections ahead of 2028 US vote",
+    "section": "us",
+    "topic": "us-elections",
+    "what_happened": "The Hill listed pivotal state elections that will serve as bellwethers for the 2028 presidential race. Issues include education, climate and immigration.",
+    "why_it_matters": "Demonstrates the role of direct democracy and electoral cycles in shaping national politics, relevant to AQA’s elections and direct democracy unit.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "State elections provide early signals of voter sentiment."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Focus on swing states marginalises broader national concerns."
+     },
+     {
+      "label": "From the left",
+      "text": "Local races can advance progressive policies ahead of federal change."
+     }
+    ],
+    "key_term": {
+     "term": "bellwether",
+     "definition": "An indicator that predicts future political trends."
+    },
+    "exam_use": "Use to illustrate how sub‑national elections influence national outcomes.",
+    "sources": [
+     "13dd4084144b"
     ]
    }
   ],
   "compare": {
-   "theme": "elections",
-   "uk": "Welsh Labour council leader Lewis Smith warns of a tough 2027 local election, stressing the importance of grassroots campaigning.",
-   "us": "Veterans entering Congress for the first time in 65 years did so without passing the defence authorisation bill, highlighting the impact of election outcomes on policy agendas.",
-   "insight": "The contrast shows how electoral cycles can reshape policy priorities in both systems, but the UK’s devolved elections focus on local issues while US congressional turnover can affect national legislation.",
+   "theme": "executives",
+   "uk": "The UK Prime Minister relies on collective Cabinet responsibility and parliamentary confidence to direct policy, as seen in the special‑needs education overhaul.",
+   "us": "The US President can act unilaterally in foreign strikes, but Congress can check this power through war‑powers oversight, highlighted by Democrats’ response to the Cuba attack.",
+   "insight": "The contrast shows the UK’s executive is more dependent on legislative support, whereas the US separates war‑making authority, creating different accountability dynamics.",
    "sources": [
-    "3065bb693b9f",
-    "0015808c0e52"
+    "01c45201494b",
+    "e660bb68d797"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The US AI export bill debate reflects liberalism’s emphasis on individual liberty versus collective security, echoing John Stuart Mill’s argument for limited state interference in innovation.",
+   "text": "Liberal thinkers argue for individual rights and limited government; the US Democrats’ push for health reform and congressional oversight of military action reflects liberal goals of protecting personal welfare and curbing executive overreach.",
    "sources": [
-    "5fb0a309ed8f"
+    "51d87814c765",
+    "e660bb68d797"
    ]
   },
   "exam_question": {
-   "question": "Evaluate the extent to which pressure groups and parliamentary oversight influence foreign policy decisions in the UK and the US.",
-   "section": "ukpol | us",
-   "tip": "Structure your answer by comparing the UK Labour MPs’ call for condemnation of the Cuba strike with US congressional scrutiny of the AI export bill, using specific examples."
+   "question": "Assess the effectiveness of parliamentary and congressional oversight in limiting executive action, using examples from the UK and US in December 2026.",
+   "section": "ukgov | us",
+   "tip": "Compare the UK Cabinet’s policy implementation with US congressional checks on the President’s military decisions."
   }
  },
  "refs": {
-  "5fb0a309ed8f": {
-   "id": "5fb0a309ed8f",
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "source": "bbcus",
-   "sourceName": "BBC News (US)",
-   "lean": "centre",
-   "date": "2026-12-28T08:29:23Z"
-  },
-  "ee9c032b8247": {
-   "id": "ee9c032b8247",
-   "title": "UK should condemn ‘not legal’ US strike on Cuba, senior Labour MP says",
-   "link": "https://nation.cymru/news/uk-should-condemn-not-legal-us-strike-on-cuba-senior-labour-mp-says",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
+  "01c45201494b": {
+   "id": "01c45201494b",
+   "title": "Special educational needs overhaul in England is postcode lottery, minister says",
+   "link": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister",
+   "source": "guardian",
+   "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-12-28T10:30:05Z"
+   "date": "2026-12-29T09:57:43Z"
   },
   "c426b3d3d1b8": {
    "id": "c426b3d3d1b8",
@@ -182,41 +194,32 @@
    "lean": "centre-left",
    "date": "2026-12-28T13:00:20Z"
   },
-  "f1081407835e": {
-   "id": "f1081407835e",
-   "title": "Mental health charity urges people in Wales not to struggle alone this winter",
-   "link": "https://nation.cymru/news/mental-health-charity-urges-people-in-wales-not-to-struggle-alone-this-winter",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-28T18:05:58Z"
-  },
-  "82a1184ee2da": {
-   "id": "82a1184ee2da",
-   "title": "February argument session will include major immigration dispute, case on race and school admissions",
-   "link": "https://www.scotusblog.com/2026/12/february-argument-session-will-include-major-immigration-dispute-case-on-race-and-school-admissi/",
-   "source": "scotusblog",
-   "sourceName": "SCOTUSblog",
-   "lean": "non-partisan",
-   "date": "2026-12-28T19:14:02Z"
-  },
-  "3065bb693b9f": {
-   "id": "3065bb693b9f",
-   "title": "‘It’s the hardest job I’ve ever done in my life’: Welsh Labour council leader looks ahead to 2027 elections",
-   "link": "https://nation.cymru/feature/its-the-hardest-job-ive-ever-done-in-my-life-welsh-labour-council-leader-looks-ahead-to-2027-elections",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-27T19:20:15Z"
-  },
-  "0015808c0e52": {
-   "id": "0015808c0e52",
-   "title": "Meet the new class of military veterans bringing their experience to Congress",
-   "link": "https://www.pbs.org/newshour/show/meet-the-new-class-of-military-veterans-bringing-their-experience-to-congress",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
+  "e660bb68d797": {
+   "id": "e660bb68d797",
+   "title": "Democrats prepare to flex new congressional muscle over Trump's Cuba strikes",
+   "link": "https://thehill.com/homenews/6305054-democrats-limit-trump-cuba-strikes/",
+   "source": "thehill",
+   "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-28T23:35:40Z"
+   "date": "2026-12-29T11:00:00Z"
+  },
+  "51d87814c765": {
+   "id": "51d87814c765",
+   "title": "Democrats have big plans for healthcare. Here's what could stand in their way",
+   "link": "https://thehill.com/policy/healthcare/6301736-democrats-healthcare-reform-challenges/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-29T11:00:00Z"
+  },
+  "13dd4084144b": {
+   "id": "13dd4084144b",
+   "title": "8 key elections to watch ahead of 2028",
+   "link": "https://thehill.com/homenews/campaign/6304682-eight-races-watch-2027/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-29T11:00:00Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
