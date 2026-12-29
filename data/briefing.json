@@ -1,161 +1,153 @@
 {
- "generated_at": "2026-12-29T13:31:19Z",
+ "generated_at": "2026-12-29T21:49:42Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Global tensions and domestic reforms dominate politics today",
-  "overview": "US Democrats are gearing up to challenge President Trump’s Cuba strike while planning health reforms. In the UK, the government faces criticism over special‑needs education and parliamentary lobbying rules.",
+  "headline": "Democrats push US Cuba strike, UK education overhaul, Welsh devolution tensions",
+  "overview": "Today the US Democrats prepare to challenge President Trump’s Cuba strikes while the UK government faces criticism over a patchy special‑needs education reform. In Wales, devolution‑related disputes surface around pressure‑group campaigns and council elections.",
   "stories": [
    {
-    "title": "Special needs education overhaul criticised as postcode lottery",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Education Minister Georgia Gould said the new special‑needs system is uneven, with councils warning of staff shortages. The government acknowledges \"a lot of work to do\" to address the gaps.",
-    "why_it_matters": "The story illustrates executive responsibility for public services, a key AQA theme on the role of the Prime Minister and Cabinet. It also raises questions about accountability and implementation of policy.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "The overhaul aims to give local authorities flexibility to meet diverse needs."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Unequal provision creates a postcode lottery, breaching the principle of equal access."
-     },
-     {
-      "label": "From the right",
-      "text": "Centralised mandates risk over‑regulation and waste of public funds."
-     }
-    ],
-    "key_term": {
-     "term": "postcode lottery",
-     "definition": "Variation in public service quality depending on where one lives."
-    },
-    "exam_use": "Use as evidence in an essay on the effectiveness of executive policy implementation.",
-    "sources": [
-     "01c45201494b"
-    ]
-   },
-   {
-    "title": "Parliament’s lobbying rules fail ‘sniff test’",
-    "section": "ukpol",
-    "topic": "parliament",
-    "what_happened": "Labour MP Phil Brickell said current codes on paid second jobs and lobbying do not meet anti‑corruption standards. He urged faster action on manifesto commitments.",
-    "why_it_matters": "Highlights parliamentary scrutiny and the balance between transparency and legislative independence, linking to the AQA focus on Parliament’s role in accountability.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Stricter rules are needed to restore public trust in MPs."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Over‑regulation could deter expertise from entering politics."
-     },
-     {
-      "label": "From the left",
-      "text": "Weak rules perpetuate elite capture of the political process."
-     }
-    ],
-    "key_term": {
-     "term": "second jobs",
-     "definition": "Paid employment held by MPs alongside their parliamentary duties."
-    },
-    "exam_use": "Cite when discussing reforms to improve parliamentary integrity.",
-    "sources": [
-     "c426b3d3d1b8"
-    ]
-   },
-   {
-    "title": "Democrats plan to curb Trump’s Cuba strike",
+    "title": "Democrats ready to curb Trump’s Cuba strikes",
     "section": "us",
     "topic": "us-constitution",
-    "what_happened": "Democratic leaders announced they will use congressional oversight to limit the President’s military action in Cuba. They seek hearings to expose the decision‑making process.",
-    "why_it_matters": "Shows the constitutional check of Congress over the executive’s war powers, a core AQA topic on the US Constitution’s separation of powers.",
+    "what_happened": "Democrats in Congress are organising efforts to limit President Trump’s recent military strikes on Cuba and to increase oversight of the executive’s use of force. They are also seeking to publicise what they describe as insufficient justification for the operation.",
+    "why_it_matters": "The story illustrates the constitutional balance between the executive’s power to conduct foreign policy and Parliament’s (Congress’s) role in checking that power, a key theme in A‑level US Politics. It also shows how party politics can shape constitutional practice.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Congress must rein in unilateral military actions to protect democratic oversight."
+      "text": "Democrats say tighter congressional scrutiny protects democratic accountability and prevents unilateral military action."
      },
      {
       "label": "Critics argue",
-      "text": "Interference could hamper swift response to security threats."
-     },
-     {
-      "label": "From the left",
-      "text": "The strike violates international law and reflects aggressive foreign policy."
+      "text": "Trump supporters claim the moves undermine the President’s ability to act swiftly in national security emergencies."
      }
     ],
     "key_term": {
-     "term": "War Powers",
-     "definition": "Congressional authority to declare war and limit the President’s use of military force."
+     "term": "Congressional oversight",
+     "definition": "Parliamentary review of executive actions, especially in foreign policy."
     },
-    "exam_use": "Use as evidence in an essay on checks and balances in the US system.",
+    "exam_use": "Use as evidence in an essay on the separation of powers and how parties influence constitutional checks.",
     "sources": [
      "e660bb68d797"
     ]
    },
    {
-    "title": "Democrats eye sweeping health reforms in 2027",
-    "section": "us",
-    "topic": "us-elections",
-    "what_happened": "With control of Congress expected in 2027, Democrats are outlining plans for universal coverage and drug‑price controls. Legislative success will depend on Senate composition.",
-    "why_it_matters": "Connects electoral outcomes to policy change, illustrating the AQA focus on how elections shape the US executive and legislative agenda.",
+    "title": "Special‑needs education reform criticised as postcode lottery",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "Education Minister Georgia Gould acknowledged uneven implementation of the new special‑needs overhaul, with councils reporting shortages of specialist staff. She said more work is needed to ensure consistent provision across England.",
+    "why_it_matters": "The issue highlights the Cabinet’s responsibility for policy delivery and the political pressure on ministers to manage public services, linking to the AQA topic of the Prime Minister and Cabinet’s role in government.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Universal coverage will reduce inequality and improve public health."
+      "label": "Government view",
+      "text": "The minister stresses commitment to improving outcomes for children with special needs."
      },
      {
-      "label": "Critics argue",
-      "text": "Costs could burden taxpayers and stifle innovation."
+      "label": "Opposition view",
+      "text": "Critics argue the rollout shows a lack of central coordination and risks widening inequality."
      },
      {
       "label": "From the right",
-      "text": "Government‑run health systems threaten free‑market principles."
+      "text": "Some conservatives suggest devolving more responsibility to local authorities would improve efficiency."
      }
     ],
     "key_term": {
-     "term": "universal coverage",
-     "definition": "A system where all citizens have access to health services."
+     "term": "Devolved implementation",
+     "definition": "When central policy is carried out by local or regional bodies, leading to variation."
     },
-    "exam_use": "Reference when discussing the impact of party control on policy making.",
+    "exam_use": "Cite as a case study of Cabinet accountability and the challenges of nationwide policy rollout.",
     "sources": [
-     "51d87814c765"
+     "01c45201494b"
     ]
    },
    {
-    "title": "Eight key elections ahead of 2028 US vote",
-    "section": "us",
-    "topic": "us-elections",
-    "what_happened": "The Hill listed pivotal state elections that will serve as bellwethers for the 2028 presidential race. Issues include education, climate and immigration.",
-    "why_it_matters": "Demonstrates the role of direct democracy and electoral cycles in shaping national politics, relevant to AQA’s elections and direct democracy unit.",
+    "title": "Charges dropped against Skyline campaigners",
+    "section": "ukpol",
+    "topic": "pressure",
+    "what_happened": "The Crown Prosecution Service dismissed all criminal charges against three elderly activists who had protested the Skyline development in Wales. The case had attracted national attention from environmental groups.",
+    "why_it_matters": "The outcome demonstrates how pressure groups can use legal challenges to influence public policy, a core concept in the AQA study of pressure groups and their tactics.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "State elections provide early signals of voter sentiment."
+      "text": "Campaigners see the dismissal as a victory for democratic protest and environmental advocacy."
      },
      {
       "label": "Critics argue",
-      "text": "Focus on swing states marginalises broader national concerns."
+      "text": "Some officials claim the protests disrupted lawful development and risked public order."
      },
      {
       "label": "From the left",
-      "text": "Local races can advance progressive policies ahead of federal change."
+      "text": "Left‑leaning groups view the case as evidence of state over‑reach against grassroots activism."
      }
     ],
     "key_term": {
-     "term": "bellwether",
-     "definition": "An indicator that predicts future political trends."
+     "term": "Legal mobilisation",
+     "definition": "Using the courts to advance a group's political aims."
     },
-    "exam_use": "Use to illustrate how sub‑national elections influence national outcomes.",
+    "exam_use": "Reference when discussing the effectiveness of pressure‑group strategies in influencing policy.",
     "sources": [
-     "13dd4084144b"
+     "924f31201d6b"
+    ]
+   },
+   {
+    "title": "Potential disenfranchisement of Welsh voters in May council elections",
+    "section": "ukpol",
+    "topic": "elections",
+    "what_happened": "Analysts warn that over 100,000 Welsh voters may be unable to vote in the upcoming May council elections because of unfilled seats and procedural issues. The problem stems from a shortage of candidates and administrative delays.",
+    "why_it_matters": "The situation raises questions about democratic participation and the functioning of local electoral systems, linking to the AQA focus on elections and voter engagement.",
+    "perspectives": [
+     {
+      "label": "From the left",
+      "text": "Labour groups argue the issue reflects systemic neglect of working‑class communities."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservative commentators suggest the problem shows the need for electoral reform to simplify candidacy."
+     },
+     {
+      "label": "Neutral view",
+      "text": "Election officials stress the logistical challenges of maintaining voter rolls."
+     }
+    ],
+    "key_term": {
+     "term": "Voter disenfranchisement",
+     "definition": "When eligible voters are prevented from casting a ballot."
+    },
+    "exam_use": "Use as evidence when evaluating the strengths and weaknesses of the UK’s local electoral system.",
+    "sources": [
+     "b2f12a0fa38d"
+    ]
+   },
+   {
+    "title": "Adam Schiff joins Senate Intelligence Committee",
+    "section": "us",
+    "topic": "congress",
+    "what_happened": "Senator Adam Schiff (D‑CA) was appointed to the Senate Intelligence Committee after eight years leading the House Intelligence panel. His move follows a recent Republican‑led reshuffle of committee memberships.",
+    "why_it_matters": "Committee assignments shape legislative oversight of intelligence agencies, illustrating how party control influences congressional functions—a key AQA theme on the US Congress.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Democrats view Schiff’s experience as strengthening bipartisan oversight of intelligence matters."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Republicans warn that his partisan reputation could politicise intelligence investigations."
+     }
+    ],
+    "key_term": {
+     "term": "Committee chairmanship",
+     "definition": "Leadership of a legislative committee, affecting agenda‑setting and oversight."
+    },
+    "exam_use": "Cite when discussing the role of committees in the US legislative process and party influence.",
+    "sources": [
+     "b0ebfd2c8fac"
     ]
    }
   ],
   "compare": {
    "theme": "executives",
-   "uk": "The UK Prime Minister relies on collective Cabinet responsibility and parliamentary confidence to direct policy, as seen in the special‑needs education overhaul.",
-   "us": "The US President can act unilaterally in foreign strikes, but Congress can check this power through war‑powers oversight, highlighted by Democrats’ response to the Cuba attack.",
-   "insight": "The contrast shows the UK’s executive is more dependent on legislative support, whereas the US separates war‑making authority, creating different accountability dynamics.",
+   "uk": "The UK Prime Minister’s authority to direct policy, such as the special‑needs reform, rests on parliamentary confidence and Cabinet collective responsibility.",
+   "us": "In the US, the President’s use of military force, as seen in the Cuba strikes, is checked by congressional oversight and judicial review.",
+   "insight": "The contrast shows the UK’s executive is more directly accountable to Parliament, whereas the US system splits power between a separately elected President and Congress, creating distinct checks.",
    "sources": [
     "01c45201494b",
     "e660bb68d797"
@@ -163,37 +155,19 @@
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "Liberal thinkers argue for individual rights and limited government; the US Democrats’ push for health reform and congressional oversight of military action reflects liberal goals of protecting personal welfare and curbing executive overreach.",
+   "text": "Liberalism’s emphasis on individual rights and limited government is reflected in US Democrats’ push for congressional checks on executive war powers, and in UK pressure‑group successes that protect protest freedoms.",
    "sources": [
-    "51d87814c765",
-    "e660bb68d797"
+    "e660bb68d797",
+    "924f31201d6b"
    ]
   },
   "exam_question": {
-   "question": "Assess the effectiveness of parliamentary and congressional oversight in limiting executive action, using examples from the UK and US in December 2026.",
-   "section": "ukgov | us",
-   "tip": "Compare the UK Cabinet’s policy implementation with US congressional checks on the President’s military decisions."
+   "question": "Assess the extent to which institutional checks on executive power differ between the United Kingdom and the United States, using recent examples.",
+   "section": "ideas",
+   "tip": "Compare the UK Cabinet’s collective responsibility with US congressional oversight of military action, linking each to liberal democratic principles."
   }
  },
  "refs": {
-  "01c45201494b": {
-   "id": "01c45201494b",
-   "title": "Special educational needs overhaul in England is postcode lottery, minister says",
-   "link": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-12-29T09:57:43Z"
-  },
-  "c426b3d3d1b8": {
-   "id": "c426b3d3d1b8",
-   "title": "Parliament’s rules on lobbying and second jobs still fail ‘sniff test’, says top Labour MP",
-   "link": "https://www.theguardian.com/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-12-28T13:00:20Z"
-  },
   "e660bb68d797": {
    "id": "e660bb68d797",
    "title": "Democrats prepare to flex new congressional muscle over Trump's Cuba strikes",
@@ -203,23 +177,41 @@
    "lean": "centre",
    "date": "2026-12-29T11:00:00Z"
   },
-  "51d87814c765": {
-   "id": "51d87814c765",
-   "title": "Democrats have big plans for healthcare. Here's what could stand in their way",
-   "link": "https://thehill.com/policy/healthcare/6301736-democrats-healthcare-reform-challenges/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-29T11:00:00Z"
+  "01c45201494b": {
+   "id": "01c45201494b",
+   "title": "Special educational needs overhaul in England is postcode lottery, minister says",
+   "link": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "lean": "centre-left",
+   "date": "2026-12-29T09:57:43Z"
   },
-  "13dd4084144b": {
-   "id": "13dd4084144b",
-   "title": "8 key elections to watch ahead of 2028",
-   "link": "https://thehill.com/homenews/campaign/6304682-eight-races-watch-2027/",
+  "924f31201d6b": {
+   "id": "924f31201d6b",
+   "title": "Charges dropped against Skyline campaigners",
+   "link": "https://nation.cymru/news/charges-dropped-against-skyline-campaigners",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-29T20:40:10Z"
+  },
+  "b2f12a0fa38d": {
+   "id": "b2f12a0fa38d",
+   "title": "More than 100,000 Welsh voters could be denied a say in May's council elections",
+   "link": "https://nation.cymru/news/more-than-100000-welsh-voters-could-be-denied-a-say-in-mays-council-elections",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-29T08:00:05Z"
+  },
+  "b0ebfd2c8fac": {
+   "id": "b0ebfd2c8fac",
+   "title": "Adam Schiff to join Senate Intelligence panel",
+   "link": "https://thehill.com/homenews/senate/6306498-schiff-joins-senate-intel-committee/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-29T11:00:00Z"
+   "date": "2026-12-29T20:00:56Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
