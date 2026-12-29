@@ -1,167 +1,157 @@
 {
- "generated_at": "2026-12-28T14:16:45Z",
+ "generated_at": "2026-12-29T00:11:25Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "US AI export bill, UK lobbying rules, and Labour employment push dominate headlines",
-  "overview": "Today's news covers a US congressional dispute over AI chip export limits, criticism of UK parliamentary lobbying standards, and a Labour MP's call for rapid disability employment schemes. The stories illustrate tensions between executive power, legislative oversight, and policy implementation.",
+  "headline": "US AI export bill sparks debate; UK faces pressure over Cuba strike",
+  "overview": "President Trump refuses to sign a bill tightening AI chip exports to China, while UK Labour MPs call for a condemnation of the US strike on Cuba. Parallel concerns about lobbying rules and devolution‑related welfare appear in Westminster.",
   "stories": [
    {
-    "title": "US Congress faces AI chip export bill stalemate",
+    "title": "Trump declines to sign AI chip export limits",
     "section": "us",
-    "topic": "congress",
-    "what_happened": "Former President Donald Trump said he will not sign a bill that imposes tight limits on AI chip exports to China, claiming it would harm bilateral relations, but he will allow the legislation to proceed without his signature.",
-    "why_it_matters": "The episode highlights the US system of checks and balances, where Congress can pass legislation even if the President refuses to sign it, illustrating the role of the executive versus the legislature.",
+    "topic": "us-constitution",
+    "what_happened": "Donald Trump said he will not sign a bill that restricts AI chip exports to China, arguing it would harm bilateral relations but allowing the bill to become law without his signature.",
+    "why_it_matters": "The episode illustrates executive discretion in the US constitutional system and raises questions about the balance of power between the President and Congress.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents say the bill is necessary for national security and to prevent AI technology from enhancing rival militaries."
+      "text": "Proponents say the bill is essential for national security and to prevent China gaining a technological edge."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents contend the limits could damage US tech firms and strain diplomatic ties with China."
+      "text": "Opponents claim the move could damage trade ties and that the President should not undermine congressional intent."
      }
     ],
     "key_term": {
-     "term": "Veto",
-     "definition": "The constitutional power of the President to refuse to sign a bill into law."
+     "term": "Veto power",
+     "definition": "The President's constitutional right to refuse to sign a bill into law."
     },
-    "exam_use": "Use as evidence in an essay on the separation of powers and the limits of presidential authority in the US Constitution.",
+    "exam_use": "Use as evidence in a essay on the separation of powers in the US Constitution.",
     "sources": [
      "5fb0a309ed8f"
     ]
    },
    {
-    "title": "Parliament's lobbying and second‑job rules under fire",
-    "section": "ukgov",
-    "topic": "parliament",
-    "what_happened": "A senior Labour MP and the chair of an all‑party anti‑corruption group said current parliamentary codes on paid second jobs and lobbying still fail the ‘sniff test’ and called for faster action on manifesto commitments.",
-    "why_it_matters": "The criticism touches on parliamentary accountability and the integrity of the legislative process, key concepts in the AQA Constitution and Parliament topics.",
+    "title": "Labour urges UK condemnation of US Cuba strike",
+    "section": "ukpol",
+    "topic": "pressure",
+    "what_happened": "Senior Labour MP Andy Burnham called for the UK government to condemn the US strike on Cuba, describing it as illegal under international law.",
+    "why_it_matters": "The call shows how pressure groups and opposition parties attempt to shape foreign policy, a key aspect of UK democratic participation.",
     "perspectives": [
      {
       "label": "From the left",
-      "text": "Labour MPs argue stricter rules are needed to restore public trust in Parliament."
+      "text": "Labour and the Liberal Democrats argue the UK must uphold international law and human rights."
      },
      {
       "label": "From the right",
-      "text": "Conservative voices warn that overly tight restrictions could deter expertise from entering politics."
-     },
-     {
-      "label": "Independent view",
-      "text": "Cross‑party watchdogs suggest clearer guidance rather than blanket bans."
+      "text": "Conservative officials caution against damaging the UK‑US strategic partnership."
      }
     ],
     "key_term": {
-     "term": "Code of Conduct",
-     "definition": "A set of rules governing the behaviour of MPs, including limits on outside earnings and lobbying."
+     "term": "Pressure group",
+     "definition": "An organised group that seeks to influence public policy without seeking election."
     },
-    "exam_use": "Cite when discussing parliamentary reforms and the balance between transparency and expertise in an essay on the UK Constitution.",
+    "exam_use": "Cite in a discussion of how pressure groups affect foreign policy decisions.",
+    "sources": [
+     "ee9c032b8247"
+    ]
+   },
+   {
+    "title": "Parliament's lobbying rules fail 'sniff test'",
+    "section": "ukgov",
+    "topic": "parliament",
+    "what_happened": "Labour MP Phil Brickell criticised the current codes of conduct on paid second jobs and lobbying, saying they do not meet public expectations.",
+    "why_it_matters": "The issue highlights parliamentary accountability and the mechanisms for regulating members' conduct, central to the UK constitution.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Reform advocates say stricter rules are needed to restore public trust."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Some argue existing rules are sufficient and further regulation could deter qualified individuals from public service."
+     }
+    ],
+    "key_term": {
+     "term": "Code of conduct",
+     "definition": "A set of rules governing the behaviour of MPs, especially regarding conflicts of interest."
+    },
+    "exam_use": "Use as evidence when evaluating the effectiveness of parliamentary oversight mechanisms.",
     "sources": [
      "c426b3d3d1b8"
     ]
    },
    {
-    "title": "Labour MP pushes for swift disability employment schemes",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "Labour MP Marie Tidball urged the government to quickly roll out tailored employment support for young disabled people following a report recommending such schemes.",
-    "why_it_matters": "The call illustrates how political parties translate policy proposals into action, linking to the AQA topics of parties, elections and government responsiveness.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Disability advocates say rapid implementation will reduce inequality and improve social mobility."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Fiscal conservatives caution that the schemes could strain the public purse without clear funding."
-     },
-     {
-      "label": "From the centre",
-      "text": "Policy analysts stress the need for evidence‑based design to ensure effectiveness."
-     }
-    ],
-    "key_term": {
-     "term": "Welfare-to-work",
-     "definition": "Government programmes that help unemployed people, especially vulnerable groups, find and keep jobs."
-    },
-    "exam_use": "Use as a case study when evaluating party policy commitments versus implementation in a UK politics essay.",
-    "sources": [
-     "06483445d13c"
-    ]
-   },
-   {
-    "title": "Democrats debate Supreme Court reform",
-    "section": "us",
-    "topic": "us-courts",
-    "what_happened": "Top Democratic figures discussed proposals to reform the US Supreme Court, while noting how former President Trump reshaped the judiciary during his term.",
-    "why_it_matters": "The debate reflects ongoing tensions between the legislative and judicial branches and the political impact of court composition, relevant to the AQA US Courts topic.",
+    "title": "Welsh charity warns of winter loneliness",
+    "section": "ukgov",
+    "topic": "devolution",
+    "what_happened": "A mental‑health charity in Wales urged people struggling with loneliness during the festive season to seek support, highlighting regional welfare gaps.",
+    "why_it_matters": "The story illustrates how devolved administrations address social policy, a key feature of the UK’s constitutional arrangement.",
     "perspectives": [
      {
       "label": "From the left",
-      "text": "Democrats argue reforms are needed to restore public confidence and counter perceived partisan appointments."
+      "text": "Welsh Labour stresses the need for increased funding for mental‑health services."
      },
      {
       "label": "From the right",
-      "text": "Conservatives warn that changes could undermine judicial independence and the Constitution's separation of powers."
+      "text": "Welsh Conservatives argue existing services are adequate and warn against over‑spending."
      }
     ],
     "key_term": {
-     "term": "Judicial activism",
-     "definition": "When judges are perceived to create new policy through their rulings rather than merely interpret law."
+     "term": "Devolution",
+     "definition": "The statutory transfer of powers from the central UK government to regional bodies."
     },
-    "exam_use": "Reference in an essay on the role of the US courts and the balance of power between branches.",
+    "exam_use": "Reference in an essay on the impact of devolution on public‑health policy.",
     "sources": [
-     "fda31e75b5a0"
+     "f1081407835e"
     ]
    },
    {
-    "title": "UK expresses concern over US strike on Cuba",
-    "section": "ukpol",
-    "topic": "pressure",
-    "what_happened": "Labour MPs and Liberal Democrat leader Ed Davey called on the Prime Minister to condemn a US military strike on Cuba, describing it as a breach of international law.",
-    "why_it_matters": "The reaction shows how UK pressure groups and opposition parties influence foreign policy debates, linking to the AQA pressure groups and foreign policy sections.",
+    "title": "Supreme Court to hear major immigration case",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "The US Supreme Court scheduled arguments on a dispute over the Trump administration’s policy of detaining non‑citizens apprehended within the United States.",
+    "why_it_matters": "The case will test the judiciary’s role in checking executive immigration powers, a core element of US constitutional law.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Opposition parties claim the UK must uphold international law and human rights."
+      "label": "From the liberal side",
+      "text": "Civil‑rights groups argue the policy violates constitutional protections."
      },
      {
-      "label": "Critics argue",
-      "text": "Government supporters say diplomatic caution is preferable to direct condemnation."
+      "label": "From the conservative side",
+      "text": "Supporters claim the policy is necessary for national security and within presidential authority."
      }
     ],
     "key_term": {
-     "term": "Pressure group",
-     "definition": "An organised group that seeks to influence public policy without seeking electoral office."
+     "term": "Judicial review",
+     "definition": "The power of courts to assess the legality of actions by the executive or legislature."
     },
-    "exam_use": "Use as evidence of how pressure groups and opposition parties shape foreign policy decisions in a UK politics essay.",
+    "exam_use": "Employ as a contemporary example of judicial review in a US Constitution essay.",
     "sources": [
-     "ee9c032b8247",
-     "c283edf02a1d"
+     "82a1184ee2da"
     ]
    }
   ],
   "compare": {
-   "theme": "executives",
-   "uk": "In the UK, the Prime Minister can allow legislation to proceed without signing, but cannot veto Parliament; executive power is limited by parliamentary sovereignty.",
-   "us": "In the US, the President can veto bills, but Congress can override a veto with a two‑thirds majority, showing a stronger formal check on the executive.",
-   "insight": "The contrast demonstrates differing balances of power: the UK relies on parliamentary supremacy, while the US embeds a constitutional veto‑override mechanism.",
+   "theme": "elections",
+   "uk": "Welsh Labour council leader Lewis Smith warns of a tough 2027 local election, stressing the importance of grassroots campaigning.",
+   "us": "Veterans entering Congress for the first time in 65 years did so without passing the defence authorisation bill, highlighting the impact of election outcomes on policy agendas.",
+   "insight": "The contrast shows how electoral cycles can reshape policy priorities in both systems, but the UK’s devolved elections focus on local issues while US congressional turnover can affect national legislation.",
    "sources": [
-    "5fb0a309ed8f",
-    "c426b3d3d1b8"
+    "3065bb693b9f",
+    "0015808c0e52"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The US AI export debate reflects liberal concerns about individual freedoms versus collective security, echoing John Locke's emphasis on protecting property (technology) while ensuring the common good. Similarly, calls for stricter lobbying rules in the UK invoke liberal ideas of transparency and accountability in governance.",
+   "text": "The US AI export bill debate reflects liberalism’s emphasis on individual liberty versus collective security, echoing John Stuart Mill’s argument for limited state interference in innovation.",
    "sources": [
-    "5fb0a309ed8f",
-    "c426b3d3d1b8"
+    "5fb0a309ed8f"
    ]
   },
   "exam_question": {
-   "question": "Evaluate the effectiveness of checks and balances on executive power in the United States and the United Kingdom, using recent examples.",
-   "section": "us | ukgov",
-   "tip": "Structure your answer by comparing the US veto‑override process with the UK Parliament’s ability to pass legislation without a presidential signature, and assess real‑world outcomes."
+   "question": "Evaluate the extent to which pressure groups and parliamentary oversight influence foreign policy decisions in the UK and the US.",
+   "section": "ukpol | us",
+   "tip": "Structure your answer by comparing the UK Labour MPs’ call for condemnation of the Cuba strike with US congressional scrutiny of the AI export bill, using specific examples."
   }
  },
  "refs": {
@@ -174,33 +164,6 @@
    "lean": "centre",
    "date": "2026-12-28T08:29:23Z"
   },
-  "c426b3d3d1b8": {
-   "id": "c426b3d3d1b8",
-   "title": "Parliament’s rules on lobbying and second jobs still fail ‘sniff test’, says top Labour MP",
-   "link": "https://www.theguardian.com/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-12-28T13:00:20Z"
-  },
-  "06483445d13c": {
-   "id": "06483445d13c",
-   "title": "Labour MP urges quick rollout of employment schemes for young disabled people",
-   "link": "https://www.theguardian.com/society/2026/dec/28/labour-mp-marie-tidball-employment-young-disabled-people-milburn-report",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-12-28T10:00:17Z"
-  },
-  "fda31e75b5a0": {
-   "id": "fda31e75b5a0",
-   "title": "Top Democrats talk Supreme Court reform",
-   "link": "https://www.scotusblog.com/2026/12/top-democrats-talk-supreme-court-reform/",
-   "source": "scotusblog",
-   "sourceName": "SCOTUSblog",
-   "lean": "non-partisan",
-   "date": "2026-12-28T14:00:00Z"
-  },
   "ee9c032b8247": {
    "id": "ee9c032b8247",
    "title": "UK should condemn ‘not legal’ US strike on Cuba, senior Labour MP says",
@@ -210,14 +173,50 @@
    "lean": "centre-left",
    "date": "2026-12-28T10:30:05Z"
   },
-  "c283edf02a1d": {
-   "id": "c283edf02a1d",
-   "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-   "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+  "c426b3d3d1b8": {
+   "id": "c426b3d3d1b8",
+   "title": "Parliament’s rules on lobbying and second jobs still fail ‘sniff test’, says top Labour MP",
+   "link": "https://www.theguardian.com/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp",
    "source": "guardian",
    "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-12-28T13:32:24Z"
+   "date": "2026-12-28T13:00:20Z"
+  },
+  "f1081407835e": {
+   "id": "f1081407835e",
+   "title": "Mental health charity urges people in Wales not to struggle alone this winter",
+   "link": "https://nation.cymru/news/mental-health-charity-urges-people-in-wales-not-to-struggle-alone-this-winter",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-28T18:05:58Z"
+  },
+  "82a1184ee2da": {
+   "id": "82a1184ee2da",
+   "title": "February argument session will include major immigration dispute, case on race and school admissions",
+   "link": "https://www.scotusblog.com/2026/12/february-argument-session-will-include-major-immigration-dispute-case-on-race-and-school-admissi/",
+   "source": "scotusblog",
+   "sourceName": "SCOTUSblog",
+   "lean": "non-partisan",
+   "date": "2026-12-28T19:14:02Z"
+  },
+  "3065bb693b9f": {
+   "id": "3065bb693b9f",
+   "title": "‘It’s the hardest job I’ve ever done in my life’: Welsh Labour council leader looks ahead to 2027 elections",
+   "link": "https://nation.cymru/feature/its-the-hardest-job-ive-ever-done-in-my-life-welsh-labour-council-leader-looks-ahead-to-2027-elections",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-27T19:20:15Z"
+  },
+  "0015808c0e52": {
+   "id": "0015808c0e52",
+   "title": "Meet the new class of military veterans bringing their experience to Congress",
+   "link": "https://www.pbs.org/newshour/show/meet-the-new-class-of-military-veterans-bringing-their-experience-to-congress",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-28T23:35:40Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
