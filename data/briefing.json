@@ -1,182 +1,181 @@
 {
- "generated_at": "2026-12-29T21:49:42Z",
+ "generated_at": "2026-12-30T03:31:00Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Democrats push US Cuba strike, UK education overhaul, Welsh devolution tensions",
-  "overview": "Today the US Democrats prepare to challenge President Trump’s Cuba strikes while the UK government faces criticism over a patchy special‑needs education reform. In Wales, devolution‑related disputes surface around pressure‑group campaigns and council elections.",
+  "headline": "Parliamentary overhaul, devolution disputes and US executive clashes dominate",
+  "overview": "Today's briefing covers a UK minister's special‑needs education reform, Welsh devolution pressure‑group actions, Plaid Cymru's electoral deadline, and two US stories on congressional opposition to Trump’s Cuba strikes and a court ruling on his Truth Social posts.",
   "stories": [
-   {
-    "title": "Democrats ready to curb Trump’s Cuba strikes",
-    "section": "us",
-    "topic": "us-constitution",
-    "what_happened": "Democrats in Congress are organising efforts to limit President Trump’s recent military strikes on Cuba and to increase oversight of the executive’s use of force. They are also seeking to publicise what they describe as insufficient justification for the operation.",
-    "why_it_matters": "The story illustrates the constitutional balance between the executive’s power to conduct foreign policy and Parliament’s (Congress’s) role in checking that power, a key theme in A‑level US Politics. It also shows how party politics can shape constitutional practice.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Democrats say tighter congressional scrutiny protects democratic accountability and prevents unilateral military action."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Trump supporters claim the moves undermine the President’s ability to act swiftly in national security emergencies."
-     }
-    ],
-    "key_term": {
-     "term": "Congressional oversight",
-     "definition": "Parliamentary review of executive actions, especially in foreign policy."
-    },
-    "exam_use": "Use as evidence in an essay on the separation of powers and how parties influence constitutional checks.",
-    "sources": [
-     "e660bb68d797"
-    ]
-   },
    {
     "title": "Special‑needs education reform criticised as postcode lottery",
     "section": "ukgov",
     "topic": "pm-cabinet",
-    "what_happened": "Education Minister Georgia Gould acknowledged uneven implementation of the new special‑needs overhaul, with councils reporting shortages of specialist staff. She said more work is needed to ensure consistent provision across England.",
-    "why_it_matters": "The issue highlights the Cabinet’s responsibility for policy delivery and the political pressure on ministers to manage public services, linking to the AQA topic of the Prime Minister and Cabinet’s role in government.",
+    "what_happened": "Education Minister Georgia Gould said the overhaul of special‑needs provision in England is uneven, with councils reporting shortages of key professionals. She acknowledged \"a lot of work to do\" as the rollout continues.",
+    "why_it_matters": "The story illustrates the role of the Cabinet and ministerial responsibility in policy design, a key point in the AQA Constitution and Government unit. It also raises questions about how central government interacts with local authorities.",
     "perspectives": [
      {
-      "label": "Government view",
-      "text": "The minister stresses commitment to improving outcomes for children with special needs."
+      "label": "Supporters argue",
+      "text": "The reform aims to give schools more flexibility to meet local needs, improving outcomes for pupils."
      },
      {
-      "label": "Opposition view",
-      "text": "Critics argue the rollout shows a lack of central coordination and risks widening inequality."
+      "label": "Critics argue",
+      "text": "Opponents warn it creates a postcode lottery, widening inequality between regions."
      },
      {
       "label": "From the right",
-      "text": "Some conservatives suggest devolving more responsibility to local authorities would improve efficiency."
+      "text": "Conservatives stress the need for tighter fiscal control and clearer national standards."
      }
     ],
     "key_term": {
-     "term": "Devolved implementation",
-     "definition": "When central policy is carried out by local or regional bodies, leading to variation."
+     "term": "Ministerial responsibility",
+     "definition": "The duty of a minister to answer for the actions of their department."
     },
-    "exam_use": "Cite as a case study of Cabinet accountability and the challenges of nationwide policy rollout.",
+    "exam_use": "Use as evidence in an essay on the limits of executive power and central‑local relations.",
     "sources": [
      "01c45201494b"
     ]
    },
    {
-    "title": "Charges dropped against Skyline campaigners",
+    "title": "Charges dropped against Skyline protest campaigners",
     "section": "ukpol",
     "topic": "pressure",
-    "what_happened": "The Crown Prosecution Service dismissed all criminal charges against three elderly activists who had protested the Skyline development in Wales. The case had attracted national attention from environmental groups.",
-    "why_it_matters": "The outcome demonstrates how pressure groups can use legal challenges to influence public policy, a core concept in the AQA study of pressure groups and their tactics.",
+    "what_happened": "The Crown Prosecution Service withdrew all criminal charges against three elderly activists involved in protests against the Skyline development in Wales. The decision followed legal challenges by campaigners.",
+    "why_it_matters": "The case shows how pressure groups can use legal avenues to challenge development projects, linking to the AQA topic of pressure‑group influence on policy.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Campaigners see the dismissal as a victory for democratic protest and environmental advocacy."
+      "text": "The drop confirms the right to peaceful protest and holds authorities accountable."
      },
      {
       "label": "Critics argue",
-      "text": "Some officials claim the protests disrupted lawful development and risked public order."
+      "text": "Some claim the protests disrupted legitimate economic activity and should be penalised."
      },
      {
       "label": "From the left",
-      "text": "Left‑leaning groups view the case as evidence of state over‑reach against grassroots activism."
+      "text": "Activists view the outcome as a victory for community‑led environmentalism."
      }
     ],
     "key_term": {
-     "term": "Legal mobilisation",
-     "definition": "Using the courts to advance a group's political aims."
+     "term": "Pressure group",
+     "definition": "An organised group that seeks to influence public policy without seeking office."
     },
-    "exam_use": "Reference when discussing the effectiveness of pressure‑group strategies in influencing policy.",
+    "exam_use": "Cite as an example of successful legal challenge by a pressure group in a policy‑impact essay.",
     "sources": [
      "924f31201d6b"
     ]
    },
    {
-    "title": "Potential disenfranchisement of Welsh voters in May council elections",
+    "title": "Plaid Cymru urged to deliver promised change",
     "section": "ukpol",
-    "topic": "elections",
-    "what_happened": "Analysts warn that over 100,000 Welsh voters may be unable to vote in the upcoming May council elections because of unfilled seats and procedural issues. The problem stems from a shortage of candidates and administrative delays.",
-    "why_it_matters": "The situation raises questions about democratic participation and the functioning of local electoral systems, linking to the AQA focus on elections and voter engagement.",
-    "perspectives": [
-     {
-      "label": "From the left",
-      "text": "Labour groups argue the issue reflects systemic neglect of working‑class communities."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservative commentators suggest the problem shows the need for electoral reform to simplify candidacy."
-     },
-     {
-      "label": "Neutral view",
-      "text": "Election officials stress the logistical challenges of maintaining voter rolls."
-     }
-    ],
-    "key_term": {
-     "term": "Voter disenfranchisement",
-     "definition": "When eligible voters are prevented from casting a ballot."
-    },
-    "exam_use": "Use as evidence when evaluating the strengths and weaknesses of the UK’s local electoral system.",
-    "sources": [
-     "b2f12a0fa38d"
-    ]
-   },
-   {
-    "title": "Adam Schiff joins Senate Intelligence Committee",
-    "section": "us",
-    "topic": "congress",
-    "what_happened": "Senator Adam Schiff (D‑CA) was appointed to the Senate Intelligence Committee after eight years leading the House Intelligence panel. His move follows a recent Republican‑led reshuffle of committee memberships.",
-    "why_it_matters": "Committee assignments shape legislative oversight of intelligence agencies, illustrating how party control influences congressional functions—a key AQA theme on the US Congress.",
+    "topic": "parties",
+    "what_happened": "Analysts note that Plaid Cymru faces increasing pressure to fulfil the policy reforms it campaigned for in the May Senedd election. The party’s leadership has set a short timetable for delivering key promises.",
+    "why_it_matters": "The story highlights party accountability and the expectations of voters, core to the AQA study of political parties and democratic participation.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Democrats view Schiff’s experience as strengthening bipartisan oversight of intelligence matters."
+      "text": "Plaid’s agenda reflects genuine Welsh aspirations for greater autonomy."
      },
      {
       "label": "Critics argue",
-      "text": "Republicans warn that his partisan reputation could politicise intelligence investigations."
+      "text": "Skeptics doubt the party’s capacity to implement its programme within the current budget."
+     },
+     {
+      "label": "From the right",
+      "text": "Unionists warn that rapid change could destabilise the UK’s constitutional balance."
      }
     ],
     "key_term": {
-     "term": "Committee chairmanship",
-     "definition": "Leadership of a legislative committee, affecting agenda‑setting and oversight."
+     "term": "Party manifesto",
+     "definition": "A published statement of a party’s policies and aims before an election."
     },
-    "exam_use": "Cite when discussing the role of committees in the US legislative process and party influence.",
+    "exam_use": "Reference when discussing how parties translate electoral promises into policy action.",
     "sources": [
-     "b0ebfd2c8fac"
+     "8f8ffc2c77ca"
+    ]
+   },
+   {
+    "title": "Judge says Trump’s paid Truth Social posts may breach First Amendment",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "A federal judge ruled that President Trump’s service offering early, paid access to market‑moving posts on Truth Social likely violates the First Amendment. The decision is pending appeal.",
+    "why_it_matters": "The case tests the balance between free speech rights and government regulation of financial markets, a key issue in the US Constitution and courts unit.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "The ruling protects investors from undue influence by a sitting president."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Trump’s team says the decision infringes on his right to communicate with supporters."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressives view the case as a check on executive overreach."
+     }
+    ],
+    "key_term": {
+     "term": "First Amendment",
+     "definition": "The US constitutional provision guaranteeing freedom of speech, press, religion, assembly and petition."
+    },
+    "exam_use": "Use as evidence in an essay on judicial review of executive actions.",
+    "sources": [
+     "ef15f1a5d57f"
+    ]
+   },
+   {
+    "title": "Democrats prepare to challenge Trump over Cuba strikes",
+    "section": "us",
+    "topic": "congress",
+    "what_happened": "Democratic lawmakers announced plans to scrutinise the Trump administration’s military strikes on a Cuban facility, seeking congressional oversight and possible legislation to limit future actions.",
+    "why_it_matters": "The story illustrates the legislative branch’s role in checking executive military power, a central theme in the US Government and Congress unit.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Congressional oversight is essential to prevent unilateral war powers."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Republicans claim the moves undermine the president’s ability to act swiftly in defence."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservatives stress the need for strong national security responses."
+     }
+    ],
+    "key_term": {
+     "term": "Congressional oversight",
+     "definition": "The power of Congress to monitor, supervise, and review actions of the executive branch."
+    },
+    "exam_use": "Cite when discussing checks and balances between US branches of government.",
+    "sources": [
+     "e660bb68d797"
     ]
    }
   ],
   "compare": {
    "theme": "executives",
-   "uk": "The UK Prime Minister’s authority to direct policy, such as the special‑needs reform, rests on parliamentary confidence and Cabinet collective responsibility.",
-   "us": "In the US, the President’s use of military force, as seen in the Cuba strikes, is checked by congressional oversight and judicial review.",
-   "insight": "The contrast shows the UK’s executive is more directly accountable to Parliament, whereas the US system splits power between a separately elected President and Congress, creating distinct checks.",
+   "uk": "The special‑needs reform shows the Prime Minister’s cabinet directing national policy, with ministers accountable to Parliament and the public.",
+   "us": "The Trump Cuba‑strike response and Truth Social case highlight the President’s unilateral military and communication powers, subject to congressional and judicial checks.",
+   "insight": "The contrast demonstrates that the UK executive relies heavily on collective cabinet responsibility, whereas the US executive can act more independently but faces stronger institutional checks.",
    "sources": [
     "01c45201494b",
-    "e660bb68d797"
+    "e660bb68d797",
+    "ef15f1a5d57f"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "Liberalism’s emphasis on individual rights and limited government is reflected in US Democrats’ push for congressional checks on executive war powers, and in UK pressure‑group successes that protect protest freedoms.",
+   "text": "The special‑needs education overhaul reflects liberalism’s emphasis on individual rights and equality of opportunity, echoing John Stuart Mill’s argument for state intervention to remove social barriers.",
    "sources": [
-    "e660bb68d797",
-    "924f31201d6b"
+    "01c45201494b"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which institutional checks on executive power differ between the United Kingdom and the United States, using recent examples.",
-   "section": "ideas",
-   "tip": "Compare the UK Cabinet’s collective responsibility with US congressional oversight of military action, linking each to liberal democratic principles."
+   "question": "Assess the effectiveness of checks and balances on executive power in the UK and US, using recent examples.",
+   "section": "ukgov | us",
+   "tip": "Structure your answer by comparing the UK cabinet’s collective responsibility with US congressional and judicial oversight, citing the special‑needs reform and the Trump Truth Social case."
   }
  },
  "refs": {
-  "e660bb68d797": {
-   "id": "e660bb68d797",
-   "title": "Democrats prepare to flex new congressional muscle over Trump's Cuba strikes",
-   "link": "https://thehill.com/homenews/6305054-democrats-limit-trump-cuba-strikes/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-29T11:00:00Z"
-  },
   "01c45201494b": {
    "id": "01c45201494b",
    "title": "Special educational needs overhaul in England is postcode lottery, minister says",
@@ -195,23 +194,32 @@
    "lean": "centre-left",
    "date": "2026-12-29T20:40:10Z"
   },
-  "b2f12a0fa38d": {
-   "id": "b2f12a0fa38d",
-   "title": "More than 100,000 Welsh voters could be denied a say in May's council elections",
-   "link": "https://nation.cymru/news/more-than-100000-welsh-voters-could-be-denied-a-say-in-mays-council-elections",
+  "8f8ffc2c77ca": {
+   "id": "8f8ffc2c77ca",
+   "title": "The clock is ticking for Plaid Cymru to deliver the change Wales voted for",
+   "link": "https://nation.cymru/opinion/the-clock-is-ticking-for-plaid-cymru-to-deliver-the-change-wales-voted-for",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-29T08:00:05Z"
+   "date": "2026-12-29T20:15:08Z"
   },
-  "b0ebfd2c8fac": {
-   "id": "b0ebfd2c8fac",
-   "title": "Adam Schiff to join Senate Intelligence panel",
-   "link": "https://thehill.com/homenews/senate/6306498-schiff-joins-senate-intel-committee/",
+  "ef15f1a5d57f": {
+   "id": "ef15f1a5d57f",
+   "title": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
+   "link": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-29T20:00:56Z"
+   "date": "2026-12-29T23:05:16Z"
+  },
+  "e660bb68d797": {
+   "id": "e660bb68d797",
+   "title": "Democrats prepare to flex new congressional muscle over Trump's Cuba strikes",
+   "link": "https://thehill.com/homenews/6305054-democrats-limit-trump-cuba-strikes/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-29T11:00:00Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
