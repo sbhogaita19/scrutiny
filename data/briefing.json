@@ -1,188 +1,196 @@
 {
- "generated_at": "2026-12-30T12:50:28Z",
+ "generated_at": "2026-12-30T20:14:28Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "US-Cuba strikes spark UK and US political reactions",
-  "overview": "The US has launched strikes on Cuba, prompting debate in Washington and criticism from Britain. Domestically, the UK faces scrutiny over education reforms and Welsh electoral reforms.",
+  "headline": "Key votes, legal fights and international tensions dominate politics",
+  "overview": "Congressional battles in the US and election‑reform debates in Wales shape the political landscape. Legal challenges in the UK judiciary and protest movements add further complexity.",
   "stories": [
    {
-    "title": "Special educational needs overhaul criticised as postcode lottery",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "Minister Georgia Gould said the government's overhaul of special educational needs in England is uneven, with councils reporting shortages of key professionals. The policy aims to replace the existing framework but implementation varies by region.",
-    "why_it_matters": "The story illustrates executive responsibility for public services and the tension between central policy and local delivery, a key A-level theme. It also raises questions about accountability of the Cabinet.",
+    "title": "Trump notifies Congress of Cuba drone strikes",
+    "section": "us",
+    "topic": "us-constitution",
+    "what_happened": "President Trump formally informed Congress of U.S. military strikes on Cuban drone facilities, saying the action was needed for American security.",
+    "why_it_matters": "The notification tests the constitutional requirement that the President seek congressional approval for military action, a core issue in A‑level study of the US Constitution.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The reforms give schools greater flexibility to meet local needs."
+      "text": "The administration says swift action was essential to protect US interests and that the President has limited authority to act without delay."
      },
      {
       "label": "Critics argue",
-      "text": "Unequal provision creates a postcode lottery, breaching the principle of equal access."
-     },
-     {
-      "label": "From the opposition",
-      "text": "Labour MPs have called for a national standards body to monitor implementation."
+      "text": "Opponents contend the strike breaches the War Powers Clause, which limits unilateral executive use of force."
      }
     ],
     "key_term": {
-     "term": "postcode lottery",
-     "definition": "Variation in public service quality depending on where one lives."
+     "term": "War Powers Clause",
+     "definition": "The constitutional provision that requires the President to obtain congressional approval for sustained military action."
     },
-    "exam_use": "Use as evidence in an essay on the limits of centralised executive power in education policy.",
+    "exam_use": "Use as evidence in an essay on the balance of power between the US President and Congress.",
     "sources": [
-     "01c45201494b"
+     "ae19d87a96ed",
+     "dca3d96f3e74"
     ]
    },
    {
-    "title": "Senedd voting reforms fail to improve proportionality",
-    "section": "ukpol",
-    "topic": "devolution",
-    "what_happened": "Research shows the recent reforms to the Welsh Senedd election system have not significantly increased proportionality. Analysts attribute this to the retained first‑past‑the‑post elements.",
-    "why_it_matters": "The case highlights how devolution can alter electoral design and the challenges of achieving fair representation, linking to the AQA focus on elections and democracy.",
+    "title": "Democrats outline congressional oversight limits",
+    "section": "us",
+    "topic": "us-elections",
+    "what_happened": "PBS NewsHour explained that the incoming Democratic majority will have new oversight powers but also faces constitutional constraints on investigations.",
+    "why_it_matters": "Understanding what Congress can and cannot do links directly to the AQA topic of US legislative powers and checks on the executive.",
     "perspectives": [
      {
-      "label": "From Plaid Cymru",
-      "text": "The party argues the reforms are a step forward but call for full proportional representation."
+      "label": "From the left",
+      "text": "Democrats view expanded oversight as a tool to hold the President accountable for alleged misconduct."
      },
      {
-      "label": "From the Welsh Conservatives",
-      "text": "They claim the changes preserve stability and voter choice."
-     },
-     {
-      "label": "Academic view",
-      "text": "Scholars suggest incremental reforms often produce limited impact without broader systemic change."
+      "label": "From the right",
+      "text": "Republicans warn that aggressive investigations could undermine executive authority and destabilise governance."
      }
     ],
     "key_term": {
-     "term": "proportionality",
-     "definition": "The degree to which election results reflect the share of votes each party receives."
+     "term": "Oversight",
+     "definition": "The power of Congress to monitor, investigate, and influence the actions of the executive branch."
     },
-    "exam_use": "Cite in a comparative essay on the effectiveness of devolved electoral reforms versus Westminster reforms.",
+    "exam_use": "Cite when discussing the limits of legislative scrutiny in a comparative essay on US checks and balances.",
+    "sources": [
+     "83307258c6d1"
+    ]
+   },
+   {
+    "title": "Welsh Senedd reforms fall short on proportionality",
+    "section": "ukgov",
+    "topic": "devolution",
+    "what_happened": "Research shows the recent Senedd voting reforms have not significantly improved the proportionality of election results.",
+    "why_it_matters": "The finding relates to the AQA focus on devolution and how electoral systems affect representation in the UK’s devolved institutions.",
+    "perspectives": [
+     {
+      "label": "Reform supporters argue",
+      "text": "They claim the changes were a step toward fairer representation despite modest gains."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opponents say the reforms were superficial and failed to address systemic biases."
+     },
+     {
+      "label": "From the left",
+      "text": "Left‑leaning analysts argue proportional representation would better reflect voter diversity."
+     }
+    ],
+    "key_term": {
+     "term": "Proportionality",
+     "definition": "A measure of how closely the number of seats a party wins matches its share of the vote."
+    },
+    "exam_use": "Use as case‑study evidence when evaluating the effectiveness of devolution reforms in an essay on UK electoral systems.",
     "sources": [
      "6bc0ba5f8dfb"
     ]
    },
    {
-    "title": "Democrats plan to curb Trump’s Cuba strikes",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "Democratic leaders in Congress are organising hearings and legislative proposals to limit the Trump administration’s military action in Cuba. They aim to increase oversight of executive war powers.",
-    "why_it_matters": "The move tests the balance between the President’s role as Commander‑in‑Chief and congressional authority to declare war, a core topic in the US Constitution unit.",
-    "perspectives": [
-     {
-      "label": "Democratic viewpoint",
-      "text": "Congress must re‑assert its war‑making powers to prevent unilateral strikes."
-     },
-     {
-      "label": "Republican viewpoint",
-      "text": "The President needs flexibility to protect national security without legislative delay."
-     },
-     {
-      "label": "Legal scholar view",
-      "text": "The constitutionality of the strikes hinges on the War Powers Resolution."
-     }
-    ],
-    "key_term": {
-     "term": "War Powers Resolution",
-     "definition": "A 1973 law that limits the President’s ability to engage armed forces without congressional approval."
-    },
-    "exam_use": "Use as evidence in an essay evaluating the effectiveness of congressional checks on executive military action.",
-    "sources": [
-     "e660bb68d797"
-    ]
-   },
-   {
-    "title": "Colorado’s lone GOP win offers campaign lessons",
-    "section": "us",
-    "topic": "us-elections",
-    "what_happened": "Republican Rep. Jeff Hurd retained his seat in Colorado, becoming the state’s only GOP member in the new Congress. Analysts say his focus on local issues helped him succeed in a blue‑leaning state.",
-    "why_it_matters": "The result illustrates how party strategy and candidate positioning affect electoral outcomes, relevant to the AQA study of US elections and party systems.",
-    "perspectives": [
-     {
-      "label": "Republican analysis",
-      "text": "Targeted messaging on local concerns can overcome national partisan trends."
-     },
-     {
-      "label": "Democratic analysis",
-      "text": "The win shows the importance of not taking any district for granted."
-     },
-     {
-      "label": "Political commentator",
-      "text": "Midterm dynamics often produce isolated victories that signal shifting voter priorities."
-     }
-    ],
-    "key_term": {
-     "term": "midterm elections",
-     "definition": "U.S. elections held halfway through a President’s four‑year term, often reshaping Congress."
-    },
-    "exam_use": "Reference in a comparative essay on how electoral systems influence party performance in the US and UK.",
-    "sources": [
-     "a22fe53527f0"
-    ]
-   },
-   {
-    "title": "Skyline campaigners have charges dropped",
+    "title": "Palestine Action ban sparks new protest groups",
     "section": "ukpol",
-    "topic": "pressure",
-    "what_happened": "The Crown Prosecution Service dropped criminal charges against three elderly activists involved in protests against the Skyline development in Wales. The decision follows public pressure and legal review.",
-    "why_it_matters": "The case demonstrates how pressure groups can influence legal outcomes and highlights the role of civil society in UK politics, a key AQA theme.",
+    "topic": "democracy",
+    "what_happened": "After a ban on Palestine Action, two new groups formed to continue direct‑action protests against an Israeli arms manufacturer in the UK.",
+    "why_it_matters": "The development illustrates how civil society responds to state restrictions, a key theme in the AQA study of democracy and participation.",
     "perspectives": [
      {
-      "label": "Activists argue",
-      "text": "The drop validates the right to peaceful protest."
+      "label": "From the right",
+      "text": "Some argue the protests threaten public order and should be tightly regulated."
      },
      {
-      "label": "Government view",
-      "text": "Authorities maintain the need to enforce planning law."
+      "label": "From the left",
+      "text": "Activists claim the bans suppress legitimate dissent and democratic expression."
      },
      {
-      "label": "Legal perspective",
-      "text": "Prosecutors cited insufficient evidence to secure a conviction."
+      "label": "Pressure‑group view",
+      "text": "Both sides see the episode as evidence of the power and limits of pressure groups in influencing policy."
      }
     ],
     "key_term": {
-     "term": "pressure group",
+     "term": "Pressure group",
      "definition": "An organised group that seeks to influence public policy without seeking electoral office."
     },
-    "exam_use": "Use as a case study when discussing the impact of pressure groups on policy and law.",
+    "exam_use": "Reference when discussing the role of pressure groups in a UK politics essay on democratic participation.",
     "sources": [
-     "924f31201d6b"
+     "47cc0d5c6ef9"
+    ]
+   },
+   {
+    "title": "Legal challenge to deportation decision",
+    "section": "ukgov",
+    "topic": "judiciary",
+    "what_happened": "Kiran Kaur, mother of a murder victim, filed a legal challenge against a judge’s ruling that blocked her appeal against a deportation order.",
+    "why_it_matters": "The case highlights the judiciary’s role in reviewing executive immigration decisions, relevant to the AQA topic on the UK judicial system.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "They contend the challenge is necessary to ensure fairness and uphold human rights."
+     },
+     {
+      "label": "Critics argue",
+      "text": "They claim the judiciary is over‑stepping by interfering with immigration enforcement."
+     }
+    ],
+    "key_term": {
+     "term": "Judicial review",
+     "definition": "A process by which courts examine the lawfulness of decisions made by public bodies."
+    },
+    "exam_use": "Employ as evidence when analysing the checks and balances between the UK judiciary and the executive.",
+    "sources": [
+     "a541a6ef9e93"
     ]
    }
   ],
   "compare": {
-   "theme": "executives",
-   "uk": "The UK Prime Minister stopped short of condemning the US strikes on Cuba, citing diplomatic caution.",
-   "us": "President Trump ordered the strikes, asserting his authority as Commander‑in‑Chief.",
-   "insight": "The contrast shows differing constitutional limits: the UK PM relies on parliamentary and diplomatic norms, while the US President has broader unilateral military powers subject to congressional checks.",
+   "theme": "elections",
+   "uk": "Wales’ Senedd reforms aimed to improve proportionality but research shows limited impact on election fairness.",
+   "us": "US congressional oversight powers are expanding, yet constitutional limits restrict how far investigations can go.",
+   "insight": "The contrast shows that while the UK can amend electoral rules to try to enhance representation, the US system relies on constitutional checks that balance legislative scrutiny with executive authority.",
    "sources": [
-    "f7240dfc5e2e",
-    "e660bb68d797"
+    "6bc0ba5f8dfb",
+    "83307258c6d1"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The special educational needs overhaul reflects liberalism’s emphasis on individual rights and state responsibility to provide equal opportunities, echoing John Stuart Mill’s advocacy for personal development.",
+   "text": "The US Constitution article on war powers reflects liberal ideas of limiting arbitrary executive power, echoing Locke’s emphasis on consent of the governed. The Welsh push for proportional representation also draws on liberal principles of fair representation.",
    "sources": [
-    "01c45201494b"
+    "dca3d96f3e74",
+    "6bc0ba5f8dfb"
    ]
   },
   "exam_question": {
-   "question": "Assess the effectiveness of parliamentary oversight of the executive in the UK and the US, using recent events as evidence.",
-   "section": "ukgov | us",
-   "tip": "Structure your answer by comparing the UK Prime Minister’s diplomatic restraint with the US President’s unilateral strike, then evaluate the role of Parliament and Congress in each case."
+   "question": "Assess the extent to which constitutional checks on executive power shape democratic accountability in the US and the UK.",
+   "section": "ideas",
+   "tip": "Compare the US War Powers Clause with the UK judiciary’s role in immigration cases, using recent news examples."
   }
  },
  "refs": {
-  "01c45201494b": {
-   "id": "01c45201494b",
-   "title": "Special educational needs overhaul in England is postcode lottery, minister says",
-   "link": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-12-29T09:57:43Z"
+  "ae19d87a96ed": {
+   "id": "ae19d87a96ed",
+   "title": "Trump formally informs Congress of Cuba strikes",
+   "link": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-30T19:34:09Z"
+  },
+  "dca3d96f3e74": {
+   "id": "dca3d96f3e74",
+   "title": "The Constitution’s framers all agreed on one thing: A president shouldn’t have the power to start a war",
+   "link": "https://theconversation.com/the-constitutions-framers-all-agreed-on-one-thing-a-president-shouldnt-have-the-power-to-start-a-war-299678",
+   "source": "convus",
+   "sourceName": "The Conversation US",
+   "lean": "non-partisan",
+   "date": "2026-12-30T16:37:15Z"
+  },
+  "83307258c6d1": {
+   "id": "83307258c6d1",
+   "title": "As Democrats vow to investigate Trump, here's what Congress can and can't do",
+   "link": "https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
+   "lean": "centre",
+   "date": "2026-12-30T17:32:52Z"
   },
   "6bc0ba5f8dfb": {
    "id": "6bc0ba5f8dfb",
@@ -193,41 +201,23 @@
    "lean": "centre-left",
    "date": "2026-12-30T07:00:07Z"
   },
-  "e660bb68d797": {
-   "id": "e660bb68d797",
-   "title": "Democrats prepare to flex new congressional muscle over Trump's Cuba strikes",
-   "link": "https://thehill.com/homenews/6305054-democrats-limit-trump-cuba-strikes/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-29T11:00:00Z"
-  },
-  "a22fe53527f0": {
-   "id": "a22fe53527f0",
-   "title": "Colorado's lone GOP congressional win could offer insight for future campaigns",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6085580/colorados-lone-gop-congressional-win-could-offer-insight-for-future-campaigns",
-   "source": "npr",
-   "sourceName": "NPR",
-   "lean": "centre-left",
-   "date": "2026-12-30T09:42:00Z"
-  },
-  "924f31201d6b": {
-   "id": "924f31201d6b",
-   "title": "Charges dropped against Skyline campaigners",
-   "link": "https://nation.cymru/news/charges-dropped-against-skyline-campaigners",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-29T20:40:10Z"
-  },
-  "f7240dfc5e2e": {
-   "id": "f7240dfc5e2e",
-   "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-   "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+  "47cc0d5c6ef9": {
+   "id": "47cc0d5c6ef9",
+   "title": "‘If they proscribe us, we get a different vehicle’: Palestine Action ban spawns new protest groups",
+   "link": "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups",
    "source": "guardian",
    "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-12-29T18:57:39Z"
+   "date": "2026-12-30T15:00:23Z"
+  },
+  "a541a6ef9e93": {
+   "id": "a541a6ef9e93",
+   "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
+   "link": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
+   "lean": "centre",
+   "date": "2026-12-30T18:35:33Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
