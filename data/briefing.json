@@ -1,177 +1,178 @@
 {
- "generated_at": "2026-12-31T01:42:36Z",
+ "generated_at": "2026-12-31T13:06:22Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Trump informs Congress of Cuba strikes as UK devolution debates heat up",
-  "overview": "President Trump has formally notified Congress of planned strikes on Cuba, sparking debate over executive power. In Wales, Labour seeks to revive its “Standing up for Wales” slogan while a council leader faces criticism over social‑media conduct.",
+  "headline": "Trump informs Congress of Cuba strikes as UK devolution issues rise",
+  "overview": "US President Trump has formally notified Congress of planned strikes on Cuba, while Welsh ministers receive a report on a water‑pollution crisis. In Britain, Reform UK proposes selling Channel 4 and scrapping the BBC licence fee.",
   "stories": [
    {
     "title": "Trump notifies Congress of Cuba strikes",
     "section": "us",
-    "topic": "us-constitution",
-    "what_happened": "President Trump formally informed Congress of an upcoming military strike on Cuba. The notification follows his earlier order to launch the operation.",
-    "why_it_matters": "The episode illustrates the US Constitution’s separation of powers, showing how the President must involve Congress in war decisions. It links to A‑level study of executive authority versus legislative oversight.",
+    "topic": "president",
+    "what_happened": "President Donald Trump formally informed Congress of upcoming military strikes on Cuba. The notification was made on 30 December 2026.",
+    "why_it_matters": "The move tests the US constitutional balance between the executive’s war powers and Congress’s authority to declare war, a key A‑level topic. It also illustrates how presidential decisions can shape foreign policy.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents say the strike protects US interests and that the President’s swift action is justified under the Commander‑in‑Chief role."
+      "text": "Proponents say swift action protects US interests and demonstrates decisive leadership."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents contend the move bypasses proper congressional debate, risking abuse of executive power."
+      "text": "Opponents warn it bypasses thorough congressional debate and risks escalation."
      },
      {
       "label": "From the left",
-      "text": "Left‑leaning analysts warn the strike could exacerbate regional instability and undermine diplomatic solutions."
+      "text": "Left‑leaning analysts stress the need for diplomatic solutions over military force."
      }
     ],
     "key_term": {
-     "term": "Commander‑in‑Chief",
-     "definition": "The constitutional role giving the President supreme command of the armed forces."
+     "term": "War powers",
+     "definition": "The constitutional authority allowing the President to conduct military operations, subject to Congress’s oversight."
     },
-    "exam_use": "Use as evidence in an essay on the limits of executive power in the US Constitution.",
+    "exam_use": "Use as evidence in an essay on the separation of powers, showing executive‑legislative tension in foreign policy.",
     "sources": [
      "3ad3c6f36024"
     ]
    },
    {
-    "title": "DeSantis claims Democrats would lose if election held now",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "Outgoing Florida Governor Ron DeSantis said the Republican brand is currently challenged and predicted Democrats could become unpopular in two years. He suggested a hypothetical election now would favour the ‘worst Democrat’ over a favourite Republican.",
-    "why_it_matters": "The comment reflects intra‑party dynamics and electoral strategy, relevant to the AQA topic of US parties and elections. It shows how party leaders frame public opinion to influence future contests.",
-    "perspectives": [
-     {
-      "label": "From the right",
-      "text": "DeSantis supporters view his warning as a realistic assessment of shifting voter sentiment."
-     },
-     {
-      "label": "From the left",
-      "text": "Democratic commentators dismiss the claim as partisan rhetoric lacking evidence."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Political analysts caution that such statements may polarise the electorate further."
-     }
-    ],
-    "key_term": {
-     "term": "Party brand",
-     "definition": "The public image and set of values associated with a political party."
-    },
-    "exam_use": "Cite when discussing how party leaders shape electoral narratives in the US.",
-    "sources": [
-     "36a5ba4962c0"
-    ]
-   },
-   {
-    "title": "Labour tries to reclaim “Standing up for Wales” slogan",
-    "section": "ukpol",
-    "topic": "parties",
-    "what_happened": "Welsh Secretary Stephen Kinnock has attempted to re‑adopt the “Standing up for Wales” slogan for Labour. Some party members have expressed resistance to the move.",
-    "why_it_matters": "The story highlights internal party branding and the challenge of appealing to regional identities, linking to the AQA focus on political parties and their strategies.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Proponents say the slogan can reconnect Labour with Welsh voters."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents worry it may appear tokenistic without substantive policy changes."
-     },
-     {
-      "label": "From the left",
-      "text": "Left‑leaning observers stress the need for genuine devolution commitments."
-     }
-    ],
-    "key_term": {
-     "term": "Branding",
-     "definition": "The process by which a party creates a distinct identity to attract voters."
-    },
-    "exam_use": "Use as evidence when evaluating how parties adapt messaging to regional electorates.",
-    "sources": [
-     "40836f0477d4"
-    ]
-   },
-   {
-    "title": "Council leader criticised for social‑media mudslinging",
+    "title": "Water pollution report sent to Welsh ministers",
     "section": "ukgov",
-    "topic": "devolution",
-    "what_happened": "A county council leader in Wales faced backlash after engaging in aggressive social‑media exchanges. Critics described the behaviour as “ridiculous mudslinging”.",
-    "why_it_matters": "The incident raises questions about standards of conduct for elected officials within devolved administrations, relevant to the AQA study of devolution and accountability.",
+    "topic": "pm-cabinet",
+    "what_happened": "An independent report on a water‑pollution crisis in Wales was submitted to Welsh ministers on 31 December 2026. The findings are due to be published soon.",
+    "why_it_matters": "The case highlights devolution, showing how Welsh ministers (part of the UK executive) handle environmental policy within their powers. It links to the A‑level focus on the UK constitution and the role of the cabinet in policy making.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Some defend the leader’s right to robust political debate."
+      "text": "Environmental groups praise the report for exposing failures and prompting action."
      },
      {
       "label": "Critics argue",
-      "text": "Others argue the conduct undermines public trust in local government."
+      "text": "Industry bodies claim the report may lead to costly regulations."
      },
      {
       "label": "From the right",
-      "text": "Conservative commentators call for stricter codes of conduct for councillors."
+      "text": "Conservative commentators warn against over‑centralising environmental control in Wales."
      }
     ],
     "key_term": {
      "term": "Devolution",
-     "definition": "The statutory transfer of powers from central government to regional bodies."
+     "definition": "The statutory transfer of powers from the UK Parliament to regional governments such as Wales."
     },
-    "exam_use": "Reference when discussing accountability mechanisms in devolved governments.",
+    "exam_use": "Cite as evidence when discussing the limits and responsibilities of devolved administrations in environmental governance.",
     "sources": [
-     "4be288279be8"
+     "8baa35e81171"
     ]
    },
    {
-    "title": "Massachusetts voters demand more transparency",
+    "title": "Reform UK plans to sell Channel 4 and scrap BBC licence fee",
     "section": "ukpol",
-    "topic": "democracy",
-    "what_happened": "A survey in Massachusetts showed voters want greater government transparency, but state lawmakers said they have no plans to act. The state is unique in exempting its governor, legislature and judiciary from certain transparency rules.",
-    "why_it_matters": "The story illustrates citizen participation and the gap between public demand and legislative response, tying into the AQA focus on democracy and participation.",
+    "topic": "parties",
+    "what_happened": "Reform UK announced it would sell Channel 4 and replace the BBC licence fee with a subscription model if elected. The proposal was detailed on 31 December 2026.",
+    "why_it_matters": "The policy reflects party ideology on market‑based reforms and raises questions about public service broadcasting, a key issue in the A‑level study of political parties and media regulation.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Transparency advocates claim the demand reflects a healthy democratic impulse."
+      "text": "Proponents claim it will increase competition and reduce taxpayer burden."
      },
      {
       "label": "Critics argue",
-      "text": "Lawmakers suggest existing checks are sufficient and reforms could hinder efficiency."
+      "text": "Opponents fear it will undermine public‑service values and media diversity."
      },
      {
       "label": "From the left",
-      "text": "Progressive groups view the resistance as a barrier to accountability."
+      "text": "Left‑leaning commentators stress the cultural importance of a universally funded BBC."
      }
     ],
     "key_term": {
-     "term": "Transparency",
-     "definition": "Openness of government actions and decisions to public scrutiny."
+     "term": "Public service broadcasting",
+     "definition": "Broadcasting intended to serve the public interest, funded by the state or licence fees rather than commercial revenue."
     },
-    "exam_use": "Use as a case study of public pressure influencing democratic reforms.",
+    "exam_use": "Use to illustrate how party platforms propose changes to media policy and reflect ideological positions.",
     "sources": [
-     "8da143b58445"
+     "98df032e351a"
+    ]
+   },
+   {
+    "title": "States enact new transgender, tech and gun laws for 2027",
+    "section": "us",
+    "topic": "civil-rights",
+    "what_happened": "Four US states passed laws on transgender rights, Big Tech regulation and gun control that will take effect on 1 January 2027. The measures were approved in the 2026 midterm elections.",
+    "why_it_matters": "These laws show how state legislatures can shape civil rights and regulatory policy, relevant to the A‑level focus on US federalism and the role of courts in reviewing such legislation.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Advocates say the laws protect vulnerable groups and curb corporate power."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opponents argue they infringe on individual freedoms and over‑regulate businesses."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservative voices warn the regulations may set precedents for further state‑level restrictions."
+     }
+    ],
+    "key_term": {
+     "term": "Federalism",
+     "definition": "The division of power between national and state governments in the United States."
+    },
+    "exam_use": "Reference when discussing how state policy variation affects national civil‑rights debates.",
+    "sources": [
+     "f1e002c4a0ca"
+    ]
+   },
+   {
+    "title": "Analysis of 2026 political winners and losers in the US",
+    "section": "us",
+    "topic": "us-elections",
+    "what_happened": "A year‑end review identified key political victories and defeats across US elections, wars, and diplomatic actions in 2026. The article was published on 31 December 2026.",
+    "why_it_matters": "The review provides a snapshot of electoral outcomes and their impact on policy, useful for studying US electoral systems and party dynamics in A‑level politics.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Analysts highlight the successes of parties that adapted to voter concerns."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Others point to missed opportunities and polarisation as signs of democratic strain."
+     },
+     {
+      "label": "From the centre",
+      "text": "Centrist commentators suggest the results indicate a swing towards moderate policies."
+     }
+    ],
+    "key_term": {
+     "term": "Midterm elections",
+     "definition": "Elections held halfway through a president’s term, often reshaping Congress."
+    },
+    "exam_use": "Use as evidence when evaluating how election results influence policy direction and party strategy.",
+    "sources": [
+     "3800453961f4"
     ]
    }
   ],
   "compare": {
    "theme": "elections",
-   "uk": "UK parties adjust slogans and local campaigning to win regional votes, as seen in Labour’s Welsh branding effort.",
-   "us": "US politicians like DeSantis use speculative election scenarios to shape party narratives and voter expectations.",
-   "insight": "Both systems show parties actively managing public perception ahead of elections, though the UK focuses on regional identity while the US emphasizes national partisan positioning.",
+   "uk": "UK local elections in Wales see parties recruiting candidates with cash incentives, reflecting challenges in candidate selection and party funding.",
+   "us": "US midterm elections produced state laws on civil rights and tech regulation, showing how electoral outcomes directly shape policy at the state level.",
+   "insight": "The contrast shows the UK’s focus on party organisation for local contests versus the US’s emphasis on policy change driven by electoral swings.",
    "sources": [
-    "40836f0477d4",
-    "36a5ba4962c0"
+    "6475d02a7232",
+    "3800453961f4"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "Trump’s notification to Congress reflects liberalism’s emphasis on individual liberty and limited government, yet the executive’s unilateral strike challenges liberal checks on power, echoing John Locke’s warning about concentrated authority.",
+   "text": "The US states’ new civil‑rights laws embody liberal ideas of protecting individual freedoms and limiting corporate power, echoing John Stuart Mill’s harm principle. Conversely, Reform UK’s media proposals reflect a liberal‑market view that competition, not state funding, best serves the public.",
    "sources": [
-    "3ad3c6f36024"
+    "f1e002c4a0ca",
+    "98df032e351a"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which executive power is checked by legislative bodies in the United States and the United Kingdom.",
-   "section": "ukgov | us",
-   "tip": "Compare the US constitutional requirement for congressional approval of war with the UK’s parliamentary scrutiny of executive decisions, using recent examples."
+   "question": "Assess the extent to which devolution influences environmental policy making in Wales, using recent developments as evidence.",
+   "section": "ukgov",
+   "tip": "Structure your answer by outlining devolution powers, analysing the water‑pollution report, and evaluating both supportive and critical perspectives."
   }
  },
  "refs": {
@@ -184,41 +185,50 @@
    "lean": "centre",
    "date": "2026-12-30T23:16:10Z"
   },
-  "36a5ba4962c0": {
-   "id": "36a5ba4962c0",
-   "title": "DeSantis says 'the worst Democrat' would win over 'your favorite Republican' if presidential election held now",
-   "link": "https://thehill.com/homenews/campaign/6309088-ron-desantis-gop-2028/",
+  "8baa35e81171": {
+   "id": "8baa35e81171",
+   "title": "Report on water pollution crisis submitted to Welsh ministers",
+   "link": "https://nation.cymru/news/report-on-water-pollution-crisis-submitted-to-welsh-ministers",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-31T07:54:33Z"
+  },
+  "98df032e351a": {
+   "id": "98df032e351a",
+   "title": "Reform UK announces plans to sell Channel 4 and scrap BBC licence fee if elected",
+   "link": "https://nation.cymru/news/reform-uk-announces-plans-to-sell-channel-4-and-scrap-bbc-licence-fee-if-elected",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-31T09:40:04Z"
+  },
+  "f1e002c4a0ca": {
+   "id": "f1e002c4a0ca",
+   "title": "States take on transgender rights, Big Tech and guns with new laws in 2027",
+   "link": "https://thehill.com/homenews/state-watch/6300586-new-state-laws-taking-effect-january/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-30T23:40:13Z"
+   "date": "2026-12-31T11:00:00Z"
   },
-  "40836f0477d4": {
-   "id": "40836f0477d4",
-   "title": "Kinnock tries to reclaim the 'Standing up for Wales slogan for Labour",
-   "link": "https://nation.cymru/news/kinnock-tries-to-reclaim-the-standing-up-for-wales-slogan-for-labour",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-30T20:40:09Z"
-  },
-  "4be288279be8": {
-   "id": "4be288279be8",
-   "title": "Council leader faces backlash after 'ridiculous mudslinging' on social media",
-   "link": "https://nation.cymru/news/council-leader-faces-backlash-after-ridiculous-mudslinging-on-social-media",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-30T20:28:06Z"
-  },
-  "8da143b58445": {
-   "id": "8da143b58445",
-   "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
-   "link": "https://www.pbs.org/newshour/politics/massachusetts-voters-said-they-want-more-government-transparency-lawmakers-say-not-for-them",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
+  "3800453961f4": {
+   "id": "3800453961f4",
+   "title": "The biggest political winners and losers of 2026",
+   "link": "https://thehill.com/homenews/campaign/6303815-trump-midterm-winners-losers/",
+   "source": "thehill",
+   "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-30T20:07:28Z"
+   "date": "2026-12-31T11:00:00Z"
+  },
+  "6475d02a7232": {
+   "id": "6475d02a7232",
+   "title": "Reform Wales director appeals for election candidates with salary offer in 'desperate' recruitment email",
+   "link": "https://nation.cymru/news/reform-wales-director-appeals-for-election-candidates-with-salary-offer-in-desperate-recruitment-email",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-30T19:14:55Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
