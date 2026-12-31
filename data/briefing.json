@@ -1,223 +1,224 @@
 {
- "generated_at": "2026-12-30T20:14:28Z",
+ "generated_at": "2026-12-31T01:42:36Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Key votes, legal fights and international tensions dominate politics",
-  "overview": "Congressional battles in the US and election‑reform debates in Wales shape the political landscape. Legal challenges in the UK judiciary and protest movements add further complexity.",
+  "headline": "Trump informs Congress of Cuba strikes as UK devolution debates heat up",
+  "overview": "President Trump has formally notified Congress of planned strikes on Cuba, sparking debate over executive power. In Wales, Labour seeks to revive its “Standing up for Wales” slogan while a council leader faces criticism over social‑media conduct.",
   "stories": [
    {
-    "title": "Trump notifies Congress of Cuba drone strikes",
+    "title": "Trump notifies Congress of Cuba strikes",
     "section": "us",
     "topic": "us-constitution",
-    "what_happened": "President Trump formally informed Congress of U.S. military strikes on Cuban drone facilities, saying the action was needed for American security.",
-    "why_it_matters": "The notification tests the constitutional requirement that the President seek congressional approval for military action, a core issue in A‑level study of the US Constitution.",
+    "what_happened": "President Trump formally informed Congress of an upcoming military strike on Cuba. The notification follows his earlier order to launch the operation.",
+    "why_it_matters": "The episode illustrates the US Constitution’s separation of powers, showing how the President must involve Congress in war decisions. It links to A‑level study of executive authority versus legislative oversight.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "The administration says swift action was essential to protect US interests and that the President has limited authority to act without delay."
+      "text": "Proponents say the strike protects US interests and that the President’s swift action is justified under the Commander‑in‑Chief role."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents contend the strike breaches the War Powers Clause, which limits unilateral executive use of force."
-     }
-    ],
-    "key_term": {
-     "term": "War Powers Clause",
-     "definition": "The constitutional provision that requires the President to obtain congressional approval for sustained military action."
-    },
-    "exam_use": "Use as evidence in an essay on the balance of power between the US President and Congress.",
-    "sources": [
-     "ae19d87a96ed",
-     "dca3d96f3e74"
-    ]
-   },
-   {
-    "title": "Democrats outline congressional oversight limits",
-    "section": "us",
-    "topic": "us-elections",
-    "what_happened": "PBS NewsHour explained that the incoming Democratic majority will have new oversight powers but also faces constitutional constraints on investigations.",
-    "why_it_matters": "Understanding what Congress can and cannot do links directly to the AQA topic of US legislative powers and checks on the executive.",
-    "perspectives": [
-     {
-      "label": "From the left",
-      "text": "Democrats view expanded oversight as a tool to hold the President accountable for alleged misconduct."
+      "text": "Opponents contend the move bypasses proper congressional debate, risking abuse of executive power."
      },
      {
-      "label": "From the right",
-      "text": "Republicans warn that aggressive investigations could undermine executive authority and destabilise governance."
+      "label": "From the left",
+      "text": "Left‑leaning analysts warn the strike could exacerbate regional instability and undermine diplomatic solutions."
      }
     ],
     "key_term": {
-     "term": "Oversight",
-     "definition": "The power of Congress to monitor, investigate, and influence the actions of the executive branch."
+     "term": "Commander‑in‑Chief",
+     "definition": "The constitutional role giving the President supreme command of the armed forces."
     },
-    "exam_use": "Cite when discussing the limits of legislative scrutiny in a comparative essay on US checks and balances.",
+    "exam_use": "Use as evidence in an essay on the limits of executive power in the US Constitution.",
     "sources": [
-     "83307258c6d1"
+     "3ad3c6f36024"
     ]
    },
    {
-    "title": "Welsh Senedd reforms fall short on proportionality",
+    "title": "DeSantis claims Democrats would lose if election held now",
+    "section": "us",
+    "topic": "us-parties",
+    "what_happened": "Outgoing Florida Governor Ron DeSantis said the Republican brand is currently challenged and predicted Democrats could become unpopular in two years. He suggested a hypothetical election now would favour the ‘worst Democrat’ over a favourite Republican.",
+    "why_it_matters": "The comment reflects intra‑party dynamics and electoral strategy, relevant to the AQA topic of US parties and elections. It shows how party leaders frame public opinion to influence future contests.",
+    "perspectives": [
+     {
+      "label": "From the right",
+      "text": "DeSantis supporters view his warning as a realistic assessment of shifting voter sentiment."
+     },
+     {
+      "label": "From the left",
+      "text": "Democratic commentators dismiss the claim as partisan rhetoric lacking evidence."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Political analysts caution that such statements may polarise the electorate further."
+     }
+    ],
+    "key_term": {
+     "term": "Party brand",
+     "definition": "The public image and set of values associated with a political party."
+    },
+    "exam_use": "Cite when discussing how party leaders shape electoral narratives in the US.",
+    "sources": [
+     "36a5ba4962c0"
+    ]
+   },
+   {
+    "title": "Labour tries to reclaim “Standing up for Wales” slogan",
+    "section": "ukpol",
+    "topic": "parties",
+    "what_happened": "Welsh Secretary Stephen Kinnock has attempted to re‑adopt the “Standing up for Wales” slogan for Labour. Some party members have expressed resistance to the move.",
+    "why_it_matters": "The story highlights internal party branding and the challenge of appealing to regional identities, linking to the AQA focus on political parties and their strategies.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Proponents say the slogan can reconnect Labour with Welsh voters."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opponents worry it may appear tokenistic without substantive policy changes."
+     },
+     {
+      "label": "From the left",
+      "text": "Left‑leaning observers stress the need for genuine devolution commitments."
+     }
+    ],
+    "key_term": {
+     "term": "Branding",
+     "definition": "The process by which a party creates a distinct identity to attract voters."
+    },
+    "exam_use": "Use as evidence when evaluating how parties adapt messaging to regional electorates.",
+    "sources": [
+     "40836f0477d4"
+    ]
+   },
+   {
+    "title": "Council leader criticised for social‑media mudslinging",
     "section": "ukgov",
     "topic": "devolution",
-    "what_happened": "Research shows the recent Senedd voting reforms have not significantly improved the proportionality of election results.",
-    "why_it_matters": "The finding relates to the AQA focus on devolution and how electoral systems affect representation in the UK’s devolved institutions.",
-    "perspectives": [
-     {
-      "label": "Reform supporters argue",
-      "text": "They claim the changes were a step toward fairer representation despite modest gains."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents say the reforms were superficial and failed to address systemic biases."
-     },
-     {
-      "label": "From the left",
-      "text": "Left‑leaning analysts argue proportional representation would better reflect voter diversity."
-     }
-    ],
-    "key_term": {
-     "term": "Proportionality",
-     "definition": "A measure of how closely the number of seats a party wins matches its share of the vote."
-    },
-    "exam_use": "Use as case‑study evidence when evaluating the effectiveness of devolution reforms in an essay on UK electoral systems.",
-    "sources": [
-     "6bc0ba5f8dfb"
-    ]
-   },
-   {
-    "title": "Palestine Action ban sparks new protest groups",
-    "section": "ukpol",
-    "topic": "democracy",
-    "what_happened": "After a ban on Palestine Action, two new groups formed to continue direct‑action protests against an Israeli arms manufacturer in the UK.",
-    "why_it_matters": "The development illustrates how civil society responds to state restrictions, a key theme in the AQA study of democracy and participation.",
-    "perspectives": [
-     {
-      "label": "From the right",
-      "text": "Some argue the protests threaten public order and should be tightly regulated."
-     },
-     {
-      "label": "From the left",
-      "text": "Activists claim the bans suppress legitimate dissent and democratic expression."
-     },
-     {
-      "label": "Pressure‑group view",
-      "text": "Both sides see the episode as evidence of the power and limits of pressure groups in influencing policy."
-     }
-    ],
-    "key_term": {
-     "term": "Pressure group",
-     "definition": "An organised group that seeks to influence public policy without seeking electoral office."
-    },
-    "exam_use": "Reference when discussing the role of pressure groups in a UK politics essay on democratic participation.",
-    "sources": [
-     "47cc0d5c6ef9"
-    ]
-   },
-   {
-    "title": "Legal challenge to deportation decision",
-    "section": "ukgov",
-    "topic": "judiciary",
-    "what_happened": "Kiran Kaur, mother of a murder victim, filed a legal challenge against a judge’s ruling that blocked her appeal against a deportation order.",
-    "why_it_matters": "The case highlights the judiciary’s role in reviewing executive immigration decisions, relevant to the AQA topic on the UK judicial system.",
+    "what_happened": "A county council leader in Wales faced backlash after engaging in aggressive social‑media exchanges. Critics described the behaviour as “ridiculous mudslinging”.",
+    "why_it_matters": "The incident raises questions about standards of conduct for elected officials within devolved administrations, relevant to the AQA study of devolution and accountability.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "They contend the challenge is necessary to ensure fairness and uphold human rights."
+      "text": "Some defend the leader’s right to robust political debate."
      },
      {
       "label": "Critics argue",
-      "text": "They claim the judiciary is over‑stepping by interfering with immigration enforcement."
+      "text": "Others argue the conduct undermines public trust in local government."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservative commentators call for stricter codes of conduct for councillors."
      }
     ],
     "key_term": {
-     "term": "Judicial review",
-     "definition": "A process by which courts examine the lawfulness of decisions made by public bodies."
+     "term": "Devolution",
+     "definition": "The statutory transfer of powers from central government to regional bodies."
     },
-    "exam_use": "Employ as evidence when analysing the checks and balances between the UK judiciary and the executive.",
+    "exam_use": "Reference when discussing accountability mechanisms in devolved governments.",
     "sources": [
-     "a541a6ef9e93"
+     "4be288279be8"
+    ]
+   },
+   {
+    "title": "Massachusetts voters demand more transparency",
+    "section": "ukpol",
+    "topic": "democracy",
+    "what_happened": "A survey in Massachusetts showed voters want greater government transparency, but state lawmakers said they have no plans to act. The state is unique in exempting its governor, legislature and judiciary from certain transparency rules.",
+    "why_it_matters": "The story illustrates citizen participation and the gap between public demand and legislative response, tying into the AQA focus on democracy and participation.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Transparency advocates claim the demand reflects a healthy democratic impulse."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Lawmakers suggest existing checks are sufficient and reforms could hinder efficiency."
+     },
+     {
+      "label": "From the left",
+      "text": "Progressive groups view the resistance as a barrier to accountability."
+     }
+    ],
+    "key_term": {
+     "term": "Transparency",
+     "definition": "Openness of government actions and decisions to public scrutiny."
+    },
+    "exam_use": "Use as a case study of public pressure influencing democratic reforms.",
+    "sources": [
+     "8da143b58445"
     ]
    }
   ],
   "compare": {
    "theme": "elections",
-   "uk": "Wales’ Senedd reforms aimed to improve proportionality but research shows limited impact on election fairness.",
-   "us": "US congressional oversight powers are expanding, yet constitutional limits restrict how far investigations can go.",
-   "insight": "The contrast shows that while the UK can amend electoral rules to try to enhance representation, the US system relies on constitutional checks that balance legislative scrutiny with executive authority.",
+   "uk": "UK parties adjust slogans and local campaigning to win regional votes, as seen in Labour’s Welsh branding effort.",
+   "us": "US politicians like DeSantis use speculative election scenarios to shape party narratives and voter expectations.",
+   "insight": "Both systems show parties actively managing public perception ahead of elections, though the UK focuses on regional identity while the US emphasizes national partisan positioning.",
    "sources": [
-    "6bc0ba5f8dfb",
-    "83307258c6d1"
+    "40836f0477d4",
+    "36a5ba4962c0"
    ]
   },
   "ideas_lens": {
    "ideology": "liberalism",
-   "text": "The US Constitution article on war powers reflects liberal ideas of limiting arbitrary executive power, echoing Locke’s emphasis on consent of the governed. The Welsh push for proportional representation also draws on liberal principles of fair representation.",
+   "text": "Trump’s notification to Congress reflects liberalism’s emphasis on individual liberty and limited government, yet the executive’s unilateral strike challenges liberal checks on power, echoing John Locke’s warning about concentrated authority.",
    "sources": [
-    "dca3d96f3e74",
-    "6bc0ba5f8dfb"
+    "3ad3c6f36024"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which constitutional checks on executive power shape democratic accountability in the US and the UK.",
-   "section": "ideas",
-   "tip": "Compare the US War Powers Clause with the UK judiciary’s role in immigration cases, using recent news examples."
+   "question": "Assess the extent to which executive power is checked by legislative bodies in the United States and the United Kingdom.",
+   "section": "ukgov | us",
+   "tip": "Compare the US constitutional requirement for congressional approval of war with the UK’s parliamentary scrutiny of executive decisions, using recent examples."
   }
  },
  "refs": {
-  "ae19d87a96ed": {
-   "id": "ae19d87a96ed",
-   "title": "Trump formally informs Congress of Cuba strikes",
-   "link": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/",
+  "3ad3c6f36024": {
+   "id": "3ad3c6f36024",
+   "title": "Days later, Trump formally informs Congress of Cuba strikes",
+   "link": "https://thehill.com/newsletters/defense-national-security/6309047-trump-notified-congress-cuban-facilities/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-30T19:34:09Z"
+   "date": "2026-12-30T23:16:10Z"
   },
-  "dca3d96f3e74": {
-   "id": "dca3d96f3e74",
-   "title": "The Constitution’s framers all agreed on one thing: A president shouldn’t have the power to start a war",
-   "link": "https://theconversation.com/the-constitutions-framers-all-agreed-on-one-thing-a-president-shouldnt-have-the-power-to-start-a-war-299678",
-   "source": "convus",
-   "sourceName": "The Conversation US",
-   "lean": "non-partisan",
-   "date": "2026-12-30T16:37:15Z"
-  },
-  "83307258c6d1": {
-   "id": "83307258c6d1",
-   "title": "As Democrats vow to investigate Trump, here's what Congress can and can't do",
-   "link": "https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
+  "36a5ba4962c0": {
+   "id": "36a5ba4962c0",
+   "title": "DeSantis says 'the worst Democrat' would win over 'your favorite Republican' if presidential election held now",
+   "link": "https://thehill.com/homenews/campaign/6309088-ron-desantis-gop-2028/",
+   "source": "thehill",
+   "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2026-12-30T17:32:52Z"
+   "date": "2026-12-30T23:40:13Z"
   },
-  "6bc0ba5f8dfb": {
-   "id": "6bc0ba5f8dfb",
-   "title": "Senedd voting reforms failed to deliver fairer election, research suggests",
-   "link": "https://nation.cymru/feature/senedd-voting-reforms-failed-to-deliver-fairer-election-research-suggests",
+  "40836f0477d4": {
+   "id": "40836f0477d4",
+   "title": "Kinnock tries to reclaim the 'Standing up for Wales slogan for Labour",
+   "link": "https://nation.cymru/news/kinnock-tries-to-reclaim-the-standing-up-for-wales-slogan-for-labour",
    "source": "nationcymru",
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-30T07:00:07Z"
+   "date": "2026-12-30T20:40:09Z"
   },
-  "47cc0d5c6ef9": {
-   "id": "47cc0d5c6ef9",
-   "title": "‘If they proscribe us, we get a different vehicle’: Palestine Action ban spawns new protest groups",
-   "link": "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups",
-   "source": "guardian",
-   "sourceName": "The Guardian",
+  "4be288279be8": {
+   "id": "4be288279be8",
+   "title": "Council leader faces backlash after 'ridiculous mudslinging' on social media",
+   "link": "https://nation.cymru/news/council-leader-faces-backlash-after-ridiculous-mudslinging-on-social-media",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2026-12-30T15:00:23Z"
+   "date": "2026-12-30T20:28:06Z"
   },
-  "a541a6ef9e93": {
-   "id": "a541a6ef9e93",
-   "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
-   "link": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
-   "source": "bbc",
-   "sourceName": "BBC News",
+  "8da143b58445": {
+   "id": "8da143b58445",
+   "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
+   "link": "https://www.pbs.org/newshour/politics/massachusetts-voters-said-they-want-more-government-transparency-lawmakers-say-not-for-them",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
    "lean": "centre",
-   "date": "2026-12-30T18:35:33Z"
+   "date": "2026-12-30T20:07:28Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
