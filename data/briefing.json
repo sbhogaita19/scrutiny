@@ -1,189 +1,185 @@
 {
- "generated_at": "2026-12-31T13:06:22Z",
+ "generated_at": "2026-12-31T20:31:58Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Trump informs Congress of Cuba strikes as UK devolution issues rise",
-  "overview": "US President Trump has formally notified Congress of planned strikes on Cuba, while Welsh ministers receive a report on a water‑pollution crisis. In Britain, Reform UK proposes selling Channel 4 and scrapping the BBC licence fee.",
+  "headline": "Trump pushes D.C. projects as US strikes Cuba, UK devolution issues rise",
+  "overview": "US President Trump seeks approval for controversial D.C. developments while US forces strike Cuba, sparking debate over executive power. In Wales, a water‑pollution report and Reform UK’s media plans dominate devolution and party politics.",
   "stories": [
    {
-    "title": "Trump notifies Congress of Cuba strikes",
+    "title": "Federal panel backs Trump’s D.C. construction projects",
     "section": "us",
-    "topic": "president",
-    "what_happened": "President Donald Trump formally informed Congress of upcoming military strikes on Cuba. The notification was made on 30 December 2026.",
-    "why_it_matters": "The move tests the US constitutional balance between the executive’s war powers and Congress’s authority to declare war, a key A‑level topic. It also illustrates how presidential decisions can shape foreign policy.",
+    "topic": "us-courts",
+    "what_happened": "A federal planning commission voted to advance several of President Donald Trump’s construction projects in Washington, D.C. after a federal judge allowed the panel to proceed.",
+    "why_it_matters": "The story illustrates the interaction between the executive and the judiciary in the US constitutional system. It can be linked to A‑level study of the US Constitution’s separation of powers.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents say swift action protects US interests and demonstrates decisive leadership."
+      "text": "Proponents say the projects create jobs and modernise the capital, showing effective executive leadership."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents warn it bypasses thorough congressional debate and risks escalation."
-     },
-     {
-      "label": "From the left",
-      "text": "Left‑leaning analysts stress the need for diplomatic solutions over military force."
+      "text": "Opponents warn the moves bypass local oversight and raise concerns about unchecked presidential authority."
      }
     ],
     "key_term": {
-     "term": "War powers",
-     "definition": "The constitutional authority allowing the President to conduct military operations, subject to Congress’s oversight."
+     "term": "separation of powers",
+     "definition": "The division of government responsibilities into distinct branches to limit any one branch’s power."
     },
-    "exam_use": "Use as evidence in an essay on the separation of powers, showing executive‑legislative tension in foreign policy.",
+    "exam_use": "Use as evidence in an essay on how the US Constitution checks executive power.",
     "sources": [
-     "3ad3c6f36024"
+     "587508862b86"
     ]
    },
    {
-    "title": "Water pollution report sent to Welsh ministers",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "An independent report on a water‑pollution crisis in Wales was submitted to Welsh ministers on 31 December 2026. The findings are due to be published soon.",
-    "why_it_matters": "The case highlights devolution, showing how Welsh ministers (part of the UK executive) handle environmental policy within their powers. It links to the A‑level focus on the UK constitution and the role of the cabinet in policy making.",
+    "title": "US military strikes on Cuba provoke international criticism",
+    "section": "us",
+    "topic": "us-courts",
+    "what_happened": "The United States carried out military strikes on Cuba on 28 December 2026, drawing widespread criticism from the international community, including the UK. The legality of the action remains unclear.",
+    "why_it_matters": "The incident raises questions about the President’s war‑making powers versus congressional authority, a key theme in the US Politics syllabus.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Environmental groups praise the report for exposing failures and prompting action."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Industry bodies claim the report may lead to costly regulations."
-     },
-     {
       "label": "From the right",
-      "text": "Conservative commentators warn against over‑centralising environmental control in Wales."
+      "text": "Some argue the strikes are a necessary response to security threats and fall within presidential authority."
+     },
+     {
+      "label": "From the left",
+      "text": "Others contend the strikes violate international law and should have required congressional approval."
      }
     ],
     "key_term": {
-     "term": "Devolution",
-     "definition": "The statutory transfer of powers from the UK Parliament to regional governments such as Wales."
+     "term": "executive war powers",
+     "definition": "The authority of the President to conduct military operations without prior congressional consent, subject to legal limits."
     },
-    "exam_use": "Cite as evidence when discussing the limits and responsibilities of devolved administrations in environmental governance.",
+    "exam_use": "Cite when discussing the balance of power between the US President and Congress.",
+    "sources": [
+     "ed85a7dd6102"
+    ]
+   },
+   {
+    "title": "Welsh ministers receive water‑pollution crisis report",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "An independent report on Wales’s water‑pollution crisis was submitted to Welsh ministers for review. The findings are to be published publicly.",
+    "why_it_matters": "The case shows devolution in action, with the Welsh executive responsible for environmental policy under the UK constitution. It links to the AQA topic of devolution and the role of the Welsh Government.",
+    "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "Advocates say the report will drive stronger environmental regulation and accountability."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Critics warn the report may lead to costly interventions that strain the Welsh budget."
+     },
+     {
+      "label": "From the left",
+      "text": "Environmental groups stress the need for urgent action to protect public health."
+     }
+    ],
+    "key_term": {
+     "term": "devolution",
+     "definition": "The statutory transfer of powers from the central UK government to regional administrations."
+    },
+    "exam_use": "Useful for essays on the advantages and challenges of devolution in the UK.",
     "sources": [
      "8baa35e81171"
     ]
    },
    {
-    "title": "Reform UK plans to sell Channel 4 and scrap BBC licence fee",
+    "title": "Reform UK proposes selling Channel 4 and BBC paywall",
     "section": "ukpol",
     "topic": "parties",
-    "what_happened": "Reform UK announced it would sell Channel 4 and replace the BBC licence fee with a subscription model if elected. The proposal was detailed on 31 December 2026.",
-    "why_it_matters": "The policy reflects party ideology on market‑based reforms and raises questions about public service broadcasting, a key issue in the A‑level study of political parties and media regulation.",
+    "what_happened": "Reform UK announced plans to sell Channel 4 and place the BBC’s Radio 4 behind a subscription paywall if it wins power. The proposals have been challenged by opposition parties.",
+    "why_it_matters": "The policy reflects party ideology on public‑service broadcasting and media ownership, relevant to the AQA study of political parties and their platforms.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Proponents claim it will increase competition and reduce taxpayer burden."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Opponents fear it will undermine public‑service values and media diversity."
+      "label": "From the right",
+      "text": "Reform UK argues market‑based reforms increase efficiency and reduce taxpayer burden."
      },
      {
       "label": "From the left",
-      "text": "Left‑leaning commentators stress the cultural importance of a universally funded BBC."
+      "text": "Labour and other parties claim the plans threaten universal access to public media."
+     },
+     {
+      "label": "Pressure groups",
+      "text": "Media watchdogs warn the changes could undermine media pluralism."
      }
     ],
     "key_term": {
-     "term": "Public service broadcasting",
-     "definition": "Broadcasting intended to serve the public interest, funded by the state or licence fees rather than commercial revenue."
+     "term": "public‑service broadcasting",
+     "definition": "Media services provided by the state or public bodies, funded to serve the public interest rather than profit."
     },
-    "exam_use": "Use to illustrate how party platforms propose changes to media policy and reflect ideological positions.",
+    "exam_use": "Cite when analysing how parties differentiate themselves on cultural policy.",
     "sources": [
-     "98df032e351a"
+     "10944b545a86"
     ]
    },
    {
-    "title": "States enact new transgender, tech and gun laws for 2027",
+    "title": "Four US states pass controversial transgender‑rights and gun laws",
     "section": "us",
     "topic": "civil-rights",
-    "what_happened": "Four US states passed laws on transgender rights, Big Tech regulation and gun control that will take effect on 1 January 2027. The measures were approved in the 2026 midterm elections.",
-    "why_it_matters": "These laws show how state legislatures can shape civil rights and regulatory policy, relevant to the A‑level focus on US federalism and the role of courts in reviewing such legislation.",
+    "what_happened": "In the 2026 mid‑term elections, four states enacted laws affecting transgender rights, big‑tech regulation and gun ownership, set to take effect on 1 January 2027.",
+    "why_it_matters": "These statutes illustrate state‑level policy making and the tension between civil‑rights protections and conservative legislative agendas, a core idea in the AQA civil‑rights topic.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Advocates say the laws protect vulnerable groups and curb corporate power."
+      "label": "Conservatives argue",
+      "text": "Supporters claim the laws protect traditional values and public safety."
      },
      {
-      "label": "Critics argue",
-      "text": "Opponents argue they infringe on individual freedoms and over‑regulate businesses."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservative voices warn the regulations may set precedents for further state‑level restrictions."
+      "label": "Progressives argue",
+      "text": "Opponents see them as attacks on minority rights and freedom of expression."
      }
     ],
     "key_term": {
-     "term": "Federalism",
-     "definition": "The division of power between national and state governments in the United States."
+     "term": "civil rights",
+     "definition": "The rights of individuals to receive equal treatment and protection under the law."
     },
-    "exam_use": "Reference when discussing how state policy variation affects national civil‑rights debates.",
+    "exam_use": "Use as evidence when discussing the role of state governments in shaping civil‑rights policy in the US.",
     "sources": [
      "f1e002c4a0ca"
-    ]
-   },
-   {
-    "title": "Analysis of 2026 political winners and losers in the US",
-    "section": "us",
-    "topic": "us-elections",
-    "what_happened": "A year‑end review identified key political victories and defeats across US elections, wars, and diplomatic actions in 2026. The article was published on 31 December 2026.",
-    "why_it_matters": "The review provides a snapshot of electoral outcomes and their impact on policy, useful for studying US electoral systems and party dynamics in A‑level politics.",
-    "perspectives": [
-     {
-      "label": "Supporters argue",
-      "text": "Analysts highlight the successes of parties that adapted to voter concerns."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Others point to missed opportunities and polarisation as signs of democratic strain."
-     },
-     {
-      "label": "From the centre",
-      "text": "Centrist commentators suggest the results indicate a swing towards moderate policies."
-     }
-    ],
-    "key_term": {
-     "term": "Midterm elections",
-     "definition": "Elections held halfway through a president’s term, often reshaping Congress."
-    },
-    "exam_use": "Use as evidence when evaluating how election results influence policy direction and party strategy.",
-    "sources": [
-     "3800453961f4"
     ]
    }
   ],
   "compare": {
    "theme": "elections",
-   "uk": "UK local elections in Wales see parties recruiting candidates with cash incentives, reflecting challenges in candidate selection and party funding.",
-   "us": "US midterm elections produced state laws on civil rights and tech regulation, showing how electoral outcomes directly shape policy at the state level.",
-   "insight": "The contrast shows the UK’s focus on party organisation for local contests versus the US’s emphasis on policy change driven by electoral swings.",
+   "uk": "Welsh local‑election recruitment emails from Reform UK show parties seeking candidates and funding under devolution.",
+   "us": "Four US states passed controversial laws after the 2026 mid‑term elections, highlighting how state elections can reshape policy.",
+   "insight": "The contrast shows the UK’s party‑centric, devolution‑linked candidate recruitment versus the US’s state‑level policy swings driven by electoral outcomes.",
    "sources": [
     "6475d02a7232",
-    "3800453961f4"
+    "f1e002c4a0ca"
    ]
   },
   "ideas_lens": {
-   "ideology": "liberalism",
-   "text": "The US states’ new civil‑rights laws embody liberal ideas of protecting individual freedoms and limiting corporate power, echoing John Stuart Mill’s harm principle. Conversely, Reform UK’s media proposals reflect a liberal‑market view that competition, not state funding, best serves the public.",
+   "ideology": "conservatism",
+   "text": "Reform UK’s media‑ownership proposals echo conservative ideas of market competition and limited state intervention, reminiscent of Edmund Burke’s emphasis on tradition and pragmatic reform.",
    "sources": [
-    "f1e002c4a0ca",
-    "98df032e351a"
+    "10944b545a86"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which devolution influences environmental policy making in Wales, using recent developments as evidence.",
+   "question": "Assess the extent to which devolution influences policy‑making in Wales, using recent environmental and media‑ownership proposals as examples.",
    "section": "ukgov",
-   "tip": "Structure your answer by outlining devolution powers, analysing the water‑pollution report, and evaluating both supportive and critical perspectives."
+   "tip": "Structure your answer by defining devolution, comparing the two cases, and evaluating the limits of Welsh authority."
   }
  },
  "refs": {
-  "3ad3c6f36024": {
-   "id": "3ad3c6f36024",
-   "title": "Days later, Trump formally informs Congress of Cuba strikes",
-   "link": "https://thehill.com/newsletters/defense-national-security/6309047-trump-notified-congress-cuban-facilities/",
-   "source": "thehill",
-   "sourceName": "The Hill",
+  "587508862b86": {
+   "id": "587508862b86",
+   "title": "WATCH LIVE: Federal planning commission votes on Trump's embattled D.C. construction projects",
+   "link": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects",
+   "source": "pbs",
+   "sourceName": "PBS NewsHour",
    "lean": "centre",
-   "date": "2026-12-30T23:16:10Z"
+   "date": "2026-12-31T14:56:47Z"
+  },
+  "ed85a7dd6102": {
+   "id": "ed85a7dd6102",
+   "title": "US military strikes on Cuba",
+   "link": "https://commonslibrary.parliament.uk/research-briefings/cbp-12428/",
+   "source": "commonslib",
+   "sourceName": "House of Commons Library",
+   "lean": "non-partisan",
+   "date": "2026-12-31T16:42:16Z"
   },
   "8baa35e81171": {
    "id": "8baa35e81171",
@@ -194,28 +190,19 @@
    "lean": "centre-left",
    "date": "2026-12-31T07:54:33Z"
   },
-  "98df032e351a": {
-   "id": "98df032e351a",
-   "title": "Reform UK announces plans to sell Channel 4 and scrap BBC licence fee if elected",
-   "link": "https://nation.cymru/news/reform-uk-announces-plans-to-sell-channel-4-and-scrap-bbc-licence-fee-if-elected",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
+  "10944b545a86": {
+   "id": "10944b545a86",
+   "title": "Reform UK challenged over BBC paywall plans",
+   "link": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
+   "source": "guardian",
+   "sourceName": "The Guardian",
    "lean": "centre-left",
-   "date": "2026-12-31T09:40:04Z"
+   "date": "2026-12-31T13:49:49Z"
   },
   "f1e002c4a0ca": {
    "id": "f1e002c4a0ca",
    "title": "States take on transgender rights, Big Tech and guns with new laws in 2027",
    "link": "https://thehill.com/homenews/state-watch/6300586-new-state-laws-taking-effect-january/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-31T11:00:00Z"
-  },
-  "3800453961f4": {
-   "id": "3800453961f4",
-   "title": "The biggest political winners and losers of 2026",
-   "link": "https://thehill.com/homenews/campaign/6303815-trump-midterm-winners-losers/",
    "source": "thehill",
    "sourceName": "The Hill",
    "lean": "centre",
