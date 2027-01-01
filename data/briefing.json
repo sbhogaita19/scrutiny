@@ -1,185 +1,215 @@
 {
- "generated_at": "2026-12-31T20:31:58Z",
+ "generated_at": "2027-01-01T01:54:31Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Trump pushes D.C. projects as US strikes Cuba, UK devolution issues rise",
-  "overview": "US President Trump seeks approval for controversial D.C. developments while US forces strike Cuba, sparking debate over executive power. In Wales, a water‑pollution report and Reform UK’s media plans dominate devolution and party politics.",
+  "headline": "Trump cites Cold War law as US strikes on Cuba spark debate",
+  "overview": "President Trump has ordered a review of a 1950s anti‑communist statute to target supporters of Cuba. The move has drawn criticism from both parties and raises constitutional questions.",
   "stories": [
    {
-    "title": "Federal panel backs Trump’s D.C. construction projects",
+    "title": "Trump invokes 1950s anti‑communist law",
     "section": "us",
-    "topic": "us-courts",
-    "what_happened": "A federal planning commission voted to advance several of President Donald Trump’s construction projects in Washington, D.C. after a federal judge allowed the panel to proceed.",
-    "why_it_matters": "The story illustrates the interaction between the executive and the judiciary in the US constitutional system. It can be linked to A‑level study of the US Constitution’s separation of powers.",
+    "topic": "us-constitution",
+    "what_happened": "President Donald Trump directed his administration to identify individuals or groups supporting the Cuban government for possible prosecution under a rarely used 1950s anti‑communist law. The announcement was made on 1 January 2027.",
+    "why_it_matters": "The action tests the limits of executive power and the interpretation of the US Constitution’s provisions on due process and free speech. It also illustrates how crises can expand presidential authority.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents say the projects create jobs and modernise the capital, showing effective executive leadership."
+      "text": "Proponents say the law is a legitimate tool to protect national security against foreign influence."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents warn the moves bypass local oversight and raise concerns about unchecked presidential authority."
+      "text": "Opponents warn it threatens civil liberties and could be abused to silence dissent."
+     },
+     {
+      "label": "From the left",
+      "text": "Left‑leaning commentators view the move as an overreach reminiscent of McCarthy‑era repression."
      }
     ],
     "key_term": {
-     "term": "separation of powers",
-     "definition": "The division of government responsibilities into distinct branches to limit any one branch’s power."
+     "term": "Executive power",
+     "definition": "The authority of the President to act independently of Congress in certain areas."
     },
-    "exam_use": "Use as evidence in an essay on how the US Constitution checks executive power.",
+    "exam_use": "Use as evidence in an essay on the balance between security and liberty in the US Constitution.",
     "sources": [
-     "587508862b86"
+     "d061170c36ff"
     ]
    },
    {
-    "title": "US military strikes on Cuba provoke international criticism",
+    "title": "Trump informs Congress of Cuba strikes",
     "section": "us",
-    "topic": "us-courts",
-    "what_happened": "The United States carried out military strikes on Cuba on 28 December 2026, drawing widespread criticism from the international community, including the UK. The legality of the action remains unclear.",
-    "why_it_matters": "The incident raises questions about the President’s war‑making powers versus congressional authority, a key theme in the US Politics syllabus.",
+    "topic": "president",
+    "what_happened": "On 30 December 2026 Trump formally notified Congress of the military strikes on Cuba, fulfilling the requirement to seek legislative approval for sustained hostilities. The notification was reported by The Hill.",
+    "why_it_matters": "The episode highlights the constitutional requirement for the President to consult Congress under the War Powers Resolution, illustrating checks and balances.",
     "perspectives": [
+     {
+      "label": "Supporters argue",
+      "text": "The administration claims the notification was timely and necessary for national security."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Democrats argue the strike was unauthorized and violated the War Powers Resolution."
+     },
      {
       "label": "From the right",
-      "text": "Some argue the strikes are a necessary response to security threats and fall within presidential authority."
-     },
-     {
-      "label": "From the left",
-      "text": "Others contend the strikes violate international law and should have required congressional approval."
+      "text": "Conservative voices stress the need for swift executive action in foreign crises."
      }
     ],
     "key_term": {
-     "term": "executive war powers",
-     "definition": "The authority of the President to conduct military operations without prior congressional consent, subject to legal limits."
+     "term": "War Powers Resolution",
+     "definition": "A law that limits the President’s ability to engage armed forces without congressional consent."
     },
-    "exam_use": "Cite when discussing the balance of power between the US President and Congress.",
+    "exam_use": "Cite when discussing the separation of powers in US foreign policy.",
     "sources": [
-     "ed85a7dd6102"
+     "3ad3c6f36024"
     ]
    },
    {
-    "title": "Welsh ministers receive water‑pollution crisis report",
-    "section": "ukgov",
-    "topic": "pm-cabinet",
-    "what_happened": "An independent report on Wales’s water‑pollution crisis was submitted to Welsh ministers for review. The findings are to be published publicly.",
-    "why_it_matters": "The case shows devolution in action, with the Welsh executive responsible for environmental policy under the UK constitution. It links to the AQA topic of devolution and the role of the Welsh Government.",
+    "title": "Welsh by‑election signals political shift",
+    "section": "ukpol",
+    "topic": "elections",
+    "what_happened": "A by‑election in late 2025 saw a surprise victory for a non‑Labour candidate, marking a significant change in Welsh politics. The result was analysed on 31 December 2026.",
+    "why_it_matters": "The outcome reflects changing voter attitudes and the impact of devolution on party competition, relevant to the study of UK electoral systems.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Advocates say the report will drive stronger environmental regulation and accountability."
-     },
-     {
-      "label": "Critics argue",
-      "text": "Critics warn the report may lead to costly interventions that strain the Welsh budget."
-     },
-     {
       "label": "From the left",
-      "text": "Environmental groups stress the need for urgent action to protect public health."
+      "text": "Labour supporters see the loss as a warning to reconnect with grassroots voters."
+     },
+     {
+      "label": "From the right",
+      "text": "Conservative commentators view it as evidence of growing opposition to Labour dominance."
+     },
+     {
+      "label": "Analysts argue",
+      "text": "Political scientists suggest the result shows the importance of local issues in devolved elections."
      }
     ],
     "key_term": {
-     "term": "devolution",
-     "definition": "The statutory transfer of powers from the central UK government to regional administrations."
+     "term": "Devolution",
+     "definition": "The statutory transfer of powers from the central UK government to regional bodies."
     },
-    "exam_use": "Useful for essays on the advantages and challenges of devolution in the UK.",
+    "exam_use": "Use as a case study when evaluating the effects of devolution on party politics.",
     "sources": [
-     "8baa35e81171"
+     "3c728ed7cd62"
     ]
    },
    {
-    "title": "Reform UK proposes selling Channel 4 and BBC paywall",
+    "title": "Labour groups warn about trans‑women exclusion",
     "section": "ukpol",
     "topic": "parties",
-    "what_happened": "Reform UK announced plans to sell Channel 4 and place the BBC’s Radio 4 behind a subscription paywall if it wins power. The proposals have been challenged by opposition parties.",
-    "why_it_matters": "The policy reflects party ideology on public‑service broadcasting and media ownership, relevant to the AQA study of political parties and their platforms.",
+    "what_happened": "Labour campaigners urged MPs to protect lesbians’ access to spaces based on sex, fearing legislation could criminalise exclusion of trans women. Reported on 31 December 2026.",
+    "why_it_matters": "The debate touches on party policy formation, internal party conflict, and broader issues of rights and identity politics within UK parties.",
     "perspectives": [
      {
-      "label": "From the right",
-      "text": "Reform UK argues market‑based reforms increase efficiency and reduce taxpayer burden."
+      "label": "Supporters argue",
+      "text": "Advocates claim the move defends women’s sex‑based rights."
+     },
+     {
+      "label": "Critics argue",
+      "text": "Opponents say it risks discrimination against trans people."
      },
      {
       "label": "From the left",
-      "text": "Labour and other parties claim the plans threaten universal access to public media."
-     },
-     {
-      "label": "Pressure groups",
-      "text": "Media watchdogs warn the changes could undermine media pluralism."
+      "text": "Progressive voices view it as a trans‑rights issue."
      }
     ],
     "key_term": {
-     "term": "public‑service broadcasting",
-     "definition": "Media services provided by the state or public bodies, funded to serve the public interest rather than profit."
+     "term": "Identity politics",
+     "definition": "Political positions based on the interests of social groups with which people identify."
     },
-    "exam_use": "Cite when analysing how parties differentiate themselves on cultural policy.",
+    "exam_use": "Reference when discussing intra‑party debates and policy making in the UK.",
     "sources": [
-     "10944b545a86"
+     "4f3f13b80871"
     ]
    },
    {
-    "title": "Four US states pass controversial transgender‑rights and gun laws",
-    "section": "us",
-    "topic": "civil-rights",
-    "what_happened": "In the 2026 mid‑term elections, four states enacted laws affecting transgender rights, big‑tech regulation and gun ownership, set to take effect on 1 January 2027.",
-    "why_it_matters": "These statutes illustrate state‑level policy making and the tension between civil‑rights protections and conservative legislative agendas, a core idea in the AQA civil‑rights topic.",
+    "title": "Report on Welsh water pollution submitted",
+    "section": "ukgov",
+    "topic": "pm-cabinet",
+    "what_happened": "An independent report on a water pollution crisis in Wales was submitted to Welsh ministers, with findings to be published soon. The submission occurred on 31 December 2026.",
+    "why_it_matters": "The report will inform cabinet decisions on environmental policy and illustrates the role of the executive in responding to public health emergencies.",
     "perspectives": [
      {
-      "label": "Conservatives argue",
-      "text": "Supporters claim the laws protect traditional values and public safety."
+      "label": "Supporters argue",
+      "text": "Environmental groups welcome the scrutiny and expect strong remedial action."
      },
      {
-      "label": "Progressives argue",
-      "text": "Opponents see them as attacks on minority rights and freedom of expression."
+      "label": "Critics argue",
+      "text": "Industry representatives warn that costly regulations could harm the economy."
+     },
+     {
+      "label": "From the centre",
+      "text": "Policy analysts stress the need for balanced solutions."
      }
     ],
     "key_term": {
-     "term": "civil rights",
-     "definition": "The rights of individuals to receive equal treatment and protection under the law."
+     "term": "Executive accountability",
+     "definition": "The responsibility of the government to answer for its actions and decisions."
     },
-    "exam_use": "Use as evidence when discussing the role of state governments in shaping civil‑rights policy in the US.",
+    "exam_use": "Use as evidence when evaluating the functions of the UK cabinet and devolved executives.",
     "sources": [
-     "f1e002c4a0ca"
+     "8baa35e81171"
     ]
    }
   ],
   "compare": {
    "theme": "elections",
-   "uk": "Welsh local‑election recruitment emails from Reform UK show parties seeking candidates and funding under devolution.",
-   "us": "Four US states passed controversial laws after the 2026 mid‑term elections, highlighting how state elections can reshape policy.",
-   "insight": "The contrast shows the UK’s party‑centric, devolution‑linked candidate recruitment versus the US’s state‑level policy swings driven by electoral outcomes.",
+   "uk": "The Welsh by‑election showed how devolution creates distinct electoral dynamics from Westminster, with local issues driving voter shifts.",
+   "us": "Trump’s notification to Congress reflects the US system where the President must seek legislative approval for sustained military action, linking elections to executive accountability.",
+   "insight": "Both cases illustrate how constitutional frameworks shape the relationship between elected officials and the executive, though the UK’s devolved elections focus on regional representation while the US ties elections to checks on war powers.",
    "sources": [
-    "6475d02a7232",
-    "f1e002c4a0ca"
+    "3c728ed7cd62",
+    "3ad3c6f36024"
    ]
   },
   "ideas_lens": {
-   "ideology": "conservatism",
-   "text": "Reform UK’s media‑ownership proposals echo conservative ideas of market competition and limited state intervention, reminiscent of Edmund Burke’s emphasis on tradition and pragmatic reform.",
+   "ideology": "liberalism",
+   "text": "Trump’s use of an anti‑communist law raises liberal concerns about individual freedoms versus state security, echoing John Locke’s emphasis on protecting civil liberties from arbitrary power.",
    "sources": [
-    "10944b545a86"
+    "d061170c36ff"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which devolution influences policy‑making in Wales, using recent environmental and media‑ownership proposals as examples.",
-   "section": "ukgov",
-   "tip": "Structure your answer by defining devolution, comparing the two cases, and evaluating the limits of Welsh authority."
+   "question": "Assess the extent to which constitutional arrangements limit executive power in the United States and the United Kingdom.",
+   "section": "ideas",
+   "tip": "Compare the US War Powers Resolution with the UK’s uncodified constitution and the role of the cabinet in checking the Prime Minister."
   }
  },
  "refs": {
-  "587508862b86": {
-   "id": "587508862b86",
-   "title": "WATCH LIVE: Federal planning commission votes on Trump's embattled D.C. construction projects",
-   "link": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects",
+  "d061170c36ff": {
+   "id": "d061170c36ff",
+   "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+   "link": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
    "source": "pbs",
    "sourceName": "PBS NewsHour",
    "lean": "centre",
-   "date": "2026-12-31T14:56:47Z"
+   "date": "2027-01-01T01:48:42Z"
   },
-  "ed85a7dd6102": {
-   "id": "ed85a7dd6102",
-   "title": "US military strikes on Cuba",
-   "link": "https://commonslibrary.parliament.uk/research-briefings/cbp-12428/",
-   "source": "commonslib",
-   "sourceName": "House of Commons Library",
-   "lean": "non-partisan",
-   "date": "2026-12-31T16:42:16Z"
+  "3ad3c6f36024": {
+   "id": "3ad3c6f36024",
+   "title": "Days later, Trump formally informs Congress of Cuba strikes",
+   "link": "https://thehill.com/newsletters/defense-national-security/6309047-trump-notified-congress-cuban-facilities/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2026-12-30T23:16:10Z"
+  },
+  "3c728ed7cd62": {
+   "id": "3c728ed7cd62",
+   "title": "The by-election that signalled Wales' 2026 political earthquake",
+   "link": "https://www.bbc.co.uk/news/articles/cq0mdel9029zo?at_medium=RSS&at_campaign=rss",
+   "source": "bbcwales",
+   "sourceName": "BBC Wales",
+   "lean": "centre",
+   "date": "2026-12-31T22:10:00Z"
+  },
+  "4f3f13b80871": {
+   "id": "4f3f13b80871",
+   "title": "Labour groups warn lesbians could be criminalised for excluding trans women",
+   "link": "https://nation.cymru/news/labour-groups-warn-lesbians-could-be-criminalised-for-excluding-trans-women",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
+   "lean": "centre-left",
+   "date": "2026-12-31T15:38:01Z"
   },
   "8baa35e81171": {
    "id": "8baa35e81171",
@@ -189,33 +219,6 @@
    "sourceName": "Nation.Cymru",
    "lean": "centre-left",
    "date": "2026-12-31T07:54:33Z"
-  },
-  "10944b545a86": {
-   "id": "10944b545a86",
-   "title": "Reform UK challenged over BBC paywall plans",
-   "link": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "lean": "centre-left",
-   "date": "2026-12-31T13:49:49Z"
-  },
-  "f1e002c4a0ca": {
-   "id": "f1e002c4a0ca",
-   "title": "States take on transgender rights, Big Tech and guns with new laws in 2027",
-   "link": "https://thehill.com/homenews/state-watch/6300586-new-state-laws-taking-effect-january/",
-   "source": "thehill",
-   "sourceName": "The Hill",
-   "lean": "centre",
-   "date": "2026-12-31T11:00:00Z"
-  },
-  "6475d02a7232": {
-   "id": "6475d02a7232",
-   "title": "Reform Wales director appeals for election candidates with salary offer in 'desperate' recruitment email",
-   "link": "https://nation.cymru/news/reform-wales-director-appeals-for-election-candidates-with-salary-offer-in-desperate-recruitment-email",
-   "source": "nationcymru",
-   "sourceName": "Nation.Cymru",
-   "lean": "centre-left",
-   "date": "2026-12-30T19:14:55Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
