@@ -1,187 +1,208 @@
 {
- "generated_at": "2027-01-01T21:41:36Z",
+ "generated_at": "2027-01-02T03:29:27Z",
  "model": "groq:openai/gpt-oss-120b",
  "briefing": {
-  "headline": "Trump’s anti‑communist law move sparks US constitutional debate",
-  "overview": "President Trump has directed his administration to use a 1950s anti‑communist statute against supporters of Cuba, drawing criticism domestically and abroad. In the UK, new tariffs on high‑carbon imports aim to protect domestic industry while raising questions about environmental policy.",
+  "headline": "Iran strikes spark political debate in US and UK",
+  "overview": "President Trump ordered new strikes on Iran, prompting swift partisan reactions in Washington and prompting UK Prime Minister Andy Burnham to meet officials over security concerns. Both governments face pressure from opposition parties and civil groups.",
   "stories": [
    {
-    "title": "Trump invokes Cold‑War law over Cuba support",
+    "title": "US Congress backs Trump on Iran",
     "section": "us",
-    "topic": "us-constitution",
-    "what_happened": "President Donald Trump ordered officials to identify individuals or groups backing the Cuban government for possible prosecution under a rarely used 1950s anti‑communist law. The move has been widely criticised as an over‑reach of executive power.",
-    "why_it_matters": "The story illustrates the limits of presidential authority under the US Constitution and the role of the judiciary in checking executive action, a key A‑level topic. It also highlights contemporary debates over civil liberties.",
+    "topic": "congress",
+    "what_happened": "Republican lawmakers, including Senate Armed Services Chair Tom Cotton and Senate Majority Leader John Thune, publicly defended President Trump's renewed military action against Iran. The statements were made on 2 January 2027.",
+    "why_it_matters": "The episode illustrates executive‑legislative relations and party alignment in US foreign policy, a key area of the AQA US Politics specification. It also shows how a president can rely on party support to pursue military actions.",
     "perspectives": [
      {
       "label": "Supporters argue",
-      "text": "Proponents say the law is a legitimate tool to protect national security against hostile regimes."
+      "text": "Republicans claim the strikes protect US interests and deter Iranian aggression."
      },
      {
       "label": "Critics argue",
-      "text": "Opponents contend it threatens free speech and exceeds constitutional limits on executive power."
+      "text": "Democrats warn the action risks escalation and bypasses congressional oversight."
      }
     ],
     "key_term": {
-     "term": "Executive privilege",
-     "definition": "The president's right to keep certain communications confidential from other branches."
+     "term": "Executive dominance",
+     "definition": "When the president can shape policy with limited legislative resistance."
     },
-    "exam_use": "Use as evidence when discussing the separation of powers and checks and balances in a constitutional essay.",
+    "exam_use": "Use as evidence of executive‑legislative dynamics in an essay on the US Constitution's checks and balances.",
     "sources": [
-     "d061170c36ff"
+     "58db113d981b",
+     "27ecc84633bb"
     ]
    },
    {
-    "title": "UK introduces tariffs on high‑carbon imports",
+    "title": "Democrats plan impeachment over Iran strikes",
+    "section": "us",
+    "topic": "us-parties",
+    "what_happened": "Rep. Ro Khanna announced plans with Rep‑elect Angela Gonzales‑Torres to introduce impeachment articles against President Trump for the Iran strikes. Announcement made on 2 January 2027.",
+    "why_it_matters": "Shows how opposition parties can use constitutional mechanisms to check the executive, linking to the AQA topic of impeachment and congressional oversight.",
+    "perspectives": [
+     {
+      "label": "From the left",
+      "text": "Democrats view impeachment as a necessary safeguard against unlawful war."
+     },
+     {
+      "label": "From the right",
+      "text": "Republicans see it as a partisan attack undermining presidential authority."
+     }
+    ],
+    "key_term": {
+     "term": "Impeachment",
+     "definition": "A constitutional process by which a legislative body can charge and potentially remove a president."
+    },
+    "exam_use": "Cite as illustration of legislative checks on the executive in a constitutional essay.",
+    "sources": [
+     "2977d407a8d9"
+    ]
+   },
+   {
+    "title": "UK Prime Minister meets officials over Iran threat",
     "section": "ukgov",
-    "topic": "ecologism",
-    "what_happened": "The UK government announced financial penalties on imports of aluminium, cement, fertiliser, hydrogen, iron and steel that exceed a carbon threshold. The tariffs aim to level the playing field for domestic producers complying with greener standards.",
-    "why_it_matters": "This policy connects to the A‑level study of government intervention in the economy and environmental regulation. It also raises questions about the balance between trade policy and climate goals.",
+    "topic": "pm-cabinet",
+    "what_happened": "Prime Minister Andy Burnham met senior officials to discuss the security situation after US strikes on Iran. The meeting was reported on 1 January 2027.",
+    "why_it_matters": "Demonstrates the UK cabinet’s role in foreign policy coordination and crisis management, relevant to the AQA UK Government section on the PM and Cabinet.",
     "perspectives": [
      {
-      "label": "From the right",
-      "text": "Supporters claim the tariffs protect UK industry and jobs from unfair foreign competition."
+      "label": "Supporters argue",
+      "text": "Burnham’s engagement shows responsible leadership and preparedness."
      },
      {
-      "label": "From the left",
-      "text": "Critics argue the measures may increase consumer prices and strain international trade relations."
+      "label": "Critics argue",
+      "text": "Opponents claim the UK should distance itself from US actions to avoid entanglement."
      }
     ],
     "key_term": {
-     "term": "Carbon border adjustment",
-     "definition": "A tax on imported goods based on their carbon emissions to prevent carbon leakage."
+     "term": "Collective ministerial responsibility",
+     "definition": "The principle that cabinet members must publicly support government decisions."
     },
-    "exam_use": "Cite when evaluating arguments for and against government intervention in markets in a policy essay.",
+    "exam_use": "Use to discuss the limits of UK executive power in an essay on the constitution.",
     "sources": [
-     "fbce25e4fa91"
+     "f262e8d274ef",
+     "c61786dbb891"
     ]
    },
    {
-    "title": "Wales by‑election signals political shift",
-    "section": "ukpol",
-    "topic": "elections",
-    "what_happened": "A by‑election held in late 2025 resulted in a surprise win for a smaller party, foreshadowing the turbulent 2026 political landscape in Wales. Analysts link the outcome to voter fatigue with traditional parties.",
-    "why_it_matters": "The event illustrates the dynamics of electoral change and the impact of local issues on national politics, relevant to the A‑level focus on elections and party systems.",
-    "perspectives": [
-     {
-      "label": "From the left",
-      "text": "Progressives view the result as a sign that voters are seeking more radical climate and social policies."
-     },
-     {
-      "label": "From the right",
-      "text": "Conservatives warn that fragmented voting could lead to unstable governments."
-     }
-    ],
-    "key_term": {
-     "term": "By‑election",
-     "definition": "An election held to fill a political office that has become vacant between general elections."
-    },
-    "exam_use": "Use as a case study when discussing how by‑elections can reshape party fortunes in an essay on electoral volatility.",
-    "sources": [
-     "3c728ed7cd62"
-    ]
-   },
-   {
-    "title": "Reform UK expands with crypto funding",
+    "title": "Reform UK expands after £72m crypto donation",
     "section": "ukpol",
     "topic": "parties",
-    "what_happened": "Reform UK received a £72 million donation from cryptocurrency investors, allowing a hiring spree and a surge in online advertising. The party aims to rebuild its polling support ahead of the 2027 general election.",
-    "why_it_matters": "The story highlights party financing, media strategy, and the influence of new money on political competition, all covered in the A‑level syllabus on political parties.",
+    "what_happened": "Reform UK increased online advertising and hired staff following a £72 million donation from crypto investors, aiming to revive its electoral fortunes. Reported on 1 January 2027.",
+    "why_it_matters": "Highlights how party funding and media strategy affect competition in the UK party system, a core AQA UK Politics topic.",
     "perspectives": [
      {
-      "label": "Supporters argue",
-      "text": "Backers say the funding revitalises a party offering fresh ideas beyond the traditional left‑right divide."
+      "label": "From the right",
+      "text": "Supporters see the funding as revitalising a legitimate political voice."
      },
      {
-      "label": "Critics argue",
-      "text": "Detractors warn that reliance on opaque crypto money threatens transparency and democratic accountability."
+      "label": "From the left",
+      "text": "Critics worry about undue influence of wealthy donors on democratic processes."
      }
     ],
     "key_term": {
-     "term": "Party funding",
-     "definition": "The financial resources a political party receives to support its activities and campaigns."
+     "term": "Party finance",
+     "definition": "The sources and regulation of money that political parties receive."
     },
-    "exam_use": "Reference when analysing the role of money in party competition and its impact on democratic legitimacy.",
+    "exam_use": "Reference when analysing factors that shape party success in a comparative parties essay.",
     "sources": [
      "d9a056c4e24f",
      "6d5e4f80ef83"
     ]
    },
    {
-    "title": "Trump hints at bipartisan cooperation in lame‑duck term",
-    "section": "us",
-    "topic": "us-parties",
-    "what_happened": "President Trump suggested he might work with the Democratic majority in Congress despite being a lame‑duck, as Democrats prepare oversight investigations. He framed potential cooperation as beneficial for the country.",
-    "why_it_matters": "The episode illustrates party dynamics in a divided government and the strategic use of bipartisan rhetoric, pertinent to the A‑level study of US parties and congressional relations.",
+    "title": "Wales prepares for 2027 election amid local issues",
+    "section": "ukpol",
+    "topic": "elections",
+    "what_happened": "BBC Northern Ireland outlined key issues such as Drumcree and budget concerns that could influence voter behaviour in the upcoming 2027 Welsh elections, 125 days away. Published on 1 January 2027.",
+    "why_it_matters": "Provides a case study of how local issues and party positioning affect electoral outcomes, linking to the AQA elections and referendums topic.",
     "perspectives": [
      {
-      "label": "From the right",
-      "text": "Republicans view the suggestion as a pragmatic step to maintain influence after the election."
+      "label": "From the left",
+      "text": "Labour argues the budget cuts harm public services."
      },
      {
-      "label": "From the left",
-      "text": "Democrats remain skeptical, seeing it as a tactic to soften upcoming oversight."
+      "label": "From the right",
+      "text": "Conservatives claim fiscal restraint is necessary for economic stability."
      }
     ],
     "key_term": {
-     "term": "Lame‑duck presidency",
-     "definition": "A period after an election when the incumbent's power is reduced because a successor has been elected."
+     "term": "Issue voting",
+     "definition": "When voters choose parties based on specific policy issues rather than party loyalty."
     },
-    "exam_use": "Employ when discussing the impact of party control on legislative agendas in a US politics essay.",
+    "exam_use": "Use as evidence of issue voting in a short‑answer question on electoral behaviour.",
     "sources": [
-     "83fe2a9ea4d4"
+     "09f1d1e7585f"
     ]
    }
   ],
   "compare": {
-   "theme": "elections",
-   "uk": "The Welsh by‑election showed how local issues can overturn traditional party dominance, highlighting the volatility of first‑past‑the‑post systems.",
-   "us": "Trump’s call for bipartisan action occurs in a context where the president’s party lost control of Congress, illustrating how electoral outcomes shape executive‑legislative relations.",
-   "insight": "Both cases demonstrate that election results directly affect the balance of power, but the UK’s constituency focus contrasts with the US’s separation of powers and party control of separate branches.",
+   "theme": "executives",
+   "uk": "The UK Prime Minister consults senior officials and the cabinet before responding to international crises, reflecting collective responsibility.",
+   "us": "The US President can order military strikes unilaterally, relying on partisan support in Congress for political cover.",
+   "insight": "The contrast shows the UK’s more consensual executive model versus the US’s stronger presidential discretion.",
    "sources": [
-    "3c728ed7cd62",
-    "83fe2a9ea4d4"
+    "f262e8d274ef",
+    "58db113d981b"
    ]
   },
   "ideas_lens": {
-   "ideology": "ecologism",
-   "text": "The UK’s carbon‑border tariffs embody ecologism’s emphasis on protecting the environment through state intervention, echoing thinkers like Rachel Carson who argue for systemic change to curb pollution.",
+   "ideology": "conservatism",
+   "text": "Conservative thinkers such as Edmund Burke stress the importance of tradition and cautious foreign intervention; Burnham’s measured response to US strikes aligns with this cautious approach, while Republican defenders of the strikes invoke a more assertive, national‑interest driven conservatism.",
    "sources": [
-    "fbce25e4fa91"
+    "f262e8d274ef",
+    "58db113d981b"
    ]
   },
   "exam_question": {
-   "question": "Assess the extent to which recent government actions in the UK and the US illustrate the balance of power between the executive and other branches of government.",
-   "section": "ukgov | us",
-   "tip": "Structure your answer by comparing the UK’s use of statutory powers (e.g., tariffs) with the US President’s use of a Cold‑War law, evaluating judicial and legislative checks in each case."
+   "question": "Assess the extent to which executive power is checked by other political actors in the United States and the United Kingdom.",
+   "section": "ukgov",
+   "tip": "Compare the US president’s unilateral strike authority with the UK prime minister’s reliance on cabinet and parliamentary scrutiny."
   }
  },
  "refs": {
-  "d061170c36ff": {
-   "id": "d061170c36ff",
-   "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
-   "link": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
-   "source": "pbs",
-   "sourceName": "PBS NewsHour",
+  "58db113d981b": {
+   "id": "58db113d981b",
+   "title": "GOP's Cotton, Thune jump to defend New Year's Day strikes against Iran",
+   "link": "https://thehill.com/homenews/senate/6312380-cotton-thune-trump-iran-strike-reactions/",
+   "source": "thehill",
+   "sourceName": "The Hill",
    "lean": "centre",
-   "date": "2027-01-01T01:48:42Z"
+   "date": "2027-01-02T02:18:50Z"
   },
-  "fbce25e4fa91": {
-   "id": "fbce25e4fa91",
-   "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
-   "link": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
-   "source": "guardian",
-   "sourceName": "The Guardian",
+  "27ecc84633bb": {
+   "id": "27ecc84633bb",
+   "title": "Republican lawmakers line up behind Trump's action against Iran",
+   "link": "https://thehill.com/homenews/senate/6312347-republicans-trump-iran-strikes/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2027-01-02T01:53:01Z"
+  },
+  "2977d407a8d9": {
+   "id": "2977d407a8d9",
+   "title": "House Democrats to introduce Trump impeachment articles Sunday over Iran strikes",
+   "link": "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/",
+   "source": "thehill",
+   "sourceName": "The Hill",
+   "lean": "centre",
+   "date": "2027-01-02T01:25:25Z"
+  },
+  "f262e8d274ef": {
+   "id": "f262e8d274ef",
+   "title": "Burnham ‘meets senior officials’ as fears over fresh Iran strikes grow",
+   "link": "https://nation.cymru/news/burnham-meets-senior-officials-as-fears-over-fresh-iran-strikes-grow",
+   "source": "nationcymru",
+   "sourceName": "Nation.Cymru",
    "lean": "centre-left",
-   "date": "2027-01-01T08:00:13Z"
+   "date": "2027-01-01T23:08:15Z"
   },
-  "3c728ed7cd62": {
-   "id": "3c728ed7cd62",
-   "title": "The by-election that signalled Wales' 2026 political earthquake",
-   "link": "https://www.bbc.co.uk/news/articles/cq0mdel9029zo?at_medium=RSS&at_campaign=rss",
-   "source": "bbcwales",
-   "sourceName": "BBC Wales",
+  "c61786dbb891": {
+   "id": "c61786dbb891",
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "source": "bbc",
+   "sourceName": "BBC News",
    "lean": "centre",
-   "date": "2027-01-01T07:08:45Z"
+   "date": "2027-01-01T23:42:46Z"
   },
   "d9a056c4e24f": {
    "id": "d9a056c4e24f",
@@ -201,14 +222,14 @@
    "lean": "centre-left",
    "date": "2027-01-01T17:05:16Z"
   },
-  "83fe2a9ea4d4": {
-   "id": "83fe2a9ea4d4",
-   "title": "Trump faces lame-duck reality while eyeing bipartisan opportunities",
-   "link": "https://thehill.com/homenews/6300558-trump-lame-duck-presidency-challenges/",
-   "source": "thehill",
-   "sourceName": "The Hill",
+  "09f1d1e7585f": {
+   "id": "09f1d1e7585f",
+   "title": "From Drumcree to the budget: What will help parties in the 2027 elections?",
+   "link": "https://www.bbc.co.uk/news/articles/cv2dd4nwj4nko?at_medium=RSS&at_campaign=rss",
+   "source": "bbcni",
+   "sourceName": "BBC Northern Ireland",
    "lean": "centre",
-   "date": "2027-01-01T11:00:00Z"
+   "date": "2027-01-01T06:04:20Z"
   }
  },
  "disclaimer": "AI-written summary of the linked reporting. Always read the original sources."
